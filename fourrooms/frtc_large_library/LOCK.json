@@ -1,0 +1,19 @@
+{
+  "locked_utc": "2026-07-20T08:13:00Z",
+  "formal_execution_state": "not_started_at_lock",
+  "files": {
+    "PROTOCOL.json": "d55ccb5528d5441e8d95483b40aabe119dc7f782e2d2b627d76a5e9a6b744209",
+    "run_frtc.py": "375dfb9c29d5808de276c6631cd2ce8a156a102a021853aaaf239e125b161902",
+    "analyze_frtc.py": "086ccf0e3f542c74b9c13dba215da2dfd1020638eaac638e08d198d1580a02c9",
+    "../unified_fourrooms/PROTOCOL.json": "97ac0b3cd74f5db9ad41a81241f0721d4325183f1b3a5114a54a8ac09d914bf1",
+    "../unified_fourrooms/run_factorial.py": "9fb567d6f9c52aa59d0bfb6094713d81faa81d99f34299589ceb5d27691ef7e4"
+  },
+  "selection_seed_blocks": {
+    "primary": 20501001,
+    "validation_a": 20531001,
+    "validation_b": 20551001
+  },
+  "certification_seed_start": 20511001,
+  "sealed_audit_seed_start": 20521001,
+  "note": "Formal outcomes must not be used to alter the locked protocol, runner, analyzer, policy library, budgets, exclusions, selection rule, or success criteria."
+}

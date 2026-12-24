@@ -1,0 +1,26 @@
+{
+  "small4": {
+    "grid_size": [
+      10,
+      10
+    ],
+    "shelves": 30,
+    "robots": 4
+  },
+  "medium8": {
+    "grid_size": [
+      10,
+      16
+    ],
+    "shelves": 54,
+    "robots": 8
+  },
+  "large16": {
+    "grid_size": [
+      20,
+      16
+    ],
+    "shelves": 140,
+    "robots": 16
+  }
+}

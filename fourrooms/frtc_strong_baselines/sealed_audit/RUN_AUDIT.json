@@ -1,0 +1,15 @@
+{
+  "completed_utc": "2026-07-21T11:43:51.511309+00:00",
+  "protocol_sha256": "6a22de1b819632cb79f1168e03609d447e4274245cbaf64403908fae4601dc1a",
+  "runner_sha256": "2e097df9cc6f0363db8205bf5933f2fb0e285d60702a78c8208087954f3f1404",
+  "wall_seconds": 272.44515095697716,
+  "coordinator_peak_rss_kib": 278268,
+  "method": "sealed_direct_full_library",
+  "seed_start": 20661001,
+  "n_requested_maps": 180,
+  "n_valid_maps": 147,
+  "n_policies": 433,
+  "n_rows": 63651,
+  "environment_transition_budget": 23242177,
+  "selection_lock_sha256": "8fe0c25e3f44a23e0de7d3e2ec0c8debd447762d5fa08a17d9c0c1065d9ee0e8"
+}

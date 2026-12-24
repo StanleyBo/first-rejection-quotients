@@ -1,0 +1,18 @@
+{
+  "completed_utc": "2026-07-21T11:29:28.008120+00:00",
+  "protocol_sha256": "6a22de1b819632cb79f1168e03609d447e4274245cbaf64403908fae4601dc1a",
+  "runner_sha256": "2e097df9cc6f0363db8205bf5933f2fb0e285d60702a78c8208087954f3f1404",
+  "wall_seconds": 56.24874616996385,
+  "coordinator_peak_rss_kib": 217088,
+  "method": "direct_terminal_partial",
+  "block": "confirm_b",
+  "target_transition_budget": 1503726,
+  "used_transition_budget": 1467886,
+  "unused_transition_budget": 35840,
+  "n_complete_valid_maps": 9,
+  "terminal_seed": 20621012,
+  "terminal_retained_policy_rows": 132,
+  "terminal_prefix_length_fixed_with_max_cost_reserve": true,
+  "executed_but_excluded_terminal_map_cost": 141135,
+  "n_rows": 4020
+}

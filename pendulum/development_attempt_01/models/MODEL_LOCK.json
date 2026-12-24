@@ -1,0 +1,35 @@
+{
+  "phase": "after_fixed_training_before_formal_outcomes",
+  "reports": [
+    {
+      "name": "advice",
+      "max_actor_mean_export_error": 5.960464477539063e-08,
+      "num_timesteps": 32768
+    },
+    {
+      "name": "ppo131",
+      "max_actor_mean_export_error": 8.940696716308594e-08,
+      "num_timesteps": 131072
+    },
+    {
+      "name": "ppo132",
+      "max_actor_mean_export_error": 1.7881393432617188e-07,
+      "num_timesteps": 131072
+    },
+    {
+      "name": "ppo133",
+      "max_actor_mean_export_error": 2.384185791015625e-07,
+      "num_timesteps": 131072
+    }
+  ],
+  "sha256": {
+    "models/advice.npz": "89496ae941037c892f2ee1a9cec13f1ccc271348198811eeba450f91c3b19de9",
+    "models/advice.zip": "267cbc3a507243f6fdf5b16e2e8bfb3098017fe57dabd92d9b3ebeffd0bab17d",
+    "models/ppo131.npz": "9d37f2e4125cdc8bc4b9984ea05096a77950cb914080d088a75e223f1e4f7030",
+    "models/ppo131.zip": "7dcbc4eb79c5fe87a9ce1249c2ca7063db84e3e065a4cc262b998df6285e96d9",
+    "models/ppo132.npz": "804c0f2ccbd33ad655407a51ad31d251f11d444c70eed877645d9884ab7ab1f7",
+    "models/ppo132.zip": "f346624927a76d0fdd20cca155146367a98163cb8b2add8420fbd2ecbc7595cd",
+    "models/ppo133.npz": "fca664b793087d188e091bb866dae89af06ba2fdd3e125180ac2f5c84a0ddf3c",
+    "models/ppo133.zip": "7b847f2ea8e72d4828baeba5432ae36882a138b03b2b557e2f5bd593dc1ce597"
+  }
+}

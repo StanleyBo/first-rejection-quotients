@@ -1,0 +1,23 @@
+{
+  "locked_utc": "2026-07-21T20:32:00Z",
+  "full_execution_state_at_lock": "not_started",
+  "pre_lock_smoke": {
+    "gate_count": 36,
+    "maps": 1,
+    "result_files_written": 0,
+    "all_three_value_digests_equal": true,
+    "common_digest": "b15b96f4048e156113d1b6885836e1e404054784a6bc7ea2880281a7c67d6138",
+    "checksum_range": 1.8189894035458565e-11
+  },
+  "files": {
+    "PROTOCOL.json": "68603f4745d3ef6d8364afd8000b0277966c1497f33369f32b18e6ab7b69c682",
+    "FULL_PROTOCOL.json": "b05cd7f75664c973408316eb1353e4fb5ffd47d96fde557b3f75b3c110c5bb5c",
+    "benchmark_v2.py": "c5b75e02d3ba2c9f9f59ec9d1192a5a3e209cc6cb76da6cd83b6ed78153f2d7c",
+    "run_full_parallel.py": "bd0e8c7476c0319874e4a59e181483f855eeb649b6113536934f9a366430289f",
+    "analyze_full_v2.py": "44f8014dd4ef38f383aa3258baa94bd93b175031d46d4b4432a191313775e4ce",
+    "AMENDMENT_002.json": "5261d9e39e71d5fc55cef6eb4b3e26808db77422bc0a0d749141f8d90b04ff3f",
+    "../frtc_large_library/PROTOCOL.json": "d55ccb5528d5441e8d95483b40aabe119dc7f782e2d2b627d76a5e9a6b744209",
+    "../frtc_large_library/run_frtc.py": "375dfb9c29d5808de276c6631cd2ce8a156a102a021853aaaf239e125b161902"
+  },
+  "boundary": "Full outputs are post-confirmation engineering evidence. Sixteen-core scheduling reduces turnaround only; every evaluator remains a pinned single-process, single-threaded run."
+}

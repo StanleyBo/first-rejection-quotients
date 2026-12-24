@@ -1,0 +1,5 @@
+{
+  "numpy": "2.4.4",
+  "torch_training": "2.11.0+cu128",
+  "native_sources": "MPE2 1.1.0, PettingZoo 1.27.0, included vendor; evaluation uses frozen NumPy actor implementation"
+}

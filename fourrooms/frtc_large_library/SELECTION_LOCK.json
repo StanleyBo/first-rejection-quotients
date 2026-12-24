@@ -1,0 +1,18 @@
+{
+  "locked_utc": "2026-07-20T08:25:00Z",
+  "sealed_audit_state": "absent_at_selection_lock",
+  "selection_decisions_sha256": "ec9786eb488c52b42b2808cfe56d7788a9f75ad7853a97b47f166f508feb4d7a",
+  "primary_shortlists": {
+    "frtc": [
+      "age_t04_and_noasc|refresh",
+      "no_ascent|refresh",
+      "age_t32_and_radius_r02|refresh"
+    ],
+    "matched_budget_direct": [
+      "age_t08_and_noasc|refresh",
+      "age_t04_and_noasc|refresh",
+      "no_ascent|refresh"
+    ]
+  },
+  "note": "These rankings were written before certification and before any sealed-audit execution."
+}

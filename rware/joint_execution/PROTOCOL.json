@@ -1,0 +1,38 @@
+{
+  "name": "rware_joint_monitor_recovery_v1",
+  "status": "design_frozen_before_pilot_outcomes; code_lock_required_before_formal",
+  "environment": "rware==2.0.0, native dynamics, global reward averaged over robots",
+  "horizon": 100,
+  "layouts": {
+    "tiny2": {"shelf_columns": 3, "column_height": 3, "shelf_rows": 1, "n_agents": 2},
+    "small4": {"shelf_columns": 3, "column_height": 3, "shelf_rows": 2, "n_agents": 4}
+  },
+  "libraries": {
+    "diverse12": ["accept", "reject", "age20", "age60", "request_change", "stalled3", "no_delivery15", "congestion", "load_stale", "allocation_change", "radius4", "route_blocked"],
+    "timing12": ["time0", "time8", "time16", "time24", "time32", "time40", "time48", "time56", "time64", "time72", "time80", "time88"]
+  },
+  "fallbacks": ["dynamic_greedy", "reservation", "sticky_random"],
+  "seed_blocks": {
+    "pilot": {"start": 20900001, "n": 2},
+    "selection": {"start": 20910001, "n": 256},
+    "audit": {"start": 20920001, "n": 128},
+    "timing": {"start": 20930001, "n": 8}
+  },
+  "methods": ["direct", "prefix_no_dedup", "snapshot_memo_prekey", "frtc"],
+  "primary_endpoints": ["full semantic trace equality including state/reward/termination/controller memory/RNG", "per-instance continuation and transition counts", "matched-budget independent-audit simple regret"],
+  "secondary_endpoints": ["wall time in fresh worker processes", "peak process RSS and snapshot bytes", "selected-policy epsilon-optimal frequency", "gate-family first rejection distribution"],
+  "selection": {
+    "budget_units": "joint environment steps; includes backbone in shared evaluators",
+    "budgets": [3600, 7200, 14400, 28800, 57600, 115200],
+    "allocation": "uniform and successive-halving crossed with each evaluator",
+    "replicates": 8,
+    "instances_per_replicate": 32,
+    "replicate_seed": 929,
+    "epsilon_deliveries": 0.25,
+    "tie_break": "lexicographic policy id",
+    "audit": "128 independent audit instances; 8 disjoint 32-instance selection blocks; pairwise value contrasts resample selection blocks and audit instances independently"
+  },
+  "timing": {"repeats": 3, "method_order_seed": 930, "workers": 1, "exclude": "initial common advice construction", "include": "snapshot creation, restore, gate features, key construction, cache lookup, traces and output"},
+  "analysis": {"bootstrap_seed": 931, "draws": 5000, "units": "environment seed, separately by layout", "timing_statistic": "median paired per-seed ratio", "report_zero_reuse": true, "exclude_by_return_or_reuse": false},
+  "constraints": ["No difficulty, threshold or controller tuning on selection/audit outcomes", "Pilot seeds never enter formal estimates", "Correctness failures stop formal run", "Algorithm changes after lock require a documented amendment and rerun", "A heuristic warehouse controller is not a production robot system", "Native simulator collision handling is not a safety certification", "No strong-accept guarantee or novel theorem claim from benchmark success"]
+}

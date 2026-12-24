@@ -1,0 +1,8 @@
+{
+  "amended_utc": "2026-07-21T19:31:00Z",
+  "trigger": "The launcher reached environment construction before starting its first child process and Python rejected integer environment values.",
+  "change": "Cast the three already-locked thread-count values to strings when constructing the subprocess environment.",
+  "scientific_impact": "None. Protocol values, methods, order, seeds, evaluator code, endpoints, and completed simulator outputs are unchanged. The failed launcher produced no child process and no result file.",
+  "old_run_paired_sha256": "ce63e2df05dc4a6605b8517d5aaac314ab1a89a21ea3fcd6471eb199e12bf02d",
+  "effective_run_paired_sha256": "262cfe4e4e56bbcdea47f7cfff2a021d8f618ab19fc9d689854f794ce7763484"
+}

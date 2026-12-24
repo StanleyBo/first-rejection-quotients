@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "rows": 72,
+  "full_policy_comparisons": 5760,
+  "complete_expected_seed_grid": true,
+  "exact_transition_formula_all_rows": true,
+  "memo_frtc_transition_identity_all_rows": true,
+  "code_lock_sha256": "4265a3b0ea90655e4ebd59fbb18ebd5f9841dcb5040db52d68e8856305add1f3",
+  "raw_sha256": "94910f1f381396116fa3042e1833bf9f402f944de18279bd66587f5b0b8c5c81",
+  "note": "Deterministic audit added after run launch, separate from frozen inferential analysis."
+}

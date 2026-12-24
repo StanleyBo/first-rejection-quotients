@@ -1,0 +1,30 @@
+{
+  "frozen_before_sealed_audit_utc": "2026-07-20T07:03:00Z",
+  "protocol_sha256": "1bd6cce0290236837d28c7bb8178266c1afc85fc086ee8ab8dde720cd3567800",
+  "n_requested_maps": 500,
+  "n_complete_construct_valid_map_clusters": 400,
+  "primary_lambda": 0.05,
+  "baseline": "always_accept|local",
+  "proposed": {
+    "shortlist": ["action_gap|refresh", "action_gap|stay", "radius|refresh"],
+    "certified_candidates": [],
+    "selected": "always_accept|local"
+  },
+  "hash_frozen_random_shortlist": {
+    "shortlist": ["no_ascent|refresh", "radius|stay", "radius|refresh"],
+    "certified_candidates": ["no_ascent|refresh"],
+    "selected": "no_ascent|refresh"
+  },
+  "separate_marginal_selection": {
+    "candidate": "action_gap|refresh",
+    "certified_candidates": [],
+    "selected": "always_accept|local"
+  },
+  "direct_full_policy_uniform_equal_budget": {
+    "maps_per_policy": 123,
+    "map_policy_budget": 1599,
+    "certified_candidates": ["no_ascent|stay", "no_ascent|local", "no_ascent|refresh"],
+    "selected": "no_ascent|refresh"
+  },
+  "integrity_note": "The proposed shortlist is retained despite failure to include the policy certified by the direct and random-shortlist comparators."
+}

@@ -1,0 +1,29 @@
+{
+  "locked_utc": "2026-07-21T11:42:00Z",
+  "sealed_audit_state": "absent_at_selection_lock",
+  "selection_decisions_sha256": "61431af7bb635d5c28706b5ab750d1876566b651e5d211c799d8fa8819ef5e83",
+  "effective_runner_sha256": "2e097df9cc6f0363db8205bf5933f2fb0e285d60702a78c8208087954f3f1404",
+  "effective_analyzer_sha256": "4848b7c9f8c4098dda7514dd127e76910194ded04f7090ba1e651b9879d11093",
+  "amendments": ["AMENDMENT_001.json", "AMENDMENT_002.json", "AMENDMENT_003.json"],
+  "top1": {
+    "confirm_a": {
+      "frtc": "no_ascent|refresh",
+      "shared_prefix_no_dedup": "age_t08_and_noasc|refresh",
+      "direct_terminal_partial": "age_t16_and_noasc|refresh",
+      "successive_halving": "no_ascent|refresh"
+    },
+    "confirm_b": {
+      "frtc": "age_t04_and_noasc|refresh",
+      "shared_prefix_no_dedup": "age_t04_and_noasc|refresh",
+      "direct_terminal_partial": "no_ascent|refresh",
+      "successive_halving": "no_ascent|refresh"
+    },
+    "confirm_c": {
+      "frtc": "age_t04_and_noasc|refresh",
+      "shared_prefix_no_dedup": "age_t04_and_noasc|refresh",
+      "direct_terminal_partial": "age_t32_and_radius_r01|refresh",
+      "successive_halving": "no_ascent|refresh"
+    }
+  },
+  "note": "All selection rankings were fixed before any sealed-audit execution. Amendments document implementation corrections without changing the frozen protocol, allocation rules, methods, or endpoints."
+}

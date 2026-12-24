@@ -1,0 +1,114 @@
+{
+  "label": "Post-launch descriptive task-activity audit, not preregistered inference",
+  "purpose": "Reveal degenerate zero-reward workloads; retain all seeds without filtering.",
+  "cells": [
+    {
+      "layout": "small4",
+      "library": "native8",
+      "instances": 8,
+      "analytical_no_dedup_transitions": 6527,
+      "measured_frtc_transitions": 6344,
+      "instances_with_any_delivery": 8,
+      "instances_with_all_zero_reward": 0,
+      "mean_reward_over_all_policies_instances": 5.578125,
+      "mean_distinct_returns_per_instance": 4.5,
+      "largest_observed_return": 9.0
+    },
+    {
+      "layout": "small4",
+      "library": "event_time16",
+      "instances": 8,
+      "analytical_no_dedup_transitions": 8519,
+      "measured_frtc_transitions": 4955,
+      "instances_with_any_delivery": 8,
+      "instances_with_all_zero_reward": 0,
+      "mean_reward_over_all_policies_instances": 5.098958333333333,
+      "mean_distinct_returns_per_instance": 4.625,
+      "largest_observed_return": 9.0
+    },
+    {
+      "layout": "small4",
+      "library": "time16",
+      "instances": 8,
+      "analytical_no_dedup_transitions": 13568,
+      "measured_frtc_transitions": 13568,
+      "instances_with_any_delivery": 8,
+      "instances_with_all_zero_reward": 0,
+      "mean_reward_over_all_policies_instances": 5.630208333333333,
+      "mean_distinct_returns_per_instance": 4.875,
+      "largest_observed_return": 9.0
+    },
+    {
+      "layout": "medium8",
+      "library": "native8",
+      "instances": 8,
+      "analytical_no_dedup_transitions": 6647,
+      "measured_frtc_transitions": 6647,
+      "instances_with_any_delivery": 8,
+      "instances_with_all_zero_reward": 0,
+      "mean_reward_over_all_policies_instances": 9.015625,
+      "mean_distinct_returns_per_instance": 5.375,
+      "largest_observed_return": 13.0
+    },
+    {
+      "layout": "medium8",
+      "library": "event_time16",
+      "instances": 8,
+      "analytical_no_dedup_transitions": 7532,
+      "measured_frtc_transitions": 5030,
+      "instances_with_any_delivery": 8,
+      "instances_with_all_zero_reward": 0,
+      "mean_reward_over_all_policies_instances": 8.299479166666666,
+      "mean_distinct_returns_per_instance": 5.25,
+      "largest_observed_return": 13.0
+    },
+    {
+      "layout": "medium8",
+      "library": "time16",
+      "instances": 8,
+      "analytical_no_dedup_transitions": 13568,
+      "measured_frtc_transitions": 13568,
+      "instances_with_any_delivery": 8,
+      "instances_with_all_zero_reward": 0,
+      "mean_reward_over_all_policies_instances": 9.341145833333334,
+      "mean_distinct_returns_per_instance": 6.125,
+      "largest_observed_return": 13.0
+    },
+    {
+      "layout": "large16",
+      "library": "native8",
+      "instances": 8,
+      "analytical_no_dedup_transitions": 7028,
+      "measured_frtc_transitions": 6392,
+      "instances_with_any_delivery": 8,
+      "instances_with_all_zero_reward": 0,
+      "mean_reward_over_all_policies_instances": 9.994791666666666,
+      "mean_distinct_returns_per_instance": 5.875,
+      "largest_observed_return": 15.0
+    },
+    {
+      "layout": "large16",
+      "library": "event_time16",
+      "instances": 8,
+      "analytical_no_dedup_transitions": 7757,
+      "measured_frtc_transitions": 5807,
+      "instances_with_any_delivery": 8,
+      "instances_with_all_zero_reward": 0,
+      "mean_reward_over_all_policies_instances": 10.192708333333334,
+      "mean_distinct_returns_per_instance": 5.125,
+      "largest_observed_return": 15.0
+    },
+    {
+      "layout": "large16",
+      "library": "time16",
+      "instances": 8,
+      "analytical_no_dedup_transitions": 13568,
+      "measured_frtc_transitions": 13568,
+      "instances_with_any_delivery": 8,
+      "instances_with_all_zero_reward": 0,
+      "mean_reward_over_all_policies_instances": 10.049479166666666,
+      "mean_distinct_returns_per_instance": 6.625,
+      "largest_observed_return": 15.0
+    }
+  ]
+}

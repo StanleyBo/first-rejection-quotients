@@ -1,0 +1,12 @@
+{
+  "amended_utc": "2026-07-21T11:27:00Z",
+  "trigger": "All three shared-prefix stages raised NameError while constructing RUN_AUDIT.json after their simulator cost reconstruction and values.csv.gz write completed.",
+  "scope": "Audit-metadata serialization only",
+  "change": "Replace the invalid Python literal true with True for the cost_reconstruction_only metadata field.",
+  "old_runner_sha256": "9112ed0314a7ddfd8bc5da5ef598fb190a161ba32b4dd871c478fe4d5ca5d6eb",
+  "new_runner_sha256": "5e59eb6af78d68f18243fa23f096d858d47a7372ac62ca7cee98e48851505a42",
+  "protocol_changed": false,
+  "method_or_endpoint_changed": false,
+  "sealed_audit_state": "not_started",
+  "disposition": "Rerun all three shared-prefix stages from their frozen seed starts; overwrite their incomplete stage artifacts and retain this amendment with the original LOCK.json."
+}

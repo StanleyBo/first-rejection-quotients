@@ -1,0 +1,13 @@
+repetition,method,n_maps,transition_budget,used_transitions,raw_calls,continuation_calls,top1,sealed_top1_regret,sealed_top3_recall,sealed_spearman,full_policy_context_rollouts,map_policy_observations,per_policy_n,retained_terminal_map_policy_rows,terminal_seed,unused_transitions
+primary,frtc,195,2245862,2245862,2340,82350,age_t04_and_noasc|refresh,0.0,0.6666666666666666,0.9971414784441993,,,,,,
+primary,shared_prefix_no_dedup,19,2245862,2227435,228,78729,age_t08_and_noasc|refresh,0.0008986473967018682,1.0,0.9454560874931024,,,,,,18427
+primary,direct_complete_rounds,14,2245862,2104381,,,age_t08_and_noasc|refresh,0.0008986473967018682,1.0,0.9359498535632805,72576,,,,,
+primary,direct_terminal_tail,,2245862,2245641,,,age_t08_and_noasc|refresh,0.0008986473967018682,1.0,0.9373813974614689,76860,6405,"{'min': 14, 'median': 15.0, 'max': 15}",357,20501018,221
+validation_a,frtc,134,1599104,1599104,1608,58236,age_t04_and_noasc|refresh,0.0,1.0,0.9977571469184562,,,,,,
+validation_a,shared_prefix_no_dedup,12,1599104,1535500,144,52590,age_t32_and_radius_r04|refresh,0.008166574022605233,0.0,0.9577720553176268,,,,,,63604
+validation_a,direct_complete_rounds,10,1599104,1594953,,,age_t32_and_radius_r04|refresh,0.008166574022605233,0.0,0.9593738108774477,51840,,,,,
+validation_a,direct_terminal_tail,,1599104,1598638,,,age_t32_and_radius_r04|refresh,0.008166574022605233,0.0,0.959001599642189,51960,4330,"{'min': 10, 'median': 10.0, 'max': 11}",10,20531011,466
+validation_b,frtc,142,1611518,1611518,1704,59748,age_t04_and_noasc|refresh,0.0,1.0,0.9981573241421822,,,,,,
+validation_b,shared_prefix_no_dedup,12,1611518,1549463,144,54081,age_t04_and_noasc|refresh,0.0,1.0,0.9377923921836216,,,,,,62055
+validation_b,direct_complete_rounds,9,1611518,1526108,,,radius_r07_or_noasc|local,0.016560125995923713,0.3333333333333333,0.9793740009323085,46656,,,,,
+validation_b,direct_terminal_tail,,1611518,1610992,,,radius_r07_or_noasc|local,0.016560125995923713,0.0,0.9729590127701918,49452,4121,"{'min': 9, 'median': 10.0, 'max': 10}",233,20551010,526

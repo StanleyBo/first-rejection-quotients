@@ -1,0 +1,7 @@
+{
+  "path": "resampling_condition.py",
+  "locked_sha256": "5b2b9a94a3902abf0c162427103dd66ed6ddb332e72639203a46c4e410f3efc8",
+  "exported_sha256": "e164746497bc09b6adbd90df142d63071d32c74d1f258c2dc8e965f30c1d9586",
+  "scope": "Logical conditional-law witness; not imported by formal.py, core.py, train.py or actors.py. The source was edited after CODE_LOCK, while all frozen training/evaluation/model entries remain identical. Original CODE_LOCK is retained.",
+  "verification": "Current binary witness is rerun separately; no formal context or experimental design changed."
+}

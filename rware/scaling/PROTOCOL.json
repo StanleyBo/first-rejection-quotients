@@ -1,0 +1,26 @@
+{
+  "name": "rware_joint_state_scaling_v1",
+  "created": "2026-09-29",
+  "status": "specified_before_pilot_and_formal_outcomes",
+  "environment": "Native unmodified RWARE 2.0.0, centralized heuristic joint controllers, privileged full state",
+  "horizon": 64,
+  "layouts": {
+    "small4": {"shelf_columns": 3, "column_height": 3, "shelf_rows": 2, "n_agents": 4},
+    "medium8": {"shelf_columns": 5, "column_height": 3, "shelf_rows": 2, "n_agents": 8},
+    "large16": {"shelf_columns": 5, "column_height": 5, "shelf_rows": 3, "n_agents": 16}
+  },
+  "libraries": {
+    "native8": ["accept", "age32", "congestion", "allocation_change", "stalled3", "no_delivery15", "radius4", "load_stale"],
+    "event_time16": ["congestion@0", "congestion@16", "congestion@32", "congestion@48", "allocation_change@0", "allocation_change@16", "allocation_change@32", "allocation_change@48", "stalled3@0", "stalled3@16", "stalled3@32", "stalled3@48", "no_delivery15@0", "no_delivery15@16", "no_delivery15@32", "no_delivery15@48"],
+    "time16": ["time0", "time4", "time8", "time12", "time16", "time20", "time24", "time28", "time32", "time36", "time40", "time44", "time48", "time52", "time56", "time60"]
+  },
+  "fallbacks": ["dynamic_greedy", "reservation", "sticky_random"],
+  "methods": ["direct", "snapshot_memo_prekey", "frtc"],
+  "seed_blocks": {"pilot": {"start": 20970001, "n_per_layout": 1}, "formal": {"start": 20980001, "n_per_layout": 8}},
+  "design": "Every seed in each layout is evaluated under all three libraries and methods. Serial fresh worker processes; all six method orders balanced as closely as eight seeds allow. Same seeds paired across libraries; layout seed offsets 1000. No reward-based selection or seed exclusion.",
+  "timing": "One measured evaluation per seed/library/method, after untimed disjoint-seed warmup using the same layout/library. Initial context construction, imports, hashing, result serialization, comparison, and analysis excluded. Evaluation includes gate scoring, snapshotting, continuation execution, full trace construction and value reconstruction. Python GC collected before measured evaluation. No concurrent experiment workers.",
+  "memory": "Worker ru_maxrss is total process peak including imports and untimed warmup; report as process peak, not incremental algorithm-only allocation. Snapshot serialized byte total reported separately.",
+  "primary": "Complete trace and exact return equality of both reuse evaluators to independent direct execution for every policy and instance. Any mismatch stops execution and is retained as a failure.",
+  "secondary": ["All nine layout/library cells: paired geometric mean direct/FRTC wall-time ratio and memo/FRTC wall-time ratio", "Transition ratios, continuation calls, used first-rejection keys, serialized snapshot bytes, worker peak RSS", "Paired seed bootstrap 95% pointwise intervals for geometric mean wall-time ratios, 10000 draws, seed 933; descriptive, no best-cell superiority claim"],
+  "limitations": ["Eight seeds per layout is a small systems benchmark, not a powered policy-value study", "64-step horizon isolates joint-state/library scaling and does not establish long-horizon performance", "Robot count and map size change together; no causal attribution to robot count alone", "Same sufficient snapshot semantics and shared execution code across evaluators; validates evaluator orchestration, not correctness of the environment or controller", "Correct memoization is expected to match FRTC transition counts; a small timing difference is not algorithmic superiority", "All outcomes including slowdown, low reward, and low reuse are retained"]
+}

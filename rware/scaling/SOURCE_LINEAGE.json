@@ -1,0 +1,8 @@
+{
+  "base_source": "../strong_accept_experiments/warehouse_core.py",
+  "base_sha256": "b250797606752ef5764a928f55e4bfdeaf9880da64439bcb460e0d5217e21be6",
+  "derived_source": "warehouse_core.py",
+  "derived_sha256": "7f585172149913b7021e4af9f1451a85131176ef32dbaa5af460d5847285aa7c",
+  "change": "Add pure event@minimum_age conjunction gates; simulator/controller/evaluator implementation otherwise copied unchanged. Protocol replaces layout, horizon and gate library settings.",
+  "new_experiment_scope": "Systems scaling only; no claim of new formal ranking or selection inference."
+}

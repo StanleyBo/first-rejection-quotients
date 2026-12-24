@@ -1,0 +1,13 @@
+{
+  "locked_utc": "2026-07-21T11:50:00Z",
+  "execution_state": "not_started_at_lock",
+  "files": {
+    "PROTOCOL.json": "53ca346380af5e8d0f9173d40e5a88ee743046d09d56b5d97f291a28d75129a5",
+    "benchmark_engineering.py": "93f6fa9fe7cd0227ea045226cb945ff32ec93a5660b6ece1d2e19e5b9473b2bc",
+    "analyze_engineering.py": "2b06600b1e6b34a7778c56f06513c72ac70d47b1074e1df655acee9bdd95fded",
+    "../frtc_large_library/PROTOCOL.json": "d55ccb5528d5441e8d95483b40aabe119dc7f782e2d2b627d76a5e9a6b744209",
+    "../frtc_large_library/run_frtc.py": "375dfb9c29d5808de276c6631cd2ce8a156a102a021853aaaf239e125b161902",
+    "../frtc_large_library/replay_structural_baselines.py": "618b97133a14489e503ab751ce9e2d84a270aad254108f5b2529949d709a9ebd"
+  },
+  "note": "The benchmark is isolated, single-worker, and post-confirmation; all metrics are retained regardless of direction."
+}

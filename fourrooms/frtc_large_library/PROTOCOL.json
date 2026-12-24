@@ -1,0 +1,96 @@
+{
+  "protocol_name": "first_rejection_transport_large_library_v1",
+  "status": "frozen_before_formal_selection_execution",
+  "locked_utc": "2026-07-20T08:13:00Z",
+  "objective": "Test whether exact first-rejection continuation transport can identify a high-value latching gate-fallback policy more efficiently than direct uniform full-policy evaluation under a matched environment-transition budget.",
+  "base_environment_protocol": "../unified_fourrooms/PROTOCOL.json",
+  "target_distribution": {
+    "failure": ["none", "support", "content", "joint"],
+    "severity": ["low", "medium", "high"],
+    "weights": "uniform over 12 failure-by-severity contexts"
+  },
+  "library": {
+    "gate_generator": {
+      "age_thresholds": [2, 4, 6, 8, 10, 12, 16, 20],
+      "radius_thresholds": [0, 1, 2, 3, 4, 5, 7, 9],
+      "gap_epsilons": [0.0, 0.25, 0.5, 0.75, 1.0, 1.5, 2.0, 3.0],
+      "radius_or_no_ascent": [0, 1, 2, 3, 4, 5, 7, 9],
+      "age_or_no_ascent": [2, 4, 6, 8, 10, 12, 16, 20],
+      "age_or_radius_age": [4, 8, 12, 16, 20, 24, 28, 32],
+      "age_or_radius_radius": [1, 2, 3, 4],
+      "age_and_radius_age": [4, 8, 12, 16, 20, 24, 28, 32],
+      "age_and_radius_radius": [1, 2, 3, 4],
+      "age_or_gap_age": [4, 8, 12, 16],
+      "age_or_gap_epsilon": [0.0, 0.5, 1.0, 2.0],
+      "radius_or_gap_radius": [1, 2, 3, 4],
+      "radius_or_gap_epsilon": [0.0, 0.5, 1.0, 2.0],
+      "age_and_no_ascent": [4, 8, 12, 16, 20, 24, 28]
+    },
+    "expected_gate_count": 144,
+    "fallbacks": ["stay", "local", "refresh"],
+    "expected_pair_count": 432,
+    "baseline": "always_accept|local"
+  },
+  "policy_semantics": {
+    "latching": true,
+    "raw_unavailable": "Every candidate gate fires and latches when the frozen value message has no feasible supported action.",
+    "fallback": "After first rejection, the declared fallback controls every remaining action.",
+    "refresh": "Fresh global BFS is recomputed at every fallback action and each solve counts as one extra planner call."
+  },
+  "utility": {
+    "lambda_per_extra_planner_call": 0.05,
+    "net": "success - lambda * (planner_calls - 1)",
+    "normalized": "(net + lambda * horizon) / (1 + lambda * horizon)",
+    "range": [0.0, 1.0]
+  },
+  "smoke": {
+    "seed_start": 20590001,
+    "n_requested_maps": 8,
+    "requirements": [
+      "FRTC reconstruction equals direct rollout for every valid map-policy value to absolute error <= 1e-12.",
+      "Generated gate and pair counts equal the declared counts.",
+      "At least 80 behaviorally distinct pair signatures appear on smoke maps; otherwise revise the library before freezing.",
+      "Every FRTC environment transition is counted once, including raw prefixes and each unique trigger-time-by-fallback continuation."
+    ]
+  },
+  "selection_repetitions": [
+    {"name": "primary", "seed_start": 20501001, "frtc_requested_maps": 240},
+    {"name": "validation_a", "seed_start": 20531001, "frtc_requested_maps": 160},
+    {"name": "validation_b", "seed_start": 20551001, "frtc_requested_maps": 160}
+  ],
+  "direct_budget_rule": "For each repetition, direct uniform full-policy evaluation receives exactly the realized FRTC environment-transition budget. It evaluates complete shared-map rounds over all 432 pairs and retains the largest complete prefix whose transition count does not exceed that budget. Any executed overshoot batch is excluded before outcomes are analyzed.",
+  "selection_rule": {
+    "score": "mean normalized utility over complete construct-valid map clusters",
+    "shortlist_size": 3,
+    "ties": "policy identifier ascending"
+  },
+  "certification": {
+    "seed_start": 20511001,
+    "n_requested_maps": 300,
+    "candidates": "union of the primary FRTC and primary direct top-3, plus baseline",
+    "interval": "paired map bootstrap with 20000 draws and Bonferroni one-sided 95% lower bounds separately within each procedure",
+    "selection": "Select the candidate with largest lower bound among candidates whose lower bound versus baseline is >= 0; otherwise deploy baseline."
+  },
+  "sealed_audit": {
+    "seed_start": 20521001,
+    "n_requested_maps": 300,
+    "policies": "all 432 pairs plus baseline evaluated by direct sustained rollouts",
+    "opened_after": "all three selection rankings and primary certification decisions are written"
+  },
+  "primary_success_criteria": {
+    "exact_reconstruction": true,
+    "minimum_behaviorally_distinct_pair_signatures": 100,
+    "primary_frtc_top1_regret_strictly_below_direct": true,
+    "frtc_top1_regret_wins_across_repetitions_at_least": 2,
+    "frtc_mean_top1_regret_strictly_below_direct": true,
+    "primary_frtc_deployed_regret_no_greater_than_direct": true,
+    "baseline_violations": 0,
+    "claim_rule": "A sample-efficiency advantage is claimed only if every criterion holds. Otherwise the negative result is retained."
+  },
+  "exclusions": [
+    "A seed is excluded only when any of the three frozen severity constructs is unavailable.",
+    "Validity is policy- and outcome-independent.",
+    "No candidate, seed, or repetition is removed after formal execution begins."
+  ],
+  "claim_boundary": "The experiment concerns latching gates in a finite deterministic FourRooms generative simulator. It does not establish an advantage for non-latching policies, unrestricted learned policies, or real-world deployment."
+}

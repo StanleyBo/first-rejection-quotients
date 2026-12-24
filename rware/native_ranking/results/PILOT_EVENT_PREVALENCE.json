@@ -1,0 +1,1390 @@
+{
+  "pilot_only": true,
+  "rows": [
+    {
+      "layout": "tiny2",
+      "seed": 20950001,
+      "steps": 100,
+      "first": {
+        "congestion": null,
+        "allocation_change": 21,
+        "stalled3": 35,
+        "request_change": 10,
+        "load_stale": 10,
+        "route_blocked": null
+      },
+      "counts": {
+        "congestion": 0,
+        "allocation_change": 40,
+        "stalled3": 65,
+        "request_change": 90,
+        "load_stale": 56,
+        "route_blocked": 0
+      }
+    },
+    {
+      "layout": "tiny2",
+      "seed": 20950002,
+      "steps": 100,
+      "first": {
+        "congestion": null,
+        "allocation_change": 25,
+        "stalled3": 32,
+        "request_change": 15,
+        "load_stale": 15,
+        "route_blocked": null
+      },
+      "counts": {
+        "congestion": 0,
+        "allocation_change": 73,
+        "stalled3": 68,
+        "request_change": 85,
+        "load_stale": 85,
+        "route_blocked": 0
+      }
+    },
+    {
+      "layout": "tiny2",
+      "seed": 20950003,
+      "steps": 100,
+      "first": {
+        "congestion": null,
+        "allocation_change": 25,
+        "stalled3": 36,
+        "request_change": 15,
+        "load_stale": 15,
+        "route_blocked": null
+      },
+      "counts": {
+        "congestion": 0,
+        "allocation_change": 71,
+        "stalled3": 64,
+        "request_change": 85,
+        "load_stale": 85,
+        "route_blocked": 0
+      }
+    },
+    {
+      "layout": "tiny2",
+      "seed": 20950004,
+      "steps": 100,
+      "first": {
+        "congestion": 4,
+        "allocation_change": null,
+        "stalled3": 8,
+        "request_change": null,
+        "load_stale": null,
+        "route_blocked": null
+      },
+      "counts": {
+        "congestion": 96,
+        "allocation_change": 0,
+        "stalled3": 92,
+        "request_change": 0,
+        "load_stale": 0,
+        "route_blocked": 0
+      }
+    },
+    {
+      "layout": "tiny2",
+      "seed": 20950005,
+      "steps": 100,
+      "first": {
+        "congestion": null,
+        "allocation_change": 29,
+        "stalled3": 32,
+        "request_change": 17,
+        "load_stale": 17,
+        "route_blocked": null
+      },
+      "counts": {
+        "congestion": 0,
+        "allocation_change": 71,
+        "stalled3": 68,
+        "request_change": 83,
+        "load_stale": 83,
+        "route_blocked": 0
+      }
+    },
+    {
+      "layout": "tiny2",
+      "seed": 20950006,
+      "steps": 100,
+      "first": {
+        "congestion": null,
+        "allocation_change": 22,
+        "stalled3": 38,
+        "request_change": 12,
+        "load_stale": 12,
+        "route_blocked": null
+      },
+      "counts": {
+        "congestion": 0,
+        "allocation_change": 39,
+        "stalled3": 62,
+        "request_change": 88,
+        "load_stale": 56,
+        "route_blocked": 0
+      }
+    },
+    {
+      "layout": "tiny2",
+      "seed": 20950007,
+      "steps": 100,
+      "first": {
+        "congestion": null,
+        "allocation_change": 21,
+        "stalled3": 35,
+        "request_change": 11,
+        "load_stale": 11,
+        "route_blocked": null
+      },
+      "counts": {
+        "congestion": 0,
+        "allocation_change": 40,
+        "stalled3": 65,
+        "request_change": 89,
+        "load_stale": 55,
+        "route_blocked": 0
+      }
+    },
+    {
+      "layout": "tiny2",
+      "seed": 20950008,
+      "steps": 100,
+      "first": {
+        "congestion": null,
+        "allocation_change": 22,
+        "stalled3": 33,
+        "request_change": 12,
+        "load_stale": 12,
+        "route_blocked": null
+      },
+      "counts": {
+        "congestion": 0,
+        "allocation_change": 74,
+        "stalled3": 67,
+        "request_change": 88,
+        "load_stale": 88,
+        "route_blocked": 0
+      }
+    },
+    {
+      "layout": "tiny2",
+      "seed": 20950009,
+      "steps": 100,
+      "first": {
+        "congestion": null,
+        "allocation_change": 26,
+        "stalled3": 32,
+        "request_change": 16,
+        "load_stale": 16,
+        "route_blocked": null
+      },
+      "counts": {
+        "congestion": 0,
+        "allocation_change": 37,
+        "stalled3": 68,
+        "request_change": 84,
+        "load_stale": 49,
+        "route_blocked": 0
+      }
+    },
+    {
+      "layout": "tiny2",
+      "seed": 20950010,
+      "steps": 100,
+      "first": {
+        "congestion": null,
+        "allocation_change": 24,
+        "stalled3": 30,
+        "request_change": 15,
+        "load_stale": 15,
+        "route_blocked": null
+      },
+      "counts": {
+        "congestion": 0,
+        "allocation_change": 38,
+        "stalled3": 70,
+        "request_change": 85,
+        "load_stale": 49,
+        "route_blocked": 0
+      }
+    },
+    {
+      "layout": "tiny2",
+      "seed": 20950011,
+      "steps": 100,
+      "first": {
+        "congestion": null,
+        "allocation_change": 28,
+        "stalled3": 40,
+        "request_change": 11,
+        "load_stale": 11,
+        "route_blocked": null
+      },
+      "counts": {
+        "congestion": 0,
+        "allocation_change": 36,
+        "stalled3": 60,
+        "request_change": 89,
+        "load_stale": 58,
+        "route_blocked": 0
+      }
+    },
+    {
+      "layout": "tiny2",
+      "seed": 20950012,
+      "steps": 100,
+      "first": {
+        "congestion": 3,
+        "allocation_change": 19,
+        "stalled3": 30,
+        "request_change": 10,
+        "load_stale": 10,
+        "route_blocked": null
+      },
+      "counts": {
+        "congestion": 2,
+        "allocation_change": 77,
+        "stalled3": 70,
+        "request_change": 90,
+        "load_stale": 89,
+        "route_blocked": 0
+      }
+    },
+    {
+      "layout": "tiny2",
+      "seed": 20950013,
+      "steps": 100,
+      "first": {
+        "congestion": 4,
+        "allocation_change": 28,
+        "stalled3": 42,
+        "request_change": 18,
+        "load_stale": 18,
+        "route_blocked": null
+      },
+      "counts": {
+        "congestion": 4,
+        "allocation_change": 36,
+        "stalled3": 58,
+        "request_change": 82,
+        "load_stale": 52,
+        "route_blocked": 0
+      }
+    },
+    {
+      "layout": "tiny2",
+      "seed": 20950014,
+      "steps": 100,
+      "first": {
+        "congestion": 2,
+        "allocation_change": 25,
+        "stalled3": 37,
+        "request_change": 15,
+        "load_stale": 15,
+        "route_blocked": null
+      },
+      "counts": {
+        "congestion": 1,
+        "allocation_change": 38,
+        "stalled3": 63,
+        "request_change": 85,
+        "load_stale": 52,
+        "route_blocked": 0
+      }
+    },
+    {
+      "layout": "tiny2",
+      "seed": 20950015,
+      "steps": 100,
+      "first": {
+        "congestion": null,
+        "allocation_change": 20,
+        "stalled3": 31,
+        "request_change": 13,
+        "load_stale": 13,
+        "route_blocked": null
+      },
+      "counts": {
+        "congestion": 0,
+        "allocation_change": 76,
+        "stalled3": 69,
+        "request_change": 87,
+        "load_stale": 87,
+        "route_blocked": 0
+      }
+    },
+    {
+      "layout": "tiny2",
+      "seed": 20950016,
+      "steps": 100,
+      "first": {
+        "congestion": null,
+        "allocation_change": 33,
+        "stalled3": 47,
+        "request_change": 12,
+        "load_stale": 12,
+        "route_blocked": null
+      },
+      "counts": {
+        "congestion": 0,
+        "allocation_change": 34,
+        "stalled3": 53,
+        "request_change": 88,
+        "load_stale": 60,
+        "route_blocked": 0
+      }
+    },
+    {
+      "layout": "tiny2",
+      "seed": 20950017,
+      "steps": 100,
+      "first": {
+        "congestion": 0,
+        "allocation_change": 24,
+        "stalled3": 38,
+        "request_change": 15,
+        "load_stale": 15,
+        "route_blocked": null
+      },
+      "counts": {
+        "congestion": 5,
+        "allocation_change": 38,
+        "stalled3": 62,
+        "request_change": 85,
+        "load_stale": 53,
+        "route_blocked": 0
+      }
+    },
+    {
+      "layout": "tiny2",
+      "seed": 20950018,
+      "steps": 100,
+      "first": {
+        "congestion": null,
+        "allocation_change": 19,
+        "stalled3": 32,
+        "request_change": 12,
+        "load_stale": 12,
+        "route_blocked": null
+      },
+      "counts": {
+        "congestion": 0,
+        "allocation_change": 76,
+        "stalled3": 68,
+        "request_change": 88,
+        "load_stale": 88,
+        "route_blocked": 0
+      }
+    },
+    {
+      "layout": "tiny2",
+      "seed": 20950019,
+      "steps": 100,
+      "first": {
+        "congestion": 5,
+        "allocation_change": null,
+        "stalled3": 8,
+        "request_change": null,
+        "load_stale": null,
+        "route_blocked": null
+      },
+      "counts": {
+        "congestion": 95,
+        "allocation_change": 0,
+        "stalled3": 92,
+        "request_change": 0,
+        "load_stale": 0,
+        "route_blocked": 0
+      }
+    },
+    {
+      "layout": "tiny2",
+      "seed": 20950020,
+      "steps": 100,
+      "first": {
+        "congestion": null,
+        "allocation_change": 24,
+        "stalled3": 27,
+        "request_change": 14,
+        "load_stale": 14,
+        "route_blocked": null
+      },
+      "counts": {
+        "congestion": 0,
+        "allocation_change": 76,
+        "stalled3": 73,
+        "request_change": 86,
+        "load_stale": 86,
+        "route_blocked": 0
+      }
+    },
+    {
+      "layout": "tiny2",
+      "seed": 20950021,
+      "steps": 100,
+      "first": {
+        "congestion": 16,
+        "allocation_change": 29,
+        "stalled3": 35,
+        "request_change": 19,
+        "load_stale": 19,
+        "route_blocked": null
+      },
+      "counts": {
+        "congestion": 1,
+        "allocation_change": 36,
+        "stalled3": 65,
+        "request_change": 81,
+        "load_stale": 47,
+        "route_blocked": 0
+      }
+    },
+    {
+      "layout": "tiny2",
+      "seed": 20950022,
+      "steps": 100,
+      "first": {
+        "congestion": 9,
+        "allocation_change": 41,
+        "stalled3": 51,
+        "request_change": 20,
+        "load_stale": 20,
+        "route_blocked": null
+      },
+      "counts": {
+        "congestion": 2,
+        "allocation_change": 30,
+        "stalled3": 49,
+        "request_change": 80,
+        "load_stale": 54,
+        "route_blocked": 0
+      }
+    },
+    {
+      "layout": "tiny2",
+      "seed": 20950023,
+      "steps": 100,
+      "first": {
+        "congestion": 14,
+        "allocation_change": 36,
+        "stalled3": 46,
+        "request_change": 16,
+        "load_stale": 16,
+        "route_blocked": null
+      },
+      "counts": {
+        "congestion": 1,
+        "allocation_change": 32,
+        "stalled3": 54,
+        "request_change": 84,
+        "load_stale": 56,
+        "route_blocked": 0
+      }
+    },
+    {
+      "layout": "tiny2",
+      "seed": 20950024,
+      "steps": 100,
+      "first": {
+        "congestion": 13,
+        "allocation_change": 24,
+        "stalled3": 35,
+        "request_change": 16,
+        "load_stale": 16,
+        "route_blocked": null
+      },
+      "counts": {
+        "congestion": 1,
+        "allocation_change": 72,
+        "stalled3": 65,
+        "request_change": 84,
+        "load_stale": 84,
+        "route_blocked": 0
+      }
+    },
+    {
+      "layout": "tiny2",
+      "seed": 20950025,
+      "steps": 100,
+      "first": {
+        "congestion": null,
+        "allocation_change": 23,
+        "stalled3": 28,
+        "request_change": 11,
+        "load_stale": 11,
+        "route_blocked": null
+      },
+      "counts": {
+        "congestion": 0,
+        "allocation_change": 76,
+        "stalled3": 72,
+        "request_change": 89,
+        "load_stale": 89,
+        "route_blocked": 0
+      }
+    },
+    {
+      "layout": "tiny2",
+      "seed": 20950026,
+      "steps": 100,
+      "first": {
+        "congestion": null,
+        "allocation_change": 19,
+        "stalled3": 22,
+        "request_change": 10,
+        "load_stale": 10,
+        "route_blocked": null
+      },
+      "counts": {
+        "congestion": 0,
+        "allocation_change": 81,
+        "stalled3": 78,
+        "request_change": 90,
+        "load_stale": 90,
+        "route_blocked": 0
+      }
+    },
+    {
+      "layout": "tiny2",
+      "seed": 20950027,
+      "steps": 100,
+      "first": {
+        "congestion": null,
+        "allocation_change": 22,
+        "stalled3": 32,
+        "request_change": 13,
+        "load_stale": 13,
+        "route_blocked": null
+      },
+      "counts": {
+        "congestion": 0,
+        "allocation_change": 39,
+        "stalled3": 68,
+        "request_change": 87,
+        "load_stale": 52,
+        "route_blocked": 0
+      }
+    },
+    {
+      "layout": "tiny2",
+      "seed": 20950028,
+      "steps": 100,
+      "first": {
+        "congestion": 14,
+        "allocation_change": 30,
+        "stalled3": 40,
+        "request_change": 20,
+        "load_stale": 20,
+        "route_blocked": null
+      },
+      "counts": {
+        "congestion": 1,
+        "allocation_change": 35,
+        "stalled3": 60,
+        "request_change": 80,
+        "load_stale": 49,
+        "route_blocked": 0
+      }
+    },
+    {
+      "layout": "tiny2",
+      "seed": 20950029,
+      "steps": 100,
+      "first": {
+        "congestion": 3,
+        "allocation_change": 30,
+        "stalled3": 35,
+        "request_change": 17,
+        "load_stale": 17,
+        "route_blocked": null
+      },
+      "counts": {
+        "congestion": 1,
+        "allocation_change": 69,
+        "stalled3": 65,
+        "request_change": 83,
+        "load_stale": 83,
+        "route_blocked": 0
+      }
+    },
+    {
+      "layout": "tiny2",
+      "seed": 20950030,
+      "steps": 100,
+      "first": {
+        "congestion": null,
+        "allocation_change": 31,
+        "stalled3": 34,
+        "request_change": 18,
+        "load_stale": 18,
+        "route_blocked": null
+      },
+      "counts": {
+        "congestion": 0,
+        "allocation_change": 69,
+        "stalled3": 66,
+        "request_change": 82,
+        "load_stale": 82,
+        "route_blocked": 0
+      }
+    },
+    {
+      "layout": "tiny2",
+      "seed": 20950031,
+      "steps": 100,
+      "first": {
+        "congestion": 2,
+        "allocation_change": 22,
+        "stalled3": 33,
+        "request_change": 12,
+        "load_stale": 12,
+        "route_blocked": null
+      },
+      "counts": {
+        "congestion": 1,
+        "allocation_change": 74,
+        "stalled3": 67,
+        "request_change": 88,
+        "load_stale": 88,
+        "route_blocked": 0
+      }
+    },
+    {
+      "layout": "tiny2",
+      "seed": 20950032,
+      "steps": 100,
+      "first": {
+        "congestion": 3,
+        "allocation_change": 20,
+        "stalled3": 37,
+        "request_change": 12,
+        "load_stale": 12,
+        "route_blocked": null
+      },
+      "counts": {
+        "congestion": 1,
+        "allocation_change": 73,
+        "stalled3": 63,
+        "request_change": 88,
+        "load_stale": 87,
+        "route_blocked": 0
+      }
+    },
+    {
+      "layout": "small4",
+      "seed": 20951001,
+      "steps": 100,
+      "first": {
+        "congestion": 12,
+        "allocation_change": 23,
+        "stalled3": 55,
+        "request_change": 15,
+        "load_stale": 15,
+        "route_blocked": null
+      },
+      "counts": {
+        "congestion": 1,
+        "allocation_change": 40,
+        "stalled3": 45,
+        "request_change": 85,
+        "load_stale": 61,
+        "route_blocked": 0
+      }
+    },
+    {
+      "layout": "small4",
+      "seed": 20951002,
+      "steps": 100,
+      "first": {
+        "congestion": 9,
+        "allocation_change": 34,
+        "stalled3": 55,
+        "request_change": 19,
+        "load_stale": 19,
+        "route_blocked": null
+      },
+      "counts": {
+        "congestion": 2,
+        "allocation_change": 65,
+        "stalled3": 45,
+        "request_change": 81,
+        "load_stale": 81,
+        "route_blocked": 0
+      }
+    },
+    {
+      "layout": "small4",
+      "seed": 20951003,
+      "steps": 100,
+      "first": {
+        "congestion": 4,
+        "allocation_change": 18,
+        "stalled3": 31,
+        "request_change": 10,
+        "load_stale": 10,
+        "route_blocked": null
+      },
+      "counts": {
+        "congestion": 96,
+        "allocation_change": 77,
+        "stalled3": 69,
+        "request_change": 90,
+        "load_stale": 90,
+        "route_blocked": 0
+      }
+    },
+    {
+      "layout": "small4",
+      "seed": 20951004,
+      "steps": 100,
+      "first": {
+        "congestion": null,
+        "allocation_change": 28,
+        "stalled3": 62,
+        "request_change": 17,
+        "load_stale": 17,
+        "route_blocked": null
+      },
+      "counts": {
+        "congestion": 0,
+        "allocation_change": 62,
+        "stalled3": 38,
+        "request_change": 83,
+        "load_stale": 83,
+        "route_blocked": 0
+      }
+    },
+    {
+      "layout": "small4",
+      "seed": 20951005,
+      "steps": 100,
+      "first": {
+        "congestion": 4,
+        "allocation_change": 33,
+        "stalled3": 92,
+        "request_change": 18,
+        "load_stale": 18,
+        "route_blocked": null
+      },
+      "counts": {
+        "congestion": 6,
+        "allocation_change": 39,
+        "stalled3": 8,
+        "request_change": 82,
+        "load_stale": 82,
+        "route_blocked": 0
+      }
+    },
+    {
+      "layout": "small4",
+      "seed": 20951006,
+      "steps": 100,
+      "first": {
+        "congestion": null,
+        "allocation_change": 17,
+        "stalled3": 40,
+        "request_change": 7,
+        "load_stale": 7,
+        "route_blocked": null
+      },
+      "counts": {
+        "congestion": 0,
+        "allocation_change": 73,
+        "stalled3": 60,
+        "request_change": 93,
+        "load_stale": 93,
+        "route_blocked": 0
+      }
+    },
+    {
+      "layout": "small4",
+      "seed": 20951007,
+      "steps": 100,
+      "first": {
+        "congestion": 1,
+        "allocation_change": 25,
+        "stalled3": 56,
+        "request_change": 15,
+        "load_stale": 15,
+        "route_blocked": null
+      },
+      "counts": {
+        "congestion": 1,
+        "allocation_change": 71,
+        "stalled3": 44,
+        "request_change": 85,
+        "load_stale": 85,
+        "route_blocked": 0
+      }
+    },
+    {
+      "layout": "small4",
+      "seed": 20951008,
+      "steps": 100,
+      "first": {
+        "congestion": null,
+        "allocation_change": 24,
+        "stalled3": 41,
+        "request_change": 14,
+        "load_stale": 14,
+        "route_blocked": null
+      },
+      "counts": {
+        "congestion": 0,
+        "allocation_change": 74,
+        "stalled3": 59,
+        "request_change": 86,
+        "load_stale": 86,
+        "route_blocked": 0
+      }
+    },
+    {
+      "layout": "small4",
+      "seed": 20951009,
+      "steps": 100,
+      "first": {
+        "congestion": 11,
+        "allocation_change": 26,
+        "stalled3": 57,
+        "request_change": 16,
+        "load_stale": 16,
+        "route_blocked": null
+      },
+      "counts": {
+        "congestion": 3,
+        "allocation_change": 60,
+        "stalled3": 43,
+        "request_change": 84,
+        "load_stale": 84,
+        "route_blocked": 0
+      }
+    },
+    {
+      "layout": "small4",
+      "seed": 20951010,
+      "steps": 100,
+      "first": {
+        "congestion": 0,
+        "allocation_change": 34,
+        "stalled3": 55,
+        "request_change": 18,
+        "load_stale": 18,
+        "route_blocked": null
+      },
+      "counts": {
+        "congestion": 9,
+        "allocation_change": 62,
+        "stalled3": 45,
+        "request_change": 82,
+        "load_stale": 82,
+        "route_blocked": 0
+      }
+    },
+    {
+      "layout": "small4",
+      "seed": 20951011,
+      "steps": 100,
+      "first": {
+        "congestion": 20,
+        "allocation_change": 25,
+        "stalled3": 45,
+        "request_change": 15,
+        "load_stale": 15,
+        "route_blocked": null
+      },
+      "counts": {
+        "congestion": 1,
+        "allocation_change": 75,
+        "stalled3": 55,
+        "request_change": 85,
+        "load_stale": 85,
+        "route_blocked": 0
+      }
+    },
+    {
+      "layout": "small4",
+      "seed": 20951012,
+      "steps": 100,
+      "first": {
+        "congestion": 40,
+        "allocation_change": 28,
+        "stalled3": 57,
+        "request_change": 17,
+        "load_stale": 17,
+        "route_blocked": null
+      },
+      "counts": {
+        "congestion": 1,
+        "allocation_change": 62,
+        "stalled3": 43,
+        "request_change": 83,
+        "load_stale": 83,
+        "route_blocked": 0
+      }
+    },
+    {
+      "layout": "small4",
+      "seed": 20951013,
+      "steps": 100,
+      "first": {
+        "congestion": 7,
+        "allocation_change": 19,
+        "stalled3": 52,
+        "request_change": 10,
+        "load_stale": 10,
+        "route_blocked": null
+      },
+      "counts": {
+        "congestion": 3,
+        "allocation_change": 72,
+        "stalled3": 48,
+        "request_change": 90,
+        "load_stale": 90,
+        "route_blocked": 0
+      }
+    },
+    {
+      "layout": "small4",
+      "seed": 20951014,
+      "steps": 100,
+      "first": {
+        "congestion": null,
+        "allocation_change": 22,
+        "stalled3": 43,
+        "request_change": 12,
+        "load_stale": 12,
+        "route_blocked": null
+      },
+      "counts": {
+        "congestion": 0,
+        "allocation_change": 69,
+        "stalled3": 57,
+        "request_change": 88,
+        "load_stale": 88,
+        "route_blocked": 0
+      }
+    },
+    {
+      "layout": "small4",
+      "seed": 20951015,
+      "steps": 100,
+      "first": {
+        "congestion": null,
+        "allocation_change": 18,
+        "stalled3": 55,
+        "request_change": 9,
+        "load_stale": 9,
+        "route_blocked": null
+      },
+      "counts": {
+        "congestion": 0,
+        "allocation_change": 80,
+        "stalled3": 45,
+        "request_change": 91,
+        "load_stale": 91,
+        "route_blocked": 0
+      }
+    },
+    {
+      "layout": "small4",
+      "seed": 20951016,
+      "steps": 100,
+      "first": {
+        "congestion": 6,
+        "allocation_change": 27,
+        "stalled3": 48,
+        "request_change": 11,
+        "load_stale": 11,
+        "route_blocked": null
+      },
+      "counts": {
+        "congestion": 1,
+        "allocation_change": 64,
+        "stalled3": 52,
+        "request_change": 89,
+        "load_stale": 89,
+        "route_blocked": 0
+      }
+    },
+    {
+      "layout": "small4",
+      "seed": 20951017,
+      "steps": 100,
+      "first": {
+        "congestion": 1,
+        "allocation_change": 22,
+        "stalled3": 47,
+        "request_change": 13,
+        "load_stale": 13,
+        "route_blocked": null
+      },
+      "counts": {
+        "congestion": 7,
+        "allocation_change": 76,
+        "stalled3": 53,
+        "request_change": 87,
+        "load_stale": 87,
+        "route_blocked": 0
+      }
+    },
+    {
+      "layout": "small4",
+      "seed": 20951018,
+      "steps": 100,
+      "first": {
+        "congestion": null,
+        "allocation_change": 26,
+        "stalled3": 56,
+        "request_change": 16,
+        "load_stale": 16,
+        "route_blocked": null
+      },
+      "counts": {
+        "congestion": 0,
+        "allocation_change": 37,
+        "stalled3": 44,
+        "request_change": 84,
+        "load_stale": 61,
+        "route_blocked": 0
+      }
+    },
+    {
+      "layout": "small4",
+      "seed": 20951019,
+      "steps": 100,
+      "first": {
+        "congestion": 3,
+        "allocation_change": 17,
+        "stalled3": 50,
+        "request_change": 10,
+        "load_stale": 10,
+        "route_blocked": null
+      },
+      "counts": {
+        "congestion": 3,
+        "allocation_change": 73,
+        "stalled3": 50,
+        "request_change": 90,
+        "load_stale": 89,
+        "route_blocked": 0
+      }
+    },
+    {
+      "layout": "small4",
+      "seed": 20951020,
+      "steps": 100,
+      "first": {
+        "congestion": null,
+        "allocation_change": 26,
+        "stalled3": 57,
+        "request_change": 16,
+        "load_stale": 16,
+        "route_blocked": null
+      },
+      "counts": {
+        "congestion": 0,
+        "allocation_change": 67,
+        "stalled3": 43,
+        "request_change": 84,
+        "load_stale": 84,
+        "route_blocked": 0
+      }
+    },
+    {
+      "layout": "small4",
+      "seed": 20951021,
+      "steps": 100,
+      "first": {
+        "congestion": null,
+        "allocation_change": 15,
+        "stalled3": 40,
+        "request_change": 8,
+        "load_stale": 8,
+        "route_blocked": null
+      },
+      "counts": {
+        "congestion": 0,
+        "allocation_change": 75,
+        "stalled3": 60,
+        "request_change": 92,
+        "load_stale": 92,
+        "route_blocked": 0
+      }
+    },
+    {
+      "layout": "small4",
+      "seed": 20951022,
+      "steps": 100,
+      "first": {
+        "congestion": 13,
+        "allocation_change": 43,
+        "stalled3": 65,
+        "request_change": 18,
+        "load_stale": 18,
+        "route_blocked": null
+      },
+      "counts": {
+        "congestion": 2,
+        "allocation_change": 54,
+        "stalled3": 35,
+        "request_change": 82,
+        "load_stale": 82,
+        "route_blocked": 0
+      }
+    },
+    {
+      "layout": "small4",
+      "seed": 20951023,
+      "steps": 100,
+      "first": {
+        "congestion": 14,
+        "allocation_change": 21,
+        "stalled3": 44,
+        "request_change": 10,
+        "load_stale": 10,
+        "route_blocked": null
+      },
+      "counts": {
+        "congestion": 1,
+        "allocation_change": 76,
+        "stalled3": 56,
+        "request_change": 90,
+        "load_stale": 90,
+        "route_blocked": 0
+      }
+    },
+    {
+      "layout": "small4",
+      "seed": 20951024,
+      "steps": 100,
+      "first": {
+        "congestion": 7,
+        "allocation_change": 16,
+        "stalled3": 26,
+        "request_change": 16,
+        "load_stale": 16,
+        "route_blocked": null
+      },
+      "counts": {
+        "congestion": 93,
+        "allocation_change": 84,
+        "stalled3": 74,
+        "request_change": 84,
+        "load_stale": 46,
+        "route_blocked": 0
+      }
+    },
+    {
+      "layout": "small4",
+      "seed": 20951025,
+      "steps": 100,
+      "first": {
+        "congestion": null,
+        "allocation_change": 18,
+        "stalled3": 40,
+        "request_change": 9,
+        "load_stale": 9,
+        "route_blocked": null
+      },
+      "counts": {
+        "congestion": 0,
+        "allocation_change": 76,
+        "stalled3": 60,
+        "request_change": 91,
+        "load_stale": 91,
+        "route_blocked": 0
+      }
+    },
+    {
+      "layout": "small4",
+      "seed": 20951026,
+      "steps": 100,
+      "first": {
+        "congestion": 8,
+        "allocation_change": 24,
+        "stalled3": 43,
+        "request_change": 14,
+        "load_stale": 14,
+        "route_blocked": null
+      },
+      "counts": {
+        "congestion": 1,
+        "allocation_change": 74,
+        "stalled3": 57,
+        "request_change": 86,
+        "load_stale": 86,
+        "route_blocked": 0
+      }
+    },
+    {
+      "layout": "small4",
+      "seed": 20951027,
+      "steps": 100,
+      "first": {
+        "congestion": 6,
+        "allocation_change": 23,
+        "stalled3": 32,
+        "request_change": 12,
+        "load_stale": 12,
+        "route_blocked": null
+      },
+      "counts": {
+        "congestion": 3,
+        "allocation_change": 74,
+        "stalled3": 68,
+        "request_change": 88,
+        "load_stale": 88,
+        "route_blocked": 0
+      }
+    },
+    {
+      "layout": "small4",
+      "seed": 20951028,
+      "steps": 100,
+      "first": {
+        "congestion": null,
+        "allocation_change": 22,
+        "stalled3": 44,
+        "request_change": 12,
+        "load_stale": 12,
+        "route_blocked": null
+      },
+      "counts": {
+        "congestion": 0,
+        "allocation_change": 78,
+        "stalled3": 56,
+        "request_change": 88,
+        "load_stale": 88,
+        "route_blocked": 0
+      }
+    },
+    {
+      "layout": "small4",
+      "seed": 20951029,
+      "steps": 100,
+      "first": {
+        "congestion": null,
+        "allocation_change": 31,
+        "stalled3": 47,
+        "request_change": 17,
+        "load_stale": 17,
+        "route_blocked": null
+      },
+      "counts": {
+        "congestion": 0,
+        "allocation_change": 35,
+        "stalled3": 53,
+        "request_change": 83,
+        "load_stale": 55,
+        "route_blocked": 0
+      }
+    },
+    {
+      "layout": "small4",
+      "seed": 20951030,
+      "steps": 100,
+      "first": {
+        "congestion": 2,
+        "allocation_change": 26,
+        "stalled3": 43,
+        "request_change": 17,
+        "load_stale": 17,
+        "route_blocked": null
+      },
+      "counts": {
+        "congestion": 5,
+        "allocation_change": 70,
+        "stalled3": 57,
+        "request_change": 83,
+        "load_stale": 83,
+        "route_blocked": 0
+      }
+    },
+    {
+      "layout": "small4",
+      "seed": 20951031,
+      "steps": 100,
+      "first": {
+        "congestion": 3,
+        "allocation_change": 19,
+        "stalled3": 41,
+        "request_change": 12,
+        "load_stale": 12,
+        "route_blocked": null
+      },
+      "counts": {
+        "congestion": 1,
+        "allocation_change": 41,
+        "stalled3": 59,
+        "request_change": 88,
+        "load_stale": 57,
+        "route_blocked": 0
+      }
+    },
+    {
+      "layout": "small4",
+      "seed": 20951032,
+      "steps": 100,
+      "first": {
+        "congestion": 0,
+        "allocation_change": 29,
+        "stalled3": 63,
+        "request_change": 15,
+        "load_stale": 15,
+        "route_blocked": null
+      },
+      "counts": {
+        "congestion": 6,
+        "allocation_change": 36,
+        "stalled3": 37,
+        "request_change": 85,
+        "load_stale": 62,
+        "route_blocked": 0
+      }
+    }
+  ],
+  "summary": {
+    "tiny2": {
+      "n": 32,
+      "event_prevalence": {
+        "congestion": 0.4375,
+        "allocation_change": 0.9375,
+        "stalled3": 1.0,
+        "request_change": 0.9375,
+        "load_stale": 0.9375,
+        "route_blocked": 0.0
+      },
+      "event_step_medians": {
+        "congestion": 4,
+        "allocation_change": 24,
+        "stalled3": 34,
+        "request_change": 14,
+        "load_stale": 14,
+        "route_blocked": null
+      }
+    },
+    "small4": {
+      "n": 32,
+      "event_prevalence": {
+        "congestion": 0.65625,
+        "allocation_change": 1.0,
+        "stalled3": 1.0,
+        "request_change": 1.0,
+        "load_stale": 1.0,
+        "route_blocked": 0.0
+      },
+      "event_step_medians": {
+        "congestion": 6,
+        "allocation_change": 24,
+        "stalled3": 47,
+        "request_change": 14,
+        "load_stale": 14,
+        "route_blocked": null
+      }
+    }
+  },
+  "interpretation": "Event rates guide stratum feasibility only; no policy outcomes or formal inference are inspected."
+}

@@ -1,0 +1,36 @@
+{
+  "protocol_name": "frtc_post_confirmation_structural_replay_v1",
+  "status": "post-confirmation robustness protocol written after the sealed audit was opened",
+  "scope": "Deterministic replay on the frozen selection seed streams. This analysis is descriptive robustness evidence and does not alter the original locks, primary success criteria, selection decisions, certification decisions, or sealed-audit status.",
+  "parent_protocol": "PROTOCOL.json",
+  "parent_protocol_sha256": "d55ccb5528d5441e8d95483b40aabe119dc7f782e2d2b627d76a5e9a6b744209",
+  "methods": {
+    "shared_prefix_no_dedup": {
+      "definition": "For each map and failure-by-severity context, run the common raw backbone once. For every nominal rejecting gate-fallback policy, execute its continuation independently from the gate checkpoint, even when another gate has the same checkpoint and fallback. Never-rejecting policies read the raw return.",
+      "purpose": "Isolate ordinary raw-prefix reuse from the additional checkpoint-fallback quotient deduplication used by FRTC.",
+      "budget": "Use the corresponding realized FRTC environment-transition ceiling from the frozen selection block and retain the largest complete prefix of construct-valid maps whose structural replay cost fits.",
+      "outcomes": "Read exact map-policy utilities from the frozen FRTC selection matrices; simulator replay is used only to reconstruct structural transition and query costs."
+    },
+    "direct_terminal_tail": {
+      "definition": "Keep every complete map round already retained by the frozen uniform-direct evaluation, then visit policies on the first excluded construct-valid map in a fixed SHA-256 order and retain every rollout that can be started while reserving the worst-case 600 transitions.",
+      "ordering": "Ascending SHA-256 of parent_protocol_sha256, repetition name, method name, map seed, and policy identifier; policy identifier breaks hash ties.",
+      "reserve_rule": "Do not start a map-policy rollout when fewer than 600 transitions remain. A completed rollout is charged its realized transition count.",
+      "score": "Unweighted mean normalized utility over every observed map for each policy; policy identifier ascending breaks score ties.",
+      "purpose": "Test whether the complete-round direct result depends on discarding the entire terminal partial map round."
+    }
+  },
+  "metrics": [
+    "environment transitions",
+    "raw, continuation, or full-policy query counts",
+    "construct-valid maps or per-policy sample-count range",
+    "sealed-audit top-1 regret",
+    "sealed-audit top-3 recall",
+    "sealed-audit Spearman correlation"
+  ],
+  "sealed_audit_role": "The already-open 257-map audit supplies a fixed external value reference. Because this replay protocol was written after it was opened, no result is described as prospective, preregistered, independently confirmed, or newly certified.",
+  "fixed_choices": {
+    "successive_halving": "Not run in v1. It changes the estimand from full-library value recovery to adaptive best-arm identification and introduces post-confirmation allocation choices.",
+    "variant_selection": "No alternative hash order, reserve, stage allocation, weighting rule, or tie-break is selected after viewing replay results.",
+    "original_artifacts": "Original protocol, locks, runner outputs, decisions, certification, and ANALYSIS.json remain unchanged."
+  }
+}

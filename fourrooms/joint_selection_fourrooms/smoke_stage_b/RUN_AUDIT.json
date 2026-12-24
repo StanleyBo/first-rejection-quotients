@@ -1,0 +1,11 @@
+{
+  "completed_utc": "2026-07-20T06:47:29.670329+00:00",
+  "seed_start": 20490001,
+  "n_requested_maps": 4,
+  "n_policy_context_cells": 192,
+  "n_rows": 768,
+  "n_valid_rows": 576,
+  "protocol_sha256": "27ace4b33867b78114f253748e96e80a1f4a7c579b9f60d42a5e42c25bdc60a9",
+  "runner_sha256": "bfe8667d6e5abdb3505971911c748adb57a9043790f6fe7d176f6d5803ecdd47",
+  "base_runner_sha256": "9fb567d6f9c52aa59d0bfb6094713d81faa81d99f34299589ceb5d27691ef7e4"
+}

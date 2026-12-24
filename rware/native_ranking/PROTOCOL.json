@@ -1,0 +1,38 @@
+{
+  "name": "rware_natural_event_conditioned_monitor_recovery_v1",
+  "status": "frozen_after_independent_feasibility_pilot_before_formal_outcomes",
+  "environment": "RWARE 2.0.0 native dynamics; no injected obstacles or curated failures",
+  "horizon": 100,
+  "layouts": {
+    "tiny2": {"shelf_columns": 3, "column_height": 3, "shelf_rows": 1, "n_agents": 2},
+    "small4": {"shelf_columns": 3, "column_height": 3, "shelf_rows": 2, "n_agents": 4}
+  },
+  "libraries": {
+    "native8": ["accept", "age32", "congestion", "allocation_change", "stalled3", "no_delivery15", "radius4", "load_stale"]
+  },
+  "fallbacks": ["dynamic_greedy", "reservation", "sticky_random"],
+  "seed_blocks": {
+    "pilot": {"start": 20950001, "n_per_layout": 32},
+    "formal": {"start": 20960001, "n_per_layout": 256}
+  },
+  "natural_event_labels": ["congestion", "allocation_change", "stalled3", "request_change", "load_stale"],
+  "baseline": "common no-intervention advice trajectory on the same seeded instance",
+  "primary_estimand": "fraction of gate-pair by fallback-pair comparisons whose paired mean delivery-reward difference reverses sign across fallbacks, with each directional difference at least 0.25 deliveries in magnitude",
+  "secondary_estimands": ["gate rankings by fallback and layout", "event-stratified gate contrasts by advice-baseline congestion flag", "first-rejection and fallback-use distributions", "FRTC transition compression on the same instances"],
+  "analysis": {
+    "unit": "seeded instance, with policies paired within seed",
+    "report": "all gates, all fallbacks, event prevalence, all gate-pair/fallback-pair contrasts, and both layouts",
+    "bootstrap_draws": 10000,
+    "bootstrap_seed": 932,
+    "practical_reversal_margin_deliveries": 0.25,
+    "bootstrap": "paired instance-cluster draws within layout; layouts equally weighted",
+    "multiplicity": "the primary endpoint is a prespecified reversal fraction; secondary contrasts are exploratory and receive pointwise descriptive intervals"
+  },
+  "constraints": [
+    "Gate library and outcomes are not tuned from formal seeds",
+    "Event strata are defined only from the shared advice trajectory before intervention",
+    "Event-stratified associations are not causal effects of the event",
+    "All formal seeds and both layouts are retained regardless of reward or event incidence",
+    "No claim of strong-accept outcome is made from this experiment"
+  ]
+}

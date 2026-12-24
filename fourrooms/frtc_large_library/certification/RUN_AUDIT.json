@@ -1,0 +1,21 @@
+{
+  "completed_utc": "2026-07-20T08:20:16.604690+00:00",
+  "protocol_path": "PROTOCOL.json",
+  "protocol_sha256": "d55ccb5528d5441e8d95483b40aabe119dc7f782e2d2b627d76a5e9a6b744209",
+  "runner_sha256": "375dfb9c29d5808de276c6631cd2ce8a156a102a021853aaaf239e125b161902",
+  "method": "direct_sustained_rollout",
+  "stage": "certification",
+  "seed_start": 20511001,
+  "n_requested_maps": 300,
+  "n_policies": 5,
+  "policies": [
+    "age_t04_and_noasc|refresh",
+    "age_t08_and_noasc|refresh",
+    "age_t32_and_radius_r02|refresh",
+    "always_accept|local",
+    "no_ascent|refresh"
+  ],
+  "n_valid_maps": 240,
+  "n_rows": 1200,
+  "environment_transition_budget": 309091
+}

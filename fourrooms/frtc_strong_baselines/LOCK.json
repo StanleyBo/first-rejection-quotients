@@ -1,0 +1,21 @@
+{
+  "locked_utc": "2026-07-21T11:23:02Z",
+  "formal_execution_state": "not_started_at_lock",
+  "files": {
+    "PROTOCOL.json": "6a22de1b819632cb79f1168e03609d447e4274245cbaf64403908fae4601dc1a",
+    "run_strong_baselines.py": "9112ed0314a7ddfd8bc5da5ef598fb190a161ba32b4dd871c478fe4d5ca5d6eb",
+    "analyze_strong_baselines.py": "c795a1a33c766349183579e69282a4c703afb4f4fd691fff71a04fc17c059397",
+    "../frtc_large_library/PROTOCOL.json": "d55ccb5528d5441e8d95483b40aabe119dc7f782e2d2b627d76a5e9a6b744209",
+    "../frtc_large_library/run_frtc.py": "375dfb9c29d5808de276c6631cd2ce8a156a102a021853aaaf239e125b161902",
+    "../frtc_large_library/replay_structural_baselines.py": "618b97133a14489e503ab751ce9e2d84a270aad254108f5b2529949d709a9ebd",
+    "../unified_fourrooms/PROTOCOL.json": "97ac0b3cd74f5db9ad41a81241f0721d4325183f1b3a5114a54a8ac09d914bf1",
+    "../unified_fourrooms/run_factorial.py": "9fb567d6f9c52aa59d0bfb6094713d81faa81d99f34299589ceb5d27691ef7e4"
+  },
+  "selection_seed_starts": {
+    "confirm_a": 20601001,
+    "confirm_b": 20621001,
+    "confirm_c": 20641001
+  },
+  "sealed_audit_seed_start": 20661001,
+  "note": "No listed outcome was executed before this lock. All declared rules and negative results remain fixed after this point."
+}

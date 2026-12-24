@@ -1,0 +1,55 @@
+{
+  "protocol_name": "prospective_frtc_strong_baselines_v1",
+  "status": "frozen_before_any_listed_seed_execution",
+  "created_utc": "2026-07-21T11:23:02Z",
+  "parent_protocol": "../frtc_large_library/PROTOCOL.json",
+  "objective": "Prospectively compare exact first-rejection quotient evaluation with prefix reuse without quotient deduplication, direct evaluation retaining a fixed-hash terminal partial matrix, and direct successive halving under matched realized FRTC transition ceilings.",
+  "estimand": "The best policy in the fixed 432-policy library under the parent protocol target distribution.",
+  "budget_unit": "environment transitions across all 12 paired failure-by-severity contexts",
+  "selection_blocks": [
+    {"name": "confirm_a", "seed_start": 20601001, "frtc_requested_maps": 160},
+    {"name": "confirm_b", "seed_start": 20621001, "frtc_requested_maps": 160},
+    {"name": "confirm_c", "seed_start": 20641001, "frtc_requested_maps": 160}
+  ],
+  "methods": {
+    "frtc": "Run the parent exact FRTC evaluator on every requested map; its realized transition count defines the matched ceiling within each block.",
+    "shared_prefix_no_dedup": "Run one raw backbone per context but one continuation for every rejecting nominal gate-fallback pair. Retain the largest complete valid-map prefix within the matched ceiling. Values are pathwise-identical reconstructions from the FRTC matrix; structural costs are recomputed from simulator snapshots.",
+    "direct_terminal_partial": "Run direct sustained policies in complete shared-map rounds. If the next complete round exceeds the ceiling, retain a terminal policy prefix ordered by SHA-256(protocol hash, block, seed, policy). The retained prefix length is fixed from remaining budget using the 600-transition worst-case reserve before terminal outcomes are used.",
+    "successive_halving": "Direct sustained-rollout successive halving with fixed per-stage new-map targets [2,2,5,10,20,40,80,160,320], ceiling-half retention after each completed stage, identifier-ascending tie breaks, and no resurrection. All active policies share the maps of a stage. An unaffordable terminal map is executed but excluded from ranking."
+  },
+  "direct_max_policy_map_transitions": 600,
+  "successive_halving_stage_maps": [2, 2, 5, 10, 20, 40, 80, 160, 320],
+  "selection_rule": {
+    "score": "per-policy mean normalized utility over retained map clusters",
+    "top1": "largest score, then policy identifier ascending",
+    "shortlist_size": 3
+  },
+  "sealed_audit": {
+    "seed_start": 20661001,
+    "n_requested_maps": 180,
+    "policies": "all 432 candidates plus the parent baseline by direct sustained rollout",
+    "opened_after": "all selection outputs and SELECTION_LOCK.json exist"
+  },
+  "primary_endpoint": "sealed-audit top-1 regret",
+  "secondary_endpoints": [
+    "sealed top-3 recall",
+    "sealed Spearman correlation",
+    "retained map-policy observations",
+    "environment transitions",
+    "continuation or full-policy calls",
+    "wall-clock seconds",
+    "peak worker RSS"
+  ],
+  "primary_success_criteria": {
+    "frtc_regret_no_greater_than_every_baseline_in_at_least_two_blocks": true,
+    "frtc_mean_regret_no_greater_than_each_baseline_mean_regret": true,
+    "shared_prefix_to_frtc_call_ratio_at_least": 5.0,
+    "negative_results_retained": true
+  },
+  "exclusions": [
+    "A map seed is invalid only if any frozen severity construct is unavailable.",
+    "Validity is checked without policy outcomes and applies to all methods.",
+    "No seed, policy, stage, endpoint, or method may be changed after LOCK.json is written."
+  ],
+  "claim_boundary": "This confirms fixed-library selection efficiency for the declared deterministic latching FourRooms simulator. It does not establish unrestricted best-arm, non-latching, learned-policy, or transition-minimax optimality."
+}

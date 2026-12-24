@@ -1,0 +1,60 @@
+{
+  "protocol_name": "frtc_library_compression_audit_v1",
+  "status": "post-confirmation_outcome-free_structural_audit",
+  "frozen_utc": "2026-07-21T23:20:00Z",
+  "objective": "Determine whether first-rejection compression persists across gate families and random sublibraries rather than being driven only by the full predeclared 144-gate grid.",
+  "evidence_boundary": {
+    "policy_outcomes_used": false,
+    "selection_or_regret_used": false,
+    "source_maps": "the 195 construct-valid primary-selection maps already used by the frozen structural diagnostic",
+    "contexts_per_map": 12,
+    "unit_of_environmental_replication": "map",
+    "random_sublibrary_draws_are": "design-sensitivity draws over gates, not independent environment samples or confidence intervals"
+  },
+  "library": {
+    "expected_gate_count": 144,
+    "fallback_count": 3,
+    "fine_families": [
+      "age",
+      "radius",
+      "gap",
+      "no_ascent",
+      "radius_or_no_ascent",
+      "age_or_no_ascent",
+      "age_or_radius",
+      "age_and_radius",
+      "age_or_gap",
+      "radius_or_gap",
+      "age_and_no_ascent"
+    ],
+    "broad_families": {
+      "atomic": ["age", "radius", "gap", "no_ascent"],
+      "no-ascent logic": ["radius_or_no_ascent", "age_or_no_ascent", "age_and_no_ascent"],
+      "age-radius logic": ["age_or_radius", "age_and_radius"],
+      "gap logic": ["age_or_gap", "radius_or_gap"]
+    }
+  },
+  "random_sublibraries": {
+    "seed": 20260721,
+    "sizes": [12, 24, 36, 48, 72, 96, 108, 120, 144],
+    "draws_per_nonfull_size": 1000,
+    "sampling": "uniform without replacement from the 144 frozen gates; the full size has one deterministic draw"
+  },
+  "metrics": {
+    "suffix_dedup_gain": "sum rejecting gate instances / sum distinct first-rejection checkpoints; equal to shared-prefix continuation calls divided by FRTC continuation-edge calls for the three-fallback Cartesian library",
+    "direct_execution_compression": "direct policy executions / (raw backbone executions + continuation-edge executions)",
+    "shared_execution_compression": "(raw backbone executions + nominal rejecting-policy continuations) / (raw backbone executions + distinct-edge continuations)",
+    "edge_ratio": "(raw backbone executions + continuation-edge executions) / direct policy executions"
+  },
+  "paper_inclusion_gate": {
+    "purpose": "heuristic decision rule fixed before inspecting this audit; not a statistical hypothesis test",
+    "requirements": [
+      "all four broad families have aggregate suffix_dedup_gain greater than 1",
+      "at least three of four broad families have aggregate suffix_dedup_gain at least 1.5",
+      "at random sublibrary size 72, the 5th percentile is at least 3 for suffix_dedup_gain and at least 4 for direct_execution_compression",
+      "median random-sublibrary direct_execution_compression is nondecreasing over the declared sizes",
+      "the full-library replay exactly reproduces all 2,340 existing context-level checkpoint counts and the 84,690 backbone-plus-edge total"
+    ],
+    "action_if_failed": "retain results only as an internal audit and do not modify the manuscript"
+  }
+}

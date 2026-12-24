@@ -1,0 +1,69 @@
+{
+  "split": "confirmation",
+  "protocol_sha256": "97ac0b3cd74f5db9ad41a81241f0721d4325183f1b3a5114a54a8ac09d914bf1",
+  "n_requested_seeds": 500,
+  "n_valid_seed_severity_pairs": 1209,
+  "H1_support_minus_content_gate_interaction": {
+    "estimate": 0.36124794745484406,
+    "ci95": [
+      0.3218390804597701,
+      0.4014778325123153
+    ],
+    "passes": true
+  },
+  "H2_directional_contrasts": [
+    {
+      "contrast": "support:no_ascent-radius",
+      "failure": "support",
+      "comparator": "radius",
+      "n_map_clusters": 406,
+      "n_binary_pairs": 1209,
+      "estimate": 0.13464696223316913,
+      "ci95_lo": 0.10673234811165846,
+      "ci95_hi": 0.1642036124794746,
+      "p_raw": 8.552847072295026e-50,
+      "p_holm": 1.7105694144590052e-49
+    },
+    {
+      "contrast": "content:no_ascent-radius",
+      "failure": "content",
+      "comparator": "radius",
+      "n_map_clusters": 406,
+      "n_binary_pairs": 1209,
+      "estimate": -0.22660098522167488,
+      "ci95_lo": -0.26354679802955666,
+      "ci95_hi": -0.19129720853858784,
+      "p_raw": 6.588873714519077e-83,
+      "p_holm": 2.635549485807631e-82
+    },
+    {
+      "contrast": "support:no_ascent-age",
+      "failure": "support",
+      "comparator": "age",
+      "n_map_clusters": 406,
+      "n_binary_pairs": 1209,
+      "estimate": 0.06486042692939245,
+      "ci95_lo": 0.04433497536945813,
+      "ci95_hi": 0.0878489326765189,
+      "p_raw": 3.308722450212111e-24,
+      "p_holm": 3.308722450212111e-24
+    },
+    {
+      "contrast": "content:no_ascent-age",
+      "failure": "content",
+      "comparator": "age",
+      "n_map_clusters": 406,
+      "n_binary_pairs": 1209,
+      "estimate": -0.21715927750410507,
+      "ci95_lo": -0.25041050903119866,
+      "ci95_hi": -0.18472906403940886,
+      "p_raw": 2.698802673467014e-79,
+      "p_holm": 8.096408020401042e-79
+    }
+  ],
+  "H2_radius_sign_reversal_passes": true,
+  "H3_monotone_cells": 48,
+  "H3_total_cells": 48,
+  "H3_monotone_fraction": 1.0,
+  "implementation_audits_pass": true
+}

@@ -1,0 +1,45 @@
+{
+  "protocol_name": "frtc_engineering_v2_full_map_level",
+  "status": "locked_before_full_execution",
+  "locked_utc": "2026-07-21T20:29:00Z",
+  "evidence_role": "post-confirmation implementation characterization",
+  "parent_pilot_protocol": "PROTOCOL.json",
+  "construct_valid_maps": 8,
+  "paired_repetitions": 30,
+  "gate_counts": [36, 72, 144],
+  "fallback_count": 3,
+  "methods": ["frtc", "shared_prefix_no_dedup", "direct_full_library"],
+  "map_seeds": [20802001, 20802002, 20802003, 20802004, 20802005, 20802007, 20802008, 20802009],
+  "measurement": {
+    "independent_environment_unit": "map seed",
+    "repetitions_are": "paired timing replicates, not independent maps",
+    "per_map_timers": true,
+    "fresh_process_per_method": true,
+    "python_import_and_process_startup_excluded": true,
+    "garbage_collection": "Python default; state recorded in the system manifest",
+    "outlier_rule": "retain every completed timing",
+    "exactness_check": "FRTC, shared-prefix, and direct per-map value digests must match within every paired block"
+  },
+  "execution": {
+    "paired_block": "all three methods run sequentially on the same pinned physical core in SHA-256 order",
+    "parallelism_role": "sixteen paired blocks run concurrently only to reduce experiment turnaround; each evaluator remains single-process and single-threaded",
+    "parallel_paired_blocks": 16,
+    "physical_cpu_cores": [0, 4, 8, 12, 16, 20, 24, 28, 32, 36, 40, 44, 48, 52, 56, 60],
+    "core_selection_rule": "one physical core per distinct L3 cache domain; SMT siblings excluded",
+    "workers_per_evaluator": 1,
+    "thread_environment": {
+      "OMP_NUM_THREADS": 1,
+      "OPENBLAS_NUM_THREADS": 1,
+      "MKL_NUM_THREADS": 1
+    },
+    "frequency_governor_observed_at_lock": "schedutil",
+    "resume_rule": "reuse only a completed file whose phase, gate count, repetition, method, protocol hash, and runner hash match; otherwise stop"
+  },
+  "analysis": {
+    "within_map": ["method median", "IQR", "coefficient of variation", "paired speedup", "component shares", "distinct-edge ratio"],
+    "across_maps": ["all eight map estimates", "median", "IQR", "range", "map-level bootstrap interval"],
+    "associations": ["shared-prefix speedup versus distinct-edge ratio"],
+    "prohibited_pseudoreplication": "the 30 timing repetitions are never treated as 30 independent environment samples"
+  },
+  "claim_boundary": "The parallel launcher changes experiment throughput, not evaluator parallelism. Results characterize single-process evaluator wall time under the frozen sixteen-block background load and do not establish universal hardware speedups."
+}

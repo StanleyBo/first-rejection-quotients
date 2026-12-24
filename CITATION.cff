@@ -1,8 +1,34 @@
 cff-version: 1.2.0
 title: "Decision-Preserving First-Rejection Quotients for Monitor-Recovery Policy Evaluation: experiment archive"
-message: "If you use these experiments, please cite the accompanying paper and this archive."
+message: "If you use these materials, please cite the accompanying paper and this archive."
 type: software
 license: MIT
 repository-code: "https://github.com/StanleyBo/first-rejection-quotients"
 authors:
-  - name: "Anonymous"
+  - family-names: Hao
+    given-names: Zhuo
+  - family-names: Zhang
+    given-names: Yucheng
+  - family-names: Lu
+    given-names: Zaiwang
+  - family-names: Zhu
+    given-names: Zhenhua
+  - family-names: Li
+    given-names: Qingyang
+preferred-citation:
+  type: conference-paper
+  title: "Decision-Preserving First-Rejection Quotients for Monitor-Recovery Policy Evaluation"
+  authors:
+    - family-names: Hao
+      given-names: Zhuo
+    - family-names: Zhang
+      given-names: Yucheng
+    - family-names: Lu
+      given-names: Zaiwang
+    - family-names: Zhu
+      given-names: Zhenhua
+    - family-names: Li
+      given-names: Qingyang
+  year: 2027
+  conference:
+    name: "Findings of the 26th International Conference on Autonomous Agents and Multiagent Systems (AAMAS 2027)"

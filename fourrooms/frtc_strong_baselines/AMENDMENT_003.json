@@ -1,0 +1,14 @@
+{
+  "amended_utc": "2026-07-21T11:40:00Z",
+  "trigger": "Pre-lock consistency check found that the generic analyzer ranked every successive-halving arm by its unequal-sample mean, which could resurrect an eliminated arm and disagree with the frozen runner survivor.",
+  "scope": "Selection analyzer fidelity to the predeclared successive-halving rule",
+  "change": "Reconstruct the frozen elimination chain from stage row counts, use the runner's final survivor as top-1, and construct top-3 from the final elimination frontier without resurrecting arms.",
+  "old_analyzer_sha256": "c795a1a33c766349183579e69282a4c703afb4f4fd691fff71a04fc17c059397",
+  "new_analyzer_sha256": "4848b7c9f8c4098dda7514dd127e76910194ded04f7090ba1e651b9879d11093",
+  "protocol_changed": false,
+  "selection_algorithm_changed": false,
+  "endpoint_changed": false,
+  "selection_lock_state": "not_written",
+  "sealed_audit_state": "not_started",
+  "disposition": "Regenerate SELECTION_DECISIONS.json, verify runner/analyzer top-1 agreement, then lock decisions before any sealed-audit execution."
+}

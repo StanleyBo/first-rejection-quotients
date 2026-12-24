@@ -1,0 +1,19 @@
+{
+  "protocol_sha256": "d55ccb5528d5441e8d95483b40aabe119dc7f782e2d2b627d76a5e9a6b744209",
+  "n_gate_specs_expected": 144,
+  "n_pairs_expected": 432,
+  "n_policies_observed": 432,
+  "n_valid_maps": 5,
+  "n_common_map_policy_values": 2160,
+  "max_abs_frtc_minus_direct": 0.0,
+  "trace_token_mismatches": 0,
+  "behaviorally_distinct_pair_signatures": 177,
+  "frtc_transition_budget": 54468,
+  "direct_exhaustive_transition_budget": 740259,
+  "requirements": {
+    "exact_reconstruction": true,
+    "gate_count": true,
+    "behavioral_diversity": true
+  },
+  "all_pass": true
+}

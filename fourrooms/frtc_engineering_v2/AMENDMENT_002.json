@@ -1,0 +1,13 @@
+{
+  "amended_utc": "2026-07-21T20:29:00Z",
+  "trigger": "The pilot confirmed timing feasibility but the original aggregate output could not support the predeclared map-level analysis or a common exact-value check across all three methods.",
+  "changes_before_full_execution": [
+    "add per-map timers, counts, components, checksums, and value digests",
+    "use the same normalized-utility and trace-token digest for FRTC, shared-prefix, and direct",
+    "label direct full-policy time separately instead of assigning it to raw-backbone time",
+    "run paired blocks on sixteen pinned physical cores from distinct L3 cache domains to reduce turnaround while leaving each evaluator single-process and single-threaded",
+    "analyze timing repetitions within map and treat only the eight maps as environment units"
+  ],
+  "scientific_impact": "The full phase had not started. The gate subsets, maps, methods, repetitions, evaluator semantics, endpoints, and no-dropping rule are unchanged. Pilot files retain their original runner hashes and remain pilot-only.",
+  "boundary": "Concurrency is part of the frozen measurement apparatus and is not attributed as FRTC algorithmic parallel speedup."
+}

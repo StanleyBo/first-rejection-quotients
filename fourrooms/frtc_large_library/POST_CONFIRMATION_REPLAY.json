@@ -1,0 +1,209 @@
+{
+  "status": "post-confirmation deterministic robustness replay",
+  "generated_utc": "2026-07-21T11:01:41.623602+00:00",
+  "replay_protocol_sha256": "6049d194c7478f79db5b47ee3c927f01aa0282e1039c428699147ede42745eaf",
+  "parent_protocol_sha256": "d55ccb5528d5441e8d95483b40aabe119dc7f782e2d2b627d76a5e9a6b744209",
+  "script_sha256": "618b97133a14489e503ab751ce9e2d84a270aad254108f5b2529949d709a9ebd",
+  "input_sha256": {
+    "PROTOCOL.json": "d55ccb5528d5441e8d95483b40aabe119dc7f782e2d2b627d76a5e9a6b744209",
+    "ANALYSIS.json": "b51995ae90bac3a3c4f0caf41799ec879a332e3a996e94b15101d2ee2c6e29f2",
+    "sealed_audit/values.csv.gz": "a093ff5d82153ad886a6209a8806705a284b3847e5a17c4463336ab4687956f3",
+    "selection_primary_frtc/values.csv.gz": "ac9082e810cad0a859ac87286b1363646faae719c463f295ddd8b2ad7157984e",
+    "selection_primary_direct/values.csv.gz": "68af7a8cf4c1ad4b3c2b7ddda7ef06521b3f89c19bb05e43271e25d03d3dba7f",
+    "selection_validation_a_frtc/values.csv.gz": "a126b17b03f7250e8befac5f65c8718c15d267386fd8777b2167ce1de7c63103",
+    "selection_validation_a_direct/values.csv.gz": "526acaacbde195cfda5b086e7542eb8125d39fb41173afa3593ff4cacc99d47e",
+    "selection_validation_b_frtc/values.csv.gz": "69732384d7cbffb2e6a2c6e4596d47254ae1e3334bcbc8380ee8b73d58ef31b1",
+    "selection_validation_b_direct/values.csv.gz": "f96dfde77ce96ef4a0b53723bc07cc4b7bb41e5c2c6aee79a74311dfa38af28d"
+  },
+  "sealed_audit_role": "The already-open 257-map audit supplies a fixed external value reference. Because this replay protocol was written after it was opened, no result is described as prospective, preregistered, independently confirmed, or newly certified.",
+  "oracle": "age_t04_and_noasc|refresh",
+  "repetitions": {
+    "primary": {
+      "frtc": {
+        "method": "frtc",
+        "n_maps": 195,
+        "transition_budget": 2245862,
+        "used_transitions": 2245862,
+        "raw_calls": 2340,
+        "continuation_calls": 82350,
+        "top1": "age_t04_and_noasc|refresh",
+        "sealed_top1_regret": 0.0,
+        "sealed_top3_recall": 0.6666666666666666,
+        "sealed_spearman": 0.9971414784441993
+      },
+      "shared_prefix_no_dedup": {
+        "method": "shared_prefix_no_dedup",
+        "n_maps": 19,
+        "transition_budget": 2245862,
+        "used_transitions": 2227435,
+        "unused_transitions": 18427,
+        "raw_calls": 228,
+        "continuation_calls": 78729,
+        "top1": "age_t08_and_noasc|refresh",
+        "sealed_top1_regret": 0.0008986473967018682,
+        "sealed_top3_recall": 1.0,
+        "sealed_spearman": 0.9454560874931024
+      },
+      "direct_complete_rounds": {
+        "method": "direct_complete_rounds",
+        "n_maps": 14,
+        "transition_budget": 2245862,
+        "used_transitions": 2104381,
+        "full_policy_context_rollouts": 72576,
+        "top1": "age_t08_and_noasc|refresh",
+        "sealed_top1_regret": 0.0008986473967018682,
+        "sealed_top3_recall": 1.0,
+        "sealed_spearman": 0.9359498535632805
+      },
+      "direct_terminal_tail": {
+        "method": "direct_terminal_tail",
+        "terminal_seed": 20501018,
+        "transition_budget": 2245862,
+        "used_transitions": 2245641,
+        "unused_transitions": 221,
+        "retained_terminal_map_policy_rows": 357,
+        "map_policy_observations": 6405,
+        "full_policy_context_rollouts": 76860,
+        "per_policy_n": {
+          "min": 14,
+          "median": 15.0,
+          "max": 15
+        },
+        "top1": "age_t08_and_noasc|refresh",
+        "sealed_top1_regret": 0.0008986473967018682,
+        "sealed_top3_recall": 1.0,
+        "sealed_spearman": 0.9373813974614689
+      },
+      "transition_accounting_validation": {
+        "n_common_maps": 14,
+        "max_abs_direct_transition_difference": 0,
+        "exact": true
+      }
+    },
+    "validation_a": {
+      "frtc": {
+        "method": "frtc",
+        "n_maps": 134,
+        "transition_budget": 1599104,
+        "used_transitions": 1599104,
+        "raw_calls": 1608,
+        "continuation_calls": 58236,
+        "top1": "age_t04_and_noasc|refresh",
+        "sealed_top1_regret": 0.0,
+        "sealed_top3_recall": 1.0,
+        "sealed_spearman": 0.9977571469184562
+      },
+      "shared_prefix_no_dedup": {
+        "method": "shared_prefix_no_dedup",
+        "n_maps": 12,
+        "transition_budget": 1599104,
+        "used_transitions": 1535500,
+        "unused_transitions": 63604,
+        "raw_calls": 144,
+        "continuation_calls": 52590,
+        "top1": "age_t32_and_radius_r04|refresh",
+        "sealed_top1_regret": 0.008166574022605233,
+        "sealed_top3_recall": 0.0,
+        "sealed_spearman": 0.9577720553176268
+      },
+      "direct_complete_rounds": {
+        "method": "direct_complete_rounds",
+        "n_maps": 10,
+        "transition_budget": 1599104,
+        "used_transitions": 1594953,
+        "full_policy_context_rollouts": 51840,
+        "top1": "age_t32_and_radius_r04|refresh",
+        "sealed_top1_regret": 0.008166574022605233,
+        "sealed_top3_recall": 0.0,
+        "sealed_spearman": 0.9593738108774477
+      },
+      "direct_terminal_tail": {
+        "method": "direct_terminal_tail",
+        "terminal_seed": 20531011,
+        "transition_budget": 1599104,
+        "used_transitions": 1598638,
+        "unused_transitions": 466,
+        "retained_terminal_map_policy_rows": 10,
+        "map_policy_observations": 4330,
+        "full_policy_context_rollouts": 51960,
+        "per_policy_n": {
+          "min": 10,
+          "median": 10.0,
+          "max": 11
+        },
+        "top1": "age_t32_and_radius_r04|refresh",
+        "sealed_top1_regret": 0.008166574022605233,
+        "sealed_top3_recall": 0.0,
+        "sealed_spearman": 0.959001599642189
+      },
+      "transition_accounting_validation": {
+        "n_common_maps": 10,
+        "max_abs_direct_transition_difference": 0,
+        "exact": true
+      }
+    },
+    "validation_b": {
+      "frtc": {
+        "method": "frtc",
+        "n_maps": 142,
+        "transition_budget": 1611518,
+        "used_transitions": 1611518,
+        "raw_calls": 1704,
+        "continuation_calls": 59748,
+        "top1": "age_t04_and_noasc|refresh",
+        "sealed_top1_regret": 0.0,
+        "sealed_top3_recall": 1.0,
+        "sealed_spearman": 0.9981573241421822
+      },
+      "shared_prefix_no_dedup": {
+        "method": "shared_prefix_no_dedup",
+        "n_maps": 12,
+        "transition_budget": 1611518,
+        "used_transitions": 1549463,
+        "unused_transitions": 62055,
+        "raw_calls": 144,
+        "continuation_calls": 54081,
+        "top1": "age_t04_and_noasc|refresh",
+        "sealed_top1_regret": 0.0,
+        "sealed_top3_recall": 1.0,
+        "sealed_spearman": 0.9377923921836216
+      },
+      "direct_complete_rounds": {
+        "method": "direct_complete_rounds",
+        "n_maps": 9,
+        "transition_budget": 1611518,
+        "used_transitions": 1526108,
+        "full_policy_context_rollouts": 46656,
+        "top1": "radius_r07_or_noasc|local",
+        "sealed_top1_regret": 0.016560125995923713,
+        "sealed_top3_recall": 0.3333333333333333,
+        "sealed_spearman": 0.9793740009323085
+      },
+      "direct_terminal_tail": {
+        "method": "direct_terminal_tail",
+        "terminal_seed": 20551010,
+        "transition_budget": 1611518,
+        "used_transitions": 1610992,
+        "unused_transitions": 526,
+        "retained_terminal_map_policy_rows": 233,
+        "map_policy_observations": 4121,
+        "full_policy_context_rollouts": 49452,
+        "per_policy_n": {
+          "min": 9,
+          "median": 10.0,
+          "max": 10
+        },
+        "top1": "radius_r07_or_noasc|local",
+        "sealed_top1_regret": 0.016560125995923713,
+        "sealed_top3_recall": 0.0,
+        "sealed_spearman": 0.9729590127701918
+      },
+      "transition_accounting_validation": {
+        "n_common_maps": 9,
+        "max_abs_direct_transition_difference": 0,
+        "exact": true
+      }
+    }
+  },
+  "interpretation": "Shared-prefix/no-dedup is an exact structural ablation that repeats nominal checkpoint-fallback continuations; terminal-tail is a fixed post-confirmation sensitivity to retaining budget-feasible observations from the last direct map."
+}

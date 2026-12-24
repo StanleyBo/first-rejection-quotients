@@ -1,0 +1,39 @@
+{
+  "completed_utc": "2026-07-21T19:29:16Z",
+  "phase": "pilot",
+  "repetition": 1,
+  "method": "frtc",
+  "protocol_sha256": "68603f4745d3ef6d8364afd8000b0277966c1497f33369f32b18e6ab7b69c682",
+  "runner_sha256": "dbcb5eb0b147afa318ac9f59f6f91a71cab9eb3f82546865d2dc69de7366e9cf",
+  "pid": 3192838,
+  "cpu_affinity": [
+    0
+  ],
+  "cpu_user_seconds": 6.444125,
+  "cpu_system_seconds": 0.008311999999999986,
+  "peak_rss_kib": 165888,
+  "transitions": 12185,
+  "raw_calls": 12,
+  "continuation_calls": 390,
+  "full_policy_calls": 0,
+  "snapshot_count": 130,
+  "distinct_edges": 390,
+  "checksum": 595.0067569999997,
+  "components": {
+    "initialization_seconds": 0.019063163083046675,
+    "gate_scoring_seconds": 0.05839540017768741,
+    "raw_backbone_seconds": 0.14719109807629138,
+    "snapshot_seconds": 0.09993729658890516,
+    "restore_seconds": 0.309085366781801,
+    "continuation_seconds": 5.690846276120283,
+    "materialization_seconds": 0.0004549210425466299
+  },
+  "wall_seconds": 6.393578646006063,
+  "seeds": [
+    20802001
+  ],
+  "gate_count": 36,
+  "policy_count": 108,
+  "context_count": 12,
+  "distinct_edge_ratio": 0.30092592592592593
+}

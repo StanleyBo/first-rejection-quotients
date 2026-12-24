@@ -1,0 +1,21 @@
+{
+  "status": "frozen_before_formal_runs",
+  "python": "3.13.13",
+  "platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.35",
+  "source_sha256": {
+    "PROTOCOL.json": "a498feb9ebb0ddcc4fbdb3612782456f345cd81ab57c04e59a872f215a3bcc00",
+    "AMENDMENT_001.md": "a2b9b78bcce04046f89bd803c84402e99a3a28e68e83ad38d6c0cb2ae90f0729",
+    "warehouse_core.py": "b250797606752ef5764a928f55e4bfdeaf9880da64439bcb460e0d5217e21be6",
+    "pilot_events.py": "9c6b78a1ae678bd98c2f0def80850ffade7bd3694b099d0d1cc8ef6c075757df",
+    "run_natural_event.py": "6fd528470b27d8d78e83db7bb92225d6d655461f79f71ebd16e2d004801b9640",
+    "analyze_natural_event.py": "a55309d01ad9fee955251a0c0243145e16d9471c2cfd45ecfe6ff2e50e19ac9c",
+    "vendor/rware/__init__.py": "a5aa8b89cf8bf06fd644d9514a6b7af66132df50b6867601b947af608da70352",
+    "vendor/rware/rendering.py": "9343be0a27c3510337f23f4f72398c0ce6b8b552a72b08e81536f3ded3e45b78",
+    "vendor/rware/utils/__init__.py": "06ed8060f002eca2d186a0e2ef239d4198c497736cb228d020ace3471fcf8526",
+    "vendor/rware/utils/spaces.py": "d69029c9278dc924954eba0cb13e8109fbfc0b40a0510514392cdd8d6173773f",
+    "vendor/rware/utils/wrappers.py": "9cadefa1a8be737d36e7b073c6f60cfd451ae2a84893eaf33f20b44377a396d5",
+    "vendor/rware/warehouse.py": "29ff5910827d8eddfa16a3ed6d595161ece20965bca9939b103abf7b3d12bc98"
+  },
+  "formal_outcomes_opened": false,
+  "pilot_note": "Only advice-trajectory event prevalence was inspected; no gated policy values or rankings were computed."
+}

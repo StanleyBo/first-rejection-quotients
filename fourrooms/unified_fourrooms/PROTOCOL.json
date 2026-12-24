@@ -1,0 +1,59 @@
+{
+  "protocol_name": "unified_fourrooms_gate_reversal_v2",
+  "status": "frozen_before_confirmation",
+  "frozen_utc": "2026-07-20T01:17:00Z",
+  "objective": "Test whether gate utility ordering changes across failure kernels and fallback strength while environment, maps, horizon, advice representation, gate parameters, and metrics remain fixed.",
+  "environment": {
+    "id": "MiniGrid-FourRooms-v0",
+    "horizon": 50,
+    "message": "t=0 exact BFS value field with a fixed declared confidence radius",
+    "message_patch_half_width": 18,
+    "confidence_radius": 2,
+    "gate_latching": "Once a nontrivial gate rejects, fallback controls the remainder of the episode.",
+    "gate_parameters": {
+      "age_threshold": 8,
+      "radius_threshold": 2,
+      "action_gap_epsilon": 0.0
+    }
+  },
+  "factors": {
+    "failure": ["none", "support", "content", "joint"],
+    "severity": ["low", "medium", "high"],
+    "gate": ["always_accept", "always_reject", "age", "radius", "no_ascent", "action_gap"],
+    "fallback": ["stay", "local", "refresh"]
+  },
+  "failure_semantics": {
+    "none": "No post-snapshot perturbation.",
+    "support": "At a fixed severity-dependent time the agent is displaced along a map-valid route beyond the confidence radius but inside the transmitted patch, without changing obstacles; this creates support-proxy shift while preserving message content.",
+    "content": "At the same time a future cell that is the unique strict-ascent successor on the frozen shortest path is blocked while the agent remains in place; the post-change map remains solvable. This changes message content but not snapshot-state support at intervention.",
+    "joint": "Both displacement and path blocking are applied at the same intervention time."
+  },
+  "severity_schedule": {
+    "low": {"admissible_pair_quantile": "latest_third", "displacement_steps": 3},
+    "medium": {"admissible_pair_quantile": "middle_third", "displacement_steps": 4},
+    "high": {"admissible_pair_quantile": "earliest_third", "displacement_steps": 5}
+  },
+  "discovery": {"seed_start": 20321001, "n_maps": 160},
+  "confirmation": {"seed_start": 20311001, "n_maps": 500},
+  "exclusions": [
+    "Environment generation fails.",
+    "No admissible path-block cell exists under the deterministic construct-validity rule.",
+    "No valid displacement endpoint exists at the declared distance while preserving reachability."
+  ],
+  "primary_hypotheses": [
+    "H1: The no_ascent-minus-radius utility contrast differs between support and content failures.",
+    "H2: The sign of at least one predeclared no_ascent-minus-{age,radius} contrast reverses between support and content under local fallback.",
+    "H3: For a fixed gate and failure cell, stronger fallback weakly contracts false-rejection opportunity loss relative to always_accept."
+  ],
+  "primary_metric": "episode success",
+  "secondary_metrics": ["steps", "rejection rate", "first rejection time", "planner calls"],
+  "inference": {
+    "unit": "map seed",
+    "pairing": "all policy cells share each valid map seed",
+    "interval": "paired map bootstrap, 20000 draws",
+    "tests": "exact paired McNemar for binary success",
+    "multiplicity": "Holm correction across the predeclared H1/H2 contrast family",
+    "interaction": "independent-map bootstrap difference in paired gate contrasts"
+  },
+  "decision_rule": "Confirmation is supportive only if H1 CI excludes zero, H2 contains a sign reversal with both directional CIs excluding zero after Holm, and all implementation audits pass. H3 is reported cellwise and as a prespecified aggregate; violations are retained."
+}

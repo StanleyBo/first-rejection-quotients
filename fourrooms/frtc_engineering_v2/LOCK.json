@@ -1,0 +1,13 @@
+{
+  "locked_utc": "2026-07-21T19:24:06Z",
+  "execution_state_at_lock": "not_started",
+  "files": {
+    "PROTOCOL.json": "68603f4745d3ef6d8364afd8000b0277966c1497f33369f32b18e6ab7b69c682",
+    "benchmark_v2.py": "dbcb5eb0b147afa318ac9f59f6f91a71cab9eb3f82546865d2dc69de7366e9cf",
+    "run_paired.py": "ce63e2df05dc4a6605b8517d5aaac314ab1a89a21ea3fcd6471eb199e12bf02d",
+    "analyze_v2.py": "6709dc2fc1a63811175d870eef5b07c08615a2856077e667ca6c2e45cd4ea0ea",
+    "../frtc_large_library/PROTOCOL.json": "d55ccb5528d5441e8d95483b40aabe119dc7f782e2d2b627d76a5e9a6b744209",
+    "../frtc_large_library/run_frtc.py": "375dfb9c29d5808de276c6631cd2ce8a156a102a021853aaaf239e125b161902"
+  },
+  "boundary": "The v1 frozen benchmark and all policy-value evidence are untouched."
+}

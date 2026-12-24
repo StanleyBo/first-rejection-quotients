@@ -1,0 +1,26 @@
+{
+  "analysis_script_sha256": "6b2831d311e8cd4fc0e7b2dc7c5edf56f87a2485c32842cb4033f15228f1609f",
+  "blocks": {
+    "confirm_a": {
+      "n_maps": 13,
+      "frtc_calls": 5235,
+      "shared_calls": 53118,
+      "shared_to_frtc_call_ratio": 10.146704871060171
+    },
+    "confirm_b": {
+      "n_maps": 12,
+      "frtc_calls": 5226,
+      "shared_calls": 50586,
+      "shared_to_frtc_call_ratio": 9.679678530424798
+    },
+    "confirm_c": {
+      "n_maps": 13,
+      "frtc_calls": 5157,
+      "shared_calls": 52818,
+      "shared_to_frtc_call_ratio": 10.242001163467132
+    }
+  },
+  "minimum_ratio": 9.679678530424798,
+  "declared_threshold": 5.0,
+  "passes": true
+}

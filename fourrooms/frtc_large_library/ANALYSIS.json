@@ -1,0 +1,142 @@
+{
+  "protocol_sha256": "d55ccb5528d5441e8d95483b40aabe119dc7f782e2d2b627d76a5e9a6b744209",
+  "analyzer_sha256": "086ccf0e3f542c74b9c13dba215da2dfd1020638eaac638e08d198d1580a02c9",
+  "sealed_n_maps": 257,
+  "oracle": "age_t04_and_noasc|refresh",
+  "oracle_value": 0.9096488790068556,
+  "baseline": "always_accept|local",
+  "baseline_value": 0.8858625162127107,
+  "behaviorally_distinct_primary": 294,
+  "per_repetition": {
+    "primary": {
+      "frtc_top1": "age_t04_and_noasc|refresh",
+      "direct_top1": "age_t08_and_noasc|refresh",
+      "frtc_top1_regret": 0.0,
+      "direct_top1_regret": 0.0008986473967018682,
+      "frtc_top3_oracle_recall": 0.6666666666666666,
+      "direct_top3_oracle_recall": 1.0,
+      "frtc_spearman": 0.9971414784441993,
+      "direct_spearman": 0.9359498535632805,
+      "frtc_n_maps": 195,
+      "direct_n_maps": 14,
+      "frtc_transition_budget": 2245862,
+      "direct_transition_budget": 2104381
+    },
+    "validation_a": {
+      "frtc_top1": "age_t04_and_noasc|refresh",
+      "direct_top1": "age_t32_and_radius_r04|refresh",
+      "frtc_top1_regret": 0.0,
+      "direct_top1_regret": 0.008166574022605233,
+      "frtc_top3_oracle_recall": 1.0,
+      "direct_top3_oracle_recall": 0.0,
+      "frtc_spearman": 0.9977571469184562,
+      "direct_spearman": 0.9593738108774477,
+      "frtc_n_maps": 134,
+      "direct_n_maps": 10,
+      "frtc_transition_budget": 1599104,
+      "direct_transition_budget": 1594953
+    },
+    "validation_b": {
+      "frtc_top1": "age_t04_and_noasc|refresh",
+      "direct_top1": "radius_r07_or_noasc|local",
+      "frtc_top1_regret": 0.0,
+      "direct_top1_regret": 0.016560125995923713,
+      "frtc_top3_oracle_recall": 1.0,
+      "direct_top3_oracle_recall": 0.3333333333333333,
+      "frtc_spearman": 0.9981573241421822,
+      "direct_spearman": 0.9793740009323085,
+      "frtc_n_maps": 142,
+      "direct_n_maps": 9,
+      "frtc_transition_budget": 1611518,
+      "direct_transition_budget": 1526108
+    }
+  },
+  "frtc_regret_wins": 3,
+  "mean_top1_regret": {
+    "frtc": 0.0,
+    "direct": 0.008541782471743605
+  },
+  "certification": {
+    "frtc": {
+      "n_map_clusters": 240,
+      "candidates": [
+        "age_t04_and_noasc|refresh",
+        "no_ascent|refresh",
+        "age_t32_and_radius_r02|refresh"
+      ],
+      "results": [
+        {
+          "policy": "age_t04_and_noasc|refresh",
+          "estimate_vs_baseline": 0.024221230158730366,
+          "simultaneous_lower": 0.015406746031746237,
+          "certified": true
+        },
+        {
+          "policy": "no_ascent|refresh",
+          "estimate_vs_baseline": 0.02421626984127005,
+          "simultaneous_lower": 0.015325562169312372,
+          "certified": true
+        },
+        {
+          "policy": "age_t32_and_radius_r02|refresh",
+          "estimate_vs_baseline": 0.019895833333333564,
+          "simultaneous_lower": 0.011197007275132507,
+          "certified": true
+        }
+      ],
+      "selected": "age_t04_and_noasc|refresh"
+    },
+    "direct": {
+      "n_map_clusters": 240,
+      "candidates": [
+        "age_t08_and_noasc|refresh",
+        "age_t04_and_noasc|refresh",
+        "no_ascent|refresh"
+      ],
+      "results": [
+        {
+          "policy": "age_t08_and_noasc|refresh",
+          "estimate_vs_baseline": 0.02325892857142878,
+          "simultaneous_lower": 0.014181547619047817,
+          "certified": true
+        },
+        {
+          "policy": "age_t04_and_noasc|refresh",
+          "estimate_vs_baseline": 0.024221230158730366,
+          "simultaneous_lower": 0.015538855820106022,
+          "certified": true
+        },
+        {
+          "policy": "no_ascent|refresh",
+          "estimate_vs_baseline": 0.02421626984127005,
+          "simultaneous_lower": 0.015219824735449933,
+          "certified": true
+        }
+      ],
+      "selected": "age_t04_and_noasc|refresh"
+    }
+  },
+  "deployed": {
+    "frtc": {
+      "policy": "age_t04_and_noasc|refresh",
+      "sealed_value": 0.9096488790068556,
+      "regret": 0.0
+    },
+    "direct": {
+      "policy": "age_t04_and_noasc|refresh",
+      "sealed_value": 0.9096488790068556,
+      "regret": 0.0
+    }
+  },
+  "success_criteria": {
+    "exact_reconstruction": true,
+    "behavioral_diversity": true,
+    "primary_top1_regret_strictly_lower": true,
+    "wins_at_least_two_of_three": true,
+    "mean_top1_regret_strictly_lower": true,
+    "deployed_regret_no_greater": true,
+    "zero_baseline_violations": true
+  },
+  "all_primary_success_criteria_hold": true,
+  "claim_boundary": "The experiment concerns latching gates in a finite deterministic FourRooms generative simulator. It does not establish an advantage for non-latching policies, unrestricted learned policies, or real-world deployment."
+}

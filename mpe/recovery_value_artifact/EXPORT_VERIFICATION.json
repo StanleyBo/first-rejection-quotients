@@ -1,0 +1,7 @@
+{
+  "seed": 34200001,
+  "planning_scores_choices_and_audit_means": "all saved values reproduce exactly",
+  "exact_check": "45 comparisons reproduce",
+  "evaluation_environment": "independent existing venv with declared evaluation dependencies",
+  "formal_source_hashes": "unchanged; post-lock logical-witness edit documented separately"
+}

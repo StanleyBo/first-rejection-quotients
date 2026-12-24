@@ -1,0 +1,18 @@
+{
+  "locked_utc": "2026-07-20T01:22:00Z",
+  "confirmation_seed_start": 20311001,
+  "confirmation_n_maps": 500,
+  "hashes": {
+    "PROTOCOL.json": "97ac0b3cd74f5db9ad41a81241f0721d4325183f1b3a5114a54a8ac09d914bf1",
+    "run_factorial.py": "9fb567d6f9c52aa59d0bfb6094713d81faa81d99f34299589ceb5d27691ef7e4",
+    "analyze_factorial.py": "79058cc2e62b3715c1cc2b0f41d1315f67cde7fbdffdbeb10894901fbd6d9750",
+    "discovery/ANALYSIS.json": "b7b8008f1d9c9f38fde64a33c245fe79f321824720be38a2d76c4e24b4aedcd2"
+  },
+  "go_decision": {
+    "H1_discovery_interaction_ci_excludes_zero": true,
+    "H2_discovery_radius_sign_reversal": true,
+    "H3_discovery_monotone_fraction": 1.0,
+    "implementation_audits": true
+  },
+  "confirmation_decision_rule": "Supportive only if the H1 cluster-bootstrap CI excludes zero, the support and content no_ascent-minus-radius CIs have opposite signs and exclude zero with Holm-adjusted p<.05, and all implementation audits pass. H3 is reported without suppressing violations."
+}

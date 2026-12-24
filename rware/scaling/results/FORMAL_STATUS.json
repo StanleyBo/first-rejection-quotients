@@ -1,0 +1,12 @@
+{
+  "stage": "formal",
+  "completed": 72,
+  "expected": 72,
+  "state": "complete",
+  "updated_unix": 1790613962.9821625,
+  "last_cell": [
+    "large16",
+    "time16",
+    20982008
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "locked_utc": "2026-07-20T06:56:00Z",
+  "status": "locked_before_non-smoke_execution",
+  "hashes": {
+    "PROTOCOL.json": "1bd6cce0290236837d28c7bb8178266c1afc85fc086ee8ab8dde720cd3567800",
+    "run_joint_selection.py": "bfe8667d6e5abdb3505971911c748adb57a9043790f6fe7d176f6d5803ecdd47",
+    "analyze_joint_selection.py": "e3a51bd11a3451de32d58da2fd017e5a8fd3f963dca782a18fc0c54793fc7450",
+    "../unified_fourrooms/PROTOCOL.json": "97ac0b3cd74f5db9ad41a81241f0721d4325183f1b3a5114a54a8ac09d914bf1",
+    "../unified_fourrooms/run_factorial.py": "9fb567d6f9c52aa59d0bfb6094713d81faa81d99f34299589ceb5d27691ef7e4"
+  },
+  "locked_seed_blocks": {
+    "stage_a": {"seed_start": 20401001, "n_unique_seed_units": 6000},
+    "stage_b_certification": {"seed_start": 20411001, "n_requested_maps": 500},
+    "stage_b_sealed_audit": {"seed_start": 20421001, "n_requested_maps": 800}
+  },
+  "smoke_only_seed_start": 20490001,
+  "execution_order": [
+    "Stage A one-action logging and frozen shortlist",
+    "Stage B certification and frozen selected policy",
+    "Stage B sealed audit",
+    "joint analysis and paper integration"
+  ],
+  "integrity_rule": "Any hash mismatch invalidates confirmatory framing. Outcomes are retained even if the proposed selector underperforms a comparator."
+}

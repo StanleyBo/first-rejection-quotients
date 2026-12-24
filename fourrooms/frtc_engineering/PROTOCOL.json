@@ -1,0 +1,24 @@
+{
+  "protocol_name": "frtc_controlled_engineering_v1",
+  "status": "frozen_before_execution",
+  "locked_utc": "2026-07-21T11:50:00Z",
+  "parent_protocol": "../frtc_large_library/PROTOCOL.json",
+  "seed_start": 20801001,
+  "n_construct_valid_maps": 8,
+  "methods": ["frtc", "shared_prefix_no_dedup", "direct_full_library"],
+  "execution": {
+    "workers": 1,
+    "process_isolation": "one fresh Python process per method",
+    "thread_environment": {"OMP_NUM_THREADS": 1, "OPENBLAS_NUM_THREADS": 1, "MKL_NUM_THREADS": 1},
+    "timed_region": "simulator traversal and policy/gate computation; file serialization excluded"
+  },
+  "metrics": [
+    "environment transitions",
+    "raw/continuation/full-policy calls",
+    "wall seconds",
+    "CPU user and system seconds",
+    "peak Python traced heap",
+    "peak process RSS"
+  ],
+  "interpretation": "Post-confirmation locked engineering characterization; not independent evidence for policy-value or regret claims."
+}

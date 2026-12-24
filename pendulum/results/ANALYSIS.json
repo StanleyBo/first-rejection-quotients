@@ -1,0 +1,545 @@
+{
+  "primary": {
+    "mean": 1.929029364825951,
+    "ci95": [
+      0.6107350750886615,
+      3.69547989915745
+    ],
+    "practical_margin": 20.0,
+    "success": false
+  },
+  "selection_blocks": 16,
+  "audit_instances": 256,
+  "cells": [
+    {
+      "budget": 43200,
+      "allocation": "uniform_anytime",
+      "frtc_minus_direct": {
+        "mean": 3.436693362774667,
+        "ci95": [
+          0.28470526865673673,
+          7.667433586698603
+        ]
+      },
+      "methods": {
+        "direct": {
+          "audit_return_mean": -152.4633354634018,
+          "mean_spent": 43200.0,
+          "mean_attempted_instances": 6.0,
+          "pool_exhausted_blocks": 0,
+          "chosen_policies": [
+            "reject|ppo133",
+            "reject|ppo133",
+            "reject|ppo133",
+            "angle15|ppo133",
+            "angle15|ppo132",
+            "reject|ppo131",
+            "angle15|ppo133",
+            "reject|ppo133",
+            "angle05|ppo131",
+            "angle15|ppo133",
+            "reject|ppo133",
+            "reject|ppo133",
+            "reject|ppo133",
+            "angle15|ppo131",
+            "reject|ppo133",
+            "angle15|ppo133"
+          ]
+        },
+        "snapshot_memo": {
+          "audit_return_mean": -149.02664210062713,
+          "mean_spent": 43200.0,
+          "mean_attempted_instances": 12.5,
+          "pool_exhausted_blocks": 0,
+          "chosen_policies": [
+            "reject|ppo133",
+            "reject|ppo133",
+            "reject|ppo132",
+            "reject|ppo133",
+            "angle05|ppo131",
+            "reject|ppo131",
+            "reject|ppo131",
+            "reject|ppo133",
+            "angle05|ppo131",
+            "angle15|ppo131",
+            "reject|ppo133",
+            "reject|ppo133",
+            "reject|ppo133",
+            "angle05|ppo131",
+            "reject|ppo131",
+            "reject|ppo133"
+          ]
+        },
+        "frtc": {
+          "audit_return_mean": -149.02664210062713,
+          "mean_spent": 43200.0,
+          "mean_attempted_instances": 12.5,
+          "pool_exhausted_blocks": 0,
+          "chosen_policies": [
+            "reject|ppo133",
+            "reject|ppo133",
+            "reject|ppo132",
+            "reject|ppo133",
+            "angle05|ppo131",
+            "reject|ppo131",
+            "reject|ppo131",
+            "reject|ppo133",
+            "angle05|ppo131",
+            "angle15|ppo131",
+            "reject|ppo133",
+            "reject|ppo133",
+            "reject|ppo133",
+            "angle05|ppo131",
+            "reject|ppo131",
+            "reject|ppo133"
+          ]
+        }
+      }
+    },
+    {
+      "budget": 43200,
+      "allocation": "successive_halving",
+      "frtc_minus_direct": {
+        "mean": 2.9809974095918688,
+        "ci95": [
+          -0.22459885711249722,
+          7.264020582241044
+        ]
+      },
+      "methods": {
+        "direct": {
+          "audit_return_mean": -148.16561147749263,
+          "mean_spent": 43200.0,
+          "mean_attempted_instances": 45.0,
+          "pool_exhausted_blocks": 0,
+          "chosen_policies": [
+            "reject|ppo131",
+            "reject|ppo133",
+            "reject|ppo133",
+            "reject|ppo133",
+            "angle15|ppo131",
+            "reject|ppo131",
+            "reject|ppo131",
+            "reject|ppo133",
+            "reject|ppo131",
+            "angle05|ppo133",
+            "reject|ppo133",
+            "reject|ppo131",
+            "reject|ppo133",
+            "reject|ppo131",
+            "reject|ppo132",
+            "angle15|ppo132"
+          ]
+        },
+        "snapshot_memo": {
+          "audit_return_mean": -145.18461406790075,
+          "mean_spent": 43200.0,
+          "mean_attempted_instances": 44.1875,
+          "pool_exhausted_blocks": 0,
+          "chosen_policies": [
+            "reject|ppo133",
+            "reject|ppo133",
+            "reject|ppo132",
+            "reject|ppo133",
+            "reject|ppo132",
+            "reject|ppo131",
+            "reject|ppo131",
+            "reject|ppo131",
+            "reject|ppo131",
+            "reject|ppo131",
+            "reject|ppo133",
+            "reject|ppo132",
+            "reject|ppo131",
+            "reject|ppo131",
+            "reject|ppo132",
+            "reject|ppo131"
+          ]
+        },
+        "frtc": {
+          "audit_return_mean": -145.18461406790075,
+          "mean_spent": 43200.0,
+          "mean_attempted_instances": 44.1875,
+          "pool_exhausted_blocks": 0,
+          "chosen_policies": [
+            "reject|ppo133",
+            "reject|ppo133",
+            "reject|ppo132",
+            "reject|ppo133",
+            "reject|ppo132",
+            "reject|ppo131",
+            "reject|ppo131",
+            "reject|ppo131",
+            "reject|ppo131",
+            "reject|ppo131",
+            "reject|ppo133",
+            "reject|ppo132",
+            "reject|ppo131",
+            "reject|ppo131",
+            "reject|ppo132",
+            "reject|ppo131"
+          ]
+        }
+      }
+    },
+    {
+      "budget": 86400,
+      "allocation": "uniform_anytime",
+      "frtc_minus_direct": {
+        "mean": 3.0992364502812646,
+        "ci95": [
+          -0.07603892405489593,
+          7.122656774947786
+        ]
+      },
+      "methods": {
+        "direct": {
+          "audit_return_mean": -149.08554188301864,
+          "mean_spent": 86400.0,
+          "mean_attempted_instances": 12.0,
+          "pool_exhausted_blocks": 0,
+          "chosen_policies": [
+            "reject|ppo131",
+            "reject|ppo133",
+            "reject|ppo133",
+            "reject|ppo133",
+            "angle15|ppo131",
+            "reject|ppo133",
+            "reject|ppo131",
+            "reject|ppo133",
+            "angle05|ppo131",
+            "angle15|ppo133",
+            "reject|ppo133",
+            "reject|ppo133",
+            "reject|ppo133",
+            "angle05|ppo131",
+            "reject|ppo132",
+            "reject|ppo133"
+          ]
+        },
+        "snapshot_memo": {
+          "audit_return_mean": -145.98630543273737,
+          "mean_spent": 86400.0,
+          "mean_attempted_instances": 24.5625,
+          "pool_exhausted_blocks": 0,
+          "chosen_policies": [
+            "reject|ppo131",
+            "reject|ppo131",
+            "reject|ppo133",
+            "reject|ppo133",
+            "angle05|ppo132",
+            "reject|ppo131",
+            "reject|ppo133",
+            "reject|ppo133",
+            "reject|ppo131",
+            "reject|ppo133",
+            "reject|ppo133",
+            "reject|ppo133",
+            "reject|ppo131",
+            "reject|ppo131",
+            "reject|ppo131",
+            "reject|ppo132"
+          ]
+        },
+        "frtc": {
+          "audit_return_mean": -145.98630543273737,
+          "mean_spent": 86400.0,
+          "mean_attempted_instances": 24.5625,
+          "pool_exhausted_blocks": 0,
+          "chosen_policies": [
+            "reject|ppo131",
+            "reject|ppo131",
+            "reject|ppo133",
+            "reject|ppo133",
+            "angle05|ppo132",
+            "reject|ppo131",
+            "reject|ppo133",
+            "reject|ppo133",
+            "reject|ppo131",
+            "reject|ppo133",
+            "reject|ppo133",
+            "reject|ppo133",
+            "reject|ppo131",
+            "reject|ppo131",
+            "reject|ppo131",
+            "reject|ppo132"
+          ]
+        }
+      }
+    },
+    {
+      "budget": 86400,
+      "allocation": "successive_halving",
+      "frtc_minus_direct": {
+        "mean": 0.9534636065288241,
+        "ci95": [
+          -0.4752618760970203,
+          3.7304503280965027
+        ]
+      },
+      "methods": {
+        "direct": {
+          "audit_return_mean": -146.29644225091624,
+          "mean_spent": 76400.0,
+          "mean_attempted_instances": 64.0,
+          "pool_exhausted_blocks": 16,
+          "chosen_policies": [
+            "reject|ppo131",
+            "reject|ppo133",
+            "reject|ppo133",
+            "reject|ppo133",
+            "angle15|ppo132",
+            "reject|ppo131",
+            "reject|ppo133",
+            "reject|ppo131",
+            "reject|ppo131",
+            "reject|ppo133",
+            "reject|ppo132",
+            "reject|ppo131",
+            "reject|ppo133",
+            "reject|ppo131",
+            "reject|ppo132",
+            "reject|ppo132"
+          ]
+        },
+        "snapshot_memo": {
+          "audit_return_mean": -145.34297864438744,
+          "mean_spent": 74522.125,
+          "mean_attempted_instances": 64.0,
+          "pool_exhausted_blocks": 16,
+          "chosen_policies": [
+            "reject|ppo131",
+            "reject|ppo133",
+            "reject|ppo131",
+            "reject|ppo131",
+            "reject|ppo132",
+            "reject|ppo131",
+            "reject|ppo133",
+            "reject|ppo131",
+            "reject|ppo132",
+            "reject|ppo133",
+            "reject|ppo132",
+            "reject|ppo131",
+            "reject|ppo133",
+            "reject|ppo131",
+            "reject|ppo132",
+            "reject|ppo132"
+          ]
+        },
+        "frtc": {
+          "audit_return_mean": -145.34297864438744,
+          "mean_spent": 74522.125,
+          "mean_attempted_instances": 64.0,
+          "pool_exhausted_blocks": 16,
+          "chosen_policies": [
+            "reject|ppo131",
+            "reject|ppo133",
+            "reject|ppo131",
+            "reject|ppo131",
+            "reject|ppo132",
+            "reject|ppo131",
+            "reject|ppo133",
+            "reject|ppo131",
+            "reject|ppo132",
+            "reject|ppo133",
+            "reject|ppo132",
+            "reject|ppo131",
+            "reject|ppo133",
+            "reject|ppo131",
+            "reject|ppo132",
+            "reject|ppo132"
+          ]
+        }
+      }
+    },
+    {
+      "budget": 172800,
+      "allocation": "uniform_anytime",
+      "frtc_minus_direct": {
+        "mean": 0.9534636065288241,
+        "ci95": [
+          -0.7415012280626975,
+          4.1208175906977225
+        ]
+      },
+      "methods": {
+        "direct": {
+          "audit_return_mean": -145.84547699116547,
+          "mean_spent": 172800.0,
+          "mean_attempted_instances": 24.0,
+          "pool_exhausted_blocks": 0,
+          "chosen_policies": [
+            "reject|ppo131",
+            "reject|ppo133",
+            "reject|ppo133",
+            "reject|ppo133",
+            "angle15|ppo132",
+            "reject|ppo131",
+            "reject|ppo133",
+            "reject|ppo133",
+            "reject|ppo131",
+            "reject|ppo133",
+            "reject|ppo133",
+            "reject|ppo133",
+            "reject|ppo133",
+            "reject|ppo131",
+            "reject|ppo131",
+            "reject|ppo131"
+          ]
+        },
+        "snapshot_memo": {
+          "audit_return_mean": -144.89201338463664,
+          "mean_spent": 172800.0,
+          "mean_attempted_instances": 48.5625,
+          "pool_exhausted_blocks": 0,
+          "chosen_policies": [
+            "reject|ppo133",
+            "reject|ppo131",
+            "reject|ppo133",
+            "reject|ppo133",
+            "reject|ppo131",
+            "reject|ppo131",
+            "reject|ppo131",
+            "reject|ppo133",
+            "reject|ppo131",
+            "reject|ppo133",
+            "reject|ppo132",
+            "reject|ppo131",
+            "reject|ppo133",
+            "reject|ppo131",
+            "reject|ppo133",
+            "reject|ppo132"
+          ]
+        },
+        "frtc": {
+          "audit_return_mean": -144.89201338463664,
+          "mean_spent": 172800.0,
+          "mean_attempted_instances": 48.5625,
+          "pool_exhausted_blocks": 0,
+          "chosen_policies": [
+            "reject|ppo133",
+            "reject|ppo131",
+            "reject|ppo133",
+            "reject|ppo133",
+            "reject|ppo131",
+            "reject|ppo131",
+            "reject|ppo131",
+            "reject|ppo133",
+            "reject|ppo131",
+            "reject|ppo133",
+            "reject|ppo132",
+            "reject|ppo131",
+            "reject|ppo133",
+            "reject|ppo131",
+            "reject|ppo133",
+            "reject|ppo132"
+          ]
+        }
+      }
+    },
+    {
+      "budget": 172800,
+      "allocation": "successive_halving",
+      "frtc_minus_direct": {
+        "mean": 0.150321753250257,
+        "ci95": [
+          0.0,
+          0.5841372997754364
+        ]
+      },
+      "methods": {
+        "direct": {
+          "audit_return_mean": -145.20069971437357,
+          "mean_spent": 119400.0,
+          "mean_attempted_instances": 64.0,
+          "pool_exhausted_blocks": 16,
+          "chosen_policies": [
+            "reject|ppo131",
+            "reject|ppo133",
+            "reject|ppo133",
+            "reject|ppo133",
+            "reject|ppo132",
+            "reject|ppo131",
+            "reject|ppo133",
+            "reject|ppo131",
+            "reject|ppo131",
+            "reject|ppo133",
+            "reject|ppo132",
+            "reject|ppo131",
+            "reject|ppo133",
+            "reject|ppo131",
+            "reject|ppo132",
+            "reject|ppo132"
+          ]
+        },
+        "snapshot_memo": {
+          "audit_return_mean": -145.0503779611233,
+          "mean_spent": 102357.9375,
+          "mean_attempted_instances": 64.0,
+          "pool_exhausted_blocks": 16,
+          "chosen_policies": [
+            "reject|ppo131",
+            "reject|ppo133",
+            "reject|ppo133",
+            "reject|ppo133",
+            "reject|ppo133",
+            "reject|ppo131",
+            "reject|ppo133",
+            "reject|ppo131",
+            "reject|ppo131",
+            "reject|ppo133",
+            "reject|ppo132",
+            "reject|ppo131",
+            "reject|ppo133",
+            "reject|ppo131",
+            "reject|ppo132",
+            "reject|ppo132"
+          ]
+        },
+        "frtc": {
+          "audit_return_mean": -145.0503779611233,
+          "mean_spent": 102357.9375,
+          "mean_attempted_instances": 64.0,
+          "pool_exhausted_blocks": 16,
+          "chosen_policies": [
+            "reject|ppo131",
+            "reject|ppo133",
+            "reject|ppo133",
+            "reject|ppo133",
+            "reject|ppo133",
+            "reject|ppo131",
+            "reject|ppo133",
+            "reject|ppo131",
+            "reject|ppo131",
+            "reject|ppo133",
+            "reject|ppo132",
+            "reject|ppo131",
+            "reject|ppo133",
+            "reject|ppo131",
+            "reject|ppo132",
+            "reject|ppo132"
+          ]
+        }
+      }
+    }
+  ],
+  "exact_comparisons_formal": 92160,
+  "pilot_controller_returns": {
+    "advice": -1074.7794517812194,
+    "ppo131": -133.90952644960134,
+    "ppo132": -135.51927550490382,
+    "ppo133": -133.95545314401815
+  },
+  "pilot_n": 8,
+  "transition_totals": {
+    "direct": 9216000,
+    "snapshot_memo": 4602361,
+    "frtc": 4602361
+  },
+  "scope": [
+    "One low-dimensional single-agent continuous-control environment",
+    "Feedforward stochastic policies, not recurrent or decentralized learned control",
+    "Only three training seeds and fixed hyperparameters",
+    "Selection inference is conditional on these trained networks and this gate library",
+    "Transition costs do not capture all neural inference, restore or wall-clock overhead"
+  ]
+}

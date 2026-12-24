@@ -1,0 +1,685 @@
+{
+  "protocol_sha256": "27ace4b33867b78114f253748e96e80a1f4a7c579b9f60d42a5e42c25bdc60a9",
+  "n": 6000,
+  "counts": {
+    "raw": 1500,
+    "stay": 1500,
+    "local": 1500,
+    "refresh": 1500
+  },
+  "rows": [
+    {
+      "seed": 20401001,
+      "failure": "none",
+      "severity": "low",
+      "assigned_arm": "local",
+      "propensity": 0.25
+    },
+    {
+      "seed": 20401002,
+      "failure": "none",
+      "severity": "low",
+      "assigned_arm": "local",
+      "propensity": 0.25
+    },
+    {
+      "seed": 20401003,
+      "failure": "none",
+      "severity": "low",
+      "assigned_arm": "stay",
+      "propensity": 0.25
+    },
+    {
+      "seed": 20401004,
+      "failure": "none",
+      "severity": "low",
+      "assigned_arm": "local",
+      "propensity": 0.25
+    },
+    {
+      "seed": 20401005,
+      "failure": "none",
+      "severity": "low",
+      "assigned_arm": "local",
+      "propensity": 0.25
+    },
+    {
+      "seed": 20401006,
+      "failure": "none",
+      "severity": "low",
+      "assigned_arm": "raw",
+      "propensity": 0.25
+    },
+    {
+      "seed": 20401007,
+      "failure": "none",
+      "severity": "low",
+      "assigned_arm": "refresh",
+      "propensity": 0.25
+    },
+    {
+      "seed": 20401008,
+      "failure": "none",
+      "severity": "low",
+      "assigned_arm": "local",
+      "propensity": 0.25
+    },
+    {
+      "seed": 20401009,
+      "failure": "none",
+      "severity": "low",
+      "assigned_arm": "stay",
+      "propensity": 0.25
+    },
+    {
+      "seed": 20401010,
+      "failure": "none",
+      "severity": "low",
+      "assigned_arm": "stay",
+      "propensity": 0.25
+    },
+    {
+      "seed": 20401011,
+      "failure": "none",
+      "severity": "low",
+      "assigned_arm": "refresh",
+      "propensity": 0.25
+    },
+    {
+      "seed": 20401012,
+      "failure": "none",
+      "severity": "low",
+      "assigned_arm": "raw",
+      "propensity": 0.25
+    },
+    {
+      "seed": 20401013,
+      "failure": "none",
+      "severity": "low",
+      "assigned_arm": "stay",
+      "propensity": 0.25
+    },
+    {
+      "seed": 20401014,
+      "failure": "none",
+      "severity": "low",
+      "assigned_arm": "raw",
+      "propensity": 0.25
+    },
+    {
+      "seed": 20401015,
+      "failure": "none",
+      "severity": "low",
+      "assigned_arm": "stay",
+      "propensity": 0.25
+    },
+    {
+      "seed": 20401016,
+      "failure": "none",
+      "severity": "low",
+      "assigned_arm": "stay",
+      "propensity": 0.25
+    },
+    {
+      "seed": 20401017,
+      "failure": "none",
+      "severity": "low",
+      "assigned_arm": "stay",
+      "propensity": 0.25
+    },
+    {
+      "seed": 20401018,
+      "failure": "none",
+      "severity": "low",
+      "assigned_arm": "refresh",
+      "propensity": 0.25
+    },
+    {
+      "seed": 20401019,
+      "failure": "none",
+      "severity": "low",
+      "assigned_arm": "raw",
+      "propensity": 0.25
+    },
+    {
+      "seed": 20401020,
+      "failure": "none",
+      "severity": "low",
+      "assigned_arm": "refresh",
+      "propensity": 0.25
+    },
+    {
+      "seed": 20401021,
+      "failure": "none",
+      "severity": "low",
+      "assigned_arm": "refresh",
+      "propensity": 0.25
+    },
+    {
+      "seed": 20401022,
+      "failure": "none",
+      "severity": "low",
+      "assigned_arm": "local",
+      "propensity": 0.25
+    },
+    {
+      "seed": 20401023,
+      "failure": "none",
+      "severity": "low",
+      "assigned_arm": "refresh",
+      "propensity": 0.25
+    },
+    {
+      "seed": 20401024,
+      "failure": "none",
+      "severity": "low",
+      "assigned_arm": "local",
+      "propensity": 0.25
+    },
+    {
+      "seed": 20401025,
+      "failure": "none",
+      "severity": "low",
+      "assigned_arm": "stay",
+      "propensity": 0.25
+    },
+    {
+      "seed": 20401026,
+      "failure": "none",
+      "severity": "low",
+      "assigned_arm": "raw",
+      "propensity": 0.25
+    },
+    {
+      "seed": 20401027,
+      "failure": "none",
+      "severity": "low",
+      "assigned_arm": "raw",
+      "propensity": 0.25
+    },
+    {
+      "seed": 20401028,
+      "failure": "none",
+      "severity": "low",
+      "assigned_arm": "local",
+      "propensity": 0.25
+    },
+    {
+      "seed": 20401029,
+      "failure": "none",
+      "severity": "low",
+      "assigned_arm": "raw",
+      "propensity": 0.25
+    },
+    {
+      "seed": 20401030,
+      "failure": "none",
+      "severity": "low",
+      "assigned_arm": "stay",
+      "propensity": 0.25
+    },
+    {
+      "seed": 20401031,
+      "failure": "none",
+      "severity": "low",
+      "assigned_arm": "local",
+      "propensity": 0.25
+    },
+    {
+      "seed": 20401032,
+      "failure": "none",
+      "severity": "low",
+      "assigned_arm": "stay",
+      "propensity": 0.25
+    },
+    {
+      "seed": 20401033,
+      "failure": "none",
+      "severity": "low",
+      "assigned_arm": "stay",
+      "propensity": 0.25
+    },
+    {
+      "seed": 20401034,
+      "failure": "none",
+      "severity": "low",
+      "assigned_arm": "local",
+      "propensity": 0.25
+    },
+    {
+      "seed": 20401035,
+      "failure": "none",
+      "severity": "low",
+      "assigned_arm": "refresh",
+      "propensity": 0.25
+    },
+    {
+      "seed": 20401036,
+      "failure": "none",
+      "severity": "low",
+      "assigned_arm": "raw",
+      "propensity": 0.25
+    },
+    {
+      "seed": 20401037,
+      "failure": "none",
+      "severity": "low",
+      "assigned_arm": "refresh",
+      "propensity": 0.25
+    },
+    {
+      "seed": 20401038,
+      "failure": "none",
+      "severity": "low",
+      "assigned_arm": "raw",
+      "propensity": 0.25
+    },
+    {
+      "seed": 20401039,
+      "failure": "none",
+      "severity": "low",
+      "assigned_arm": "stay",
+      "propensity": 0.25
+    },
+    {
+      "seed": 20401040,
+      "failure": "none",
+      "severity": "low",
+      "assigned_arm": "local",
+      "propensity": 0.25
+    },
+    {
+      "seed": 20401041,
+      "failure": "none",
+      "severity": "low",
+      "assigned_arm": "stay",
+      "propensity": 0.25
+    },
+    {
+      "seed": 20401042,
+      "failure": "none",
+      "severity": "low",
+      "assigned_arm": "local",
+      "propensity": 0.25
+    },
+    {
+      "seed": 20401043,
+      "failure": "none",
+      "severity": "low",
+      "assigned_arm": "raw",
+      "propensity": 0.25
+    },
+    {
+      "seed": 20401044,
+      "failure": "none",
+      "severity": "low",
+      "assigned_arm": "local",
+      "propensity": 0.25
+    },
+    {
+      "seed": 20401045,
+      "failure": "none",
+      "severity": "low",
+      "assigned_arm": "refresh",
+      "propensity": 0.25
+    },
+    {
+      "seed": 20401046,
+      "failure": "none",
+      "severity": "low",
+      "assigned_arm": "refresh",
+      "propensity": 0.25
+    },
+    {
+      "seed": 20401047,
+      "failure": "none",
+      "severity": "low",
+      "assigned_arm": "raw",
+      "propensity": 0.25
+    },
+    {
+      "seed": 20401048,
+      "failure": "none",
+      "severity": "low",
+      "assigned_arm": "raw",
+      "propensity": 0.25
+    },
+    {
+      "seed": 20401049,
+      "failure": "none",
+      "severity": "low",
+      "assigned_arm": "stay",
+      "propensity": 0.25
+    },
+    {
+      "seed": 20401050,
+      "failure": "none",
+      "severity": "low",
+      "assigned_arm": "local",
+      "propensity": 0.25
+    },
+    {
+      "seed": 20401051,
+      "failure": "none",
+      "severity": "low",
+      "assigned_arm": "stay",
+      "propensity": 0.25
+    },
+    {
+      "seed": 20401052,
+      "failure": "none",
+      "severity": "low",
+      "assigned_arm": "refresh",
+      "propensity": 0.25
+    },
+    {
+      "seed": 20401053,
+      "failure": "none",
+      "severity": "low",
+      "assigned_arm": "stay",
+      "propensity": 0.25
+    },
+    {
+      "seed": 20401054,
+      "failure": "none",
+      "severity": "low",
+      "assigned_arm": "raw",
+      "propensity": 0.25
+    },
+    {
+      "seed": 20401055,
+      "failure": "none",
+      "severity": "low",
+      "assigned_arm": "local",
+      "propensity": 0.25
+    },
+    {
+      "seed": 20401056,
+      "failure": "none",
+      "severity": "low",
+      "assigned_arm": "refresh",
+      "propensity": 0.25
+    },
+    {
+      "seed": 20401057,
+      "failure": "none",
+      "severity": "low",
+      "assigned_arm": "stay",
+      "propensity": 0.25
+    },
+    {
+      "seed": 20401058,
+      "failure": "none",
+      "severity": "low",
+      "assigned_arm": "stay",
+      "propensity": 0.25
+    },
+    {
+      "seed": 20401059,
+      "failure": "none",
+      "severity": "low",
+      "assigned_arm": "local",
+      "propensity": 0.25
+    },
+    {
+      "seed": 20401060,
+      "failure": "none",
+      "severity": "low",
+      "assigned_arm": "stay",
+      "propensity": 0.25
+    },
+    {
+      "seed": 20401061,
+      "failure": "none",
+      "severity": "low",
+      "assigned_arm": "refresh",
+      "propensity": 0.25
+    },
+    {
+      "seed": 20401062,
+      "failure": "none",
+      "severity": "low",
+      "assigned_arm": "local",
+      "propensity": 0.25
+    },
+    {
+      "seed": 20401063,
+      "failure": "none",
+      "severity": "low",
+      "assigned_arm": "stay",
+      "propensity": 0.25
+    },
+    {
+      "seed": 20401064,
+      "failure": "none",
+      "severity": "low",
+      "assigned_arm": "local",
+      "propensity": 0.25
+    },
+    {
+      "seed": 20401065,
+      "failure": "none",
+      "severity": "low",
+      "assigned_arm": "stay",
+      "propensity": 0.25
+    },
+    {
+      "seed": 20401066,
+      "failure": "none",
+      "severity": "low",
+      "assigned_arm": "raw",
+      "propensity": 0.25
+    },
+    {
+      "seed": 20401067,
+      "failure": "none",
+      "severity": "low",
+      "assigned_arm": "stay",
+      "propensity": 0.25
+    },
+    {
+      "seed": 20401068,
+      "failure": "none",
+      "severity": "low",
+      "assigned_arm": "local",
+      "propensity": 0.25
+    },
+    {
+      "seed": 20401069,
+      "failure": "none",
+      "severity": "low",
+      "assigned_arm": "raw",
+      "propensity": 0.25
+    },
+    {
+      "seed": 20401070,
+      "failure": "none",
+      "severity": "low",
+      "assigned_arm": "stay",
+      "propensity": 0.25
+    },
+    {
+      "seed": 20401071,
+      "failure": "none",
+      "severity": "low",
+      "assigned_arm": "raw",
+      "propensity": 0.25
+    },
+    {
+      "seed": 20401072,
+      "failure": "none",
+      "severity": "low",
+      "assigned_arm": "local",
+      "propensity": 0.25
+    },
+    {
+      "seed": 20401073,
+      "failure": "none",
+      "severity": "low",
+      "assigned_arm": "refresh",
+      "propensity": 0.25
+    },
+    {
+      "seed": 20401074,
+      "failure": "none",
+      "severity": "low",
+      "assigned_arm": "stay",
+      "propensity": 0.25
+    },
+    {
+      "seed": 20401075,
+      "failure": "none",
+      "severity": "low",
+      "assigned_arm": "raw",
+      "propensity": 0.25
+    },
+    {
+      "seed": 20401076,
+      "failure": "none",
+      "severity": "low",
+      "assigned_arm": "raw",
+      "propensity": 0.25
+    },
+    {
+      "seed": 20401077,
+      "failure": "none",
+      "severity": "low",
+      "assigned_arm": "refresh",
+      "propensity": 0.25
+    },
+    {
+      "seed": 20401078,
+      "failure": "none",
+      "severity": "low",
+      "assigned_arm": "local",
+      "propensity": 0.25
+    },
+    {
+      "seed": 20401079,
+      "failure": "none",
+      "severity": "low",
+      "assigned_arm": "refresh",
+      "propensity": 0.25
+    },
+    {
+      "seed": 20401080,
+      "failure": "none",
+      "severity": "low",
+      "assigned_arm": "refresh",
+      "propensity": 0.25
+    },
+    {
+      "seed": 20401081,
+      "failure": "none",
+      "severity": "low",
+      "assigned_arm": "raw",
+      "propensity": 0.25
+    },
+    {
+      "seed": 20401082,
+      "failure": "none",
+      "severity": "low",
+      "assigned_arm": "refresh",
+      "propensity": 0.25
+    },
+    {
+      "seed": 20401083,
+      "failure": "none",
+      "severity": "low",
+      "assigned_arm": "raw",
+      "propensity": 0.25
+    },
+    {
+      "seed": 20401084,
+      "failure": "none",
+      "severity": "low",
+      "assigned_arm": "stay",
+      "propensity": 0.25
+    },
+    {
+      "seed": 20401085,
+      "failure": "none",
+      "severity": "low",
+      "assigned_arm": "local",
+      "propensity": 0.25
+    },
+    {
+      "seed": 20401086,
+      "failure": "none",
+      "severity": "low",
+      "assigned_arm": "refresh",
+      "propensity": 0.25
+    },
+    {
+      "seed": 20401087,
+      "failure": "none",
+      "severity": "low",
+      "assigned_arm": "stay",
+      "propensity": 0.25
+    },
+    {
+      "seed": 20401088,
+      "failure": "none",
+      "severity": "low",
+      "assigned_arm": "stay",
+      "propensity": 0.25
+    },
+    {
+      "seed": 20401089,
+      "failure": "none",
+      "severity": "low",
+      "assigned_arm": "refresh",
+      "propensity": 0.25
+    },
+    {
+      "seed": 20401090,
+      "failure": "none",
+      "severity": "low",
+      "assigned_arm": "local",
+      "propensity": 0.25
+    },
+    {
+      "seed": 20401091,
+      "failure": "none",
+      "severity": "low",
+      "assigned_arm": "stay",
+      "propensity": 0.25
+    },
+    {
+      "seed": 20401092,
+      "failure": "none",
+      "severity": "low",
+      "assigned_arm": "refresh",
+      "propensity": 0.25
+    },
+    {
+      "seed": 20401093,
+      "failure": "none",
+      "severity": "low",
+      "assigned_arm": "refresh",
+      "propensity": 0.25
+    },
+    {
+      "seed": 20401094,
+      "failure": "none",
+      "severity": "low",
+      "assigned_arm": "refresh",
+      "propensity": 0.25
+    },
+    {
+      "seed": 20401095,
+      "failure": "none",
+      "severity": "low",
+      "assigned_arm": "raw",
+      "propensity": 0.25
+    },
+    {
+      "seed": 20401096,
+      "failure": "none",
+      "severity": "low",
+      "assigned_arm": "refresh",
+      "propensity": 0.25
+    }
+  ],
+  "manifest_sha256": "d9bdc0314b1dd263a2f77e8153ea3b3f28b1c253e0652f76f8b5cb6ca72354ae"
+}

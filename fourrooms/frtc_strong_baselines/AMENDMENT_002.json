@@ -1,0 +1,12 @@
+{
+  "amended_utc": "2026-07-21T11:30:00Z",
+  "trigger": "All three direct-terminal-partial stages raised NameError while constructing RUN_AUDIT.json after values.csv.gz write completed.",
+  "scope": "Audit-metadata serialization only",
+  "change": "Replace the remaining invalid Python literal true with True, then scan all Python sources for JSON-only literals.",
+  "old_runner_sha256": "5e59eb6af78d68f18243fa23f096d858d47a7372ac62ca7cee98e48851505a42",
+  "new_runner_sha256": "2e097df9cc6f0363db8205bf5933f2fb0e285d60702a78c8208087954f3f1404",
+  "protocol_changed": false,
+  "method_or_endpoint_changed": false,
+  "sealed_audit_state": "not_started",
+  "disposition": "Rerun all three direct-terminal-partial stages from their frozen seed starts; overwrite incomplete stage artifacts and retain both amendments with the original lock."
+}

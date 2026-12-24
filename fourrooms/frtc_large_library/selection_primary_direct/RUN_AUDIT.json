@@ -1,0 +1,16 @@
+{
+  "completed_utc": "2026-07-20T08:19:24.723642+00:00",
+  "protocol_path": "PROTOCOL.json",
+  "protocol_sha256": "d55ccb5528d5441e8d95483b40aabe119dc7f782e2d2b627d76a5e9a6b744209",
+  "runner_sha256": "375dfb9c29d5808de276c6631cd2ce8a156a102a021853aaaf239e125b161902",
+  "method": "direct_uniform_full_policy",
+  "block": "primary",
+  "seed_start": 20501001,
+  "target_frtc_transition_budget": 2245862,
+  "used_transition_budget": 2104381,
+  "unused_transition_budget": 141481,
+  "n_complete_requested_map_rounds": 17,
+  "n_valid_maps": 14,
+  "n_rows": 6048,
+  "executed_but_excluded_overshoot_maps": 1
+}

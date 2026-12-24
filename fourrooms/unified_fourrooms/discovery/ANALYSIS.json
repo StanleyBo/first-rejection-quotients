@@ -1,0 +1,69 @@
+{
+  "split": "discovery",
+  "protocol_sha256": "97ac0b3cd74f5db9ad41a81241f0721d4325183f1b3a5114a54a8ac09d914bf1",
+  "n_requested_seeds": 160,
+  "n_valid_seed_severity_pairs": 403,
+  "H1_support_minus_content_gate_interaction": {
+    "estimate": 0.3703703703703704,
+    "ci95": [
+      0.29876543209876544,
+      0.4419753086419753
+    ],
+    "passes": true
+  },
+  "H2_directional_contrasts": [
+    {
+      "contrast": "support:no_ascent-radius",
+      "failure": "support",
+      "comparator": "radius",
+      "n_map_clusters": 135,
+      "n_binary_pairs": 403,
+      "estimate": 0.10864197530864199,
+      "ci95_lo": 0.06666666666666667,
+      "ci95_hi": 0.15555555555555556,
+      "p_raw": 1.1368683772161603e-13,
+      "p_holm": 2.2737367544323206e-13
+    },
+    {
+      "contrast": "content:no_ascent-radius",
+      "failure": "content",
+      "comparator": "radius",
+      "n_map_clusters": 135,
+      "n_binary_pairs": 403,
+      "estimate": -0.26172839506172835,
+      "ci95_lo": -0.3333333333333333,
+      "ci95_hi": -0.19500000000000536,
+      "p_raw": 4.930380657631324e-32,
+      "p_holm": 1.9721522630525295e-31
+    },
+    {
+      "contrast": "support:no_ascent-age",
+      "failure": "support",
+      "comparator": "age",
+      "n_map_clusters": 135,
+      "n_binary_pairs": 403,
+      "estimate": 0.037037037037037035,
+      "ci95_lo": 0.009876543209876545,
+      "ci95_hi": 0.06913580246913581,
+      "p_raw": 6.103515625e-05,
+      "p_holm": 6.103515625e-05
+    },
+    {
+      "contrast": "content:no_ascent-age",
+      "failure": "content",
+      "comparator": "age",
+      "n_map_clusters": 135,
+      "n_binary_pairs": 403,
+      "estimate": -0.18518518518518517,
+      "ci95_lo": -0.23950617283950615,
+      "ci95_hi": -0.13333333333333333,
+      "p_raw": 1.0587911840678754e-22,
+      "p_holm": 3.1763735522036263e-22
+    }
+  ],
+  "H2_radius_sign_reversal_passes": true,
+  "H3_monotone_cells": 48,
+  "H3_total_cells": 48,
+  "H3_monotone_fraction": 1.0,
+  "implementation_audits_pass": true
+}

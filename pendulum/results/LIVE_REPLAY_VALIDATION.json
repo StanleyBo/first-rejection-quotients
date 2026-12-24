@@ -1,0 +1,53 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "allocation": "uniform_anytime",
+      "method": "direct",
+      "budget": 43200,
+      "identical": true,
+      "selected": "reject|ppo133",
+      "spent": 43200
+    },
+    {
+      "allocation": "uniform_anytime",
+      "method": "snapshot_memo",
+      "budget": 43200,
+      "identical": true,
+      "selected": "reject|ppo133",
+      "spent": 43200
+    },
+    {
+      "allocation": "uniform_anytime",
+      "method": "frtc",
+      "budget": 43200,
+      "identical": true,
+      "selected": "reject|ppo133",
+      "spent": 43200
+    },
+    {
+      "allocation": "successive_halving",
+      "method": "direct",
+      "budget": 43200,
+      "identical": true,
+      "selected": "reject|ppo131",
+      "spent": 43200
+    },
+    {
+      "allocation": "successive_halving",
+      "method": "snapshot_memo",
+      "budget": 43200,
+      "identical": true,
+      "selected": "reject|ppo133",
+      "spent": 43200
+    },
+    {
+      "allocation": "successive_halving",
+      "method": "frtc",
+      "budget": 43200,
+      "identical": true,
+      "selected": "reject|ppo133",
+      "spent": 43200
+    }
+  ]
+}

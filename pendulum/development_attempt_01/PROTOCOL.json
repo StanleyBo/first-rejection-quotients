@@ -1,0 +1,40 @@
+{
+  "name": "learned_stochastic_pendulum_reuse_and_selection_v1",
+  "created": "2026-09-29",
+  "environment": "Unmodified Gymnasium 0.29.0 Pendulum-v1, native reset distribution, horizon 200, no fault injection or dynamics randomization",
+  "training": {
+    "algorithm": "Stable-Baselines3 2.3.2 PPO MlpPolicy, CPU, two 64-unit tanh layers",
+    "seeds": [131, 132, 133], "n_envs": 8, "n_steps": 1024,
+    "batch_size": 256, "n_epochs": 10, "learning_rate": 0.0003,
+    "gamma": 0.99, "gae_lambda": 0.95, "clip_range": 0.2,
+    "ent_coef": 0.0, "vf_coef": 0.5, "max_grad_norm": 0.5,
+    "advice_checkpoint_steps": 32768, "fallback_checkpoint_steps": 131072,
+    "selection": "No model/seed/hyperparameter selection from formal outcomes. All three final seeds retained. Advice is the early seed-131 checkpoint, not a claim of naturally stale observations."
+  },
+  "evaluation": "Export actor weights to float32 NumPy; validate means/log standard deviations against Torch before formal runs. Execute the exported Gaussian actor with explicit per-episode PCG64 state, clip to native action bounds. Snapshot restores simulator, time limit, cumulative return and policy RNG. Frozen weights/configuration are scoped outside each per-instance cache.",
+  "gates": ["accept", "reject", "age25", "age75", "age125", "angle05", "angle15", "speed2", "speed5", "unstable", "upright", "settled"],
+  "gate_definitions": {"angle05": "abs(arctan2(sin,cos)) >= 0.5", "angle15": "abs(arctan2(sin,cos)) >= 1.5", "speed2": "abs(velocity)>=2", "speed5": "abs(velocity)>=5", "unstable": "cos<0.5 and abs(velocity)>2", "upright": "cos>=0.95", "settled": "cos>=0.95 and abs(velocity)<1"},
+  "fallbacks": ["ppo131", "ppo132", "ppo133"],
+  "methods": ["direct", "snapshot_memo", "frtc"],
+  "seed_blocks": {"pilot": {"start": 21000001, "n": 8}, "selection": {"start": 21010001, "n": 1024}, "audit": {"start": 21020001, "n": 256}, "timing": {"start": 21030001, "n": 8}},
+  "selection": {
+    "blocks": 16, "instances_per_block": 64,
+    "budgets": [43200, 86400, 172800],
+    "allocations": ["uniform_anytime", "successive_halving"],
+    "uniform_anytime": "Fixed seed order, fixed seeded policy permutation per instance, update every fully completed policy. Retain completed policy returns from an unfinished final row. No use of an interrupted policy's return.",
+    "successive_halving": "Six phases with equal transition caps floor(B/6), fresh seed index across phases, cumulative arm means, halve surviving arms after each phase (ceil). Retain completed arms from interrupted rows. Each phase charges unfinished work; unspent cap is not transferred. Stop if 64-instance pool exhausted and choose best active empirical mean.",
+    "tie_break": "Lexicographic policy id; every method shares seed/policy ordering",
+    "cost_accounting": "Causal replay of exact completed-run records. Shared evaluator first pays the 200-step advice backbone, then pays each first requested suffix once; direct pays 200 steps per policy. An interrupted event consumes its remaining budget but exposes no return. No pre-check that skips an expensive seed. Both prefix and interrupted work count. This is a transition-budget replay, not a wall-clock selection trial.",
+    "live_replay_validation": "Validate choices, spent transitions and sample counts against a genuinely budget-stopped live evaluator on the first selection block at the smallest budget for both allocations and all methods, before audit outcomes are analyzed."
+  },
+  "primary": {
+    "estimand": "Independent-audit mean return of FRTC-selected policy minus direct-selected policy, equally averaged over three budgets and two allocations, then across 16 independent selection blocks",
+    "inference": "10000 crossed paired bootstrap resamples of selection blocks and 256 audit instances; seed 935; percentile 95% interval",
+    "practical_margin": 20.0,
+    "success_rule": "Lower 95% bound exceeds 20 raw episodic-return units. A single primary contrast; individual budget/allocation contrasts descriptive only.",
+    "negative_control": "Correct snapshot memoization must have identical ledgers, selections and audit performance to FRTC. No superiority over it is hypothesized."
+  },
+  "secondary": ["Exact complete traces and returns of all 36 policies for every pilot, selection and audit instance", "All budget curves and actual charged transitions including interrupted work", "Training/held-out controller returns without filtering", "Eight isolated paired timing instances; one measured evaluation per method, fresh process after disjoint-seed warmup; timing includes neural inference and evaluator work, excludes imports and initial context construction"],
+  "stopping": "Any source/model lock mismatch, exactness failure, budget overrun or live-replay mismatch stops execution. Poor rewards and null/negative effects do not remove seeds or change the design.",
+  "limitations": ["One low-dimensional single-agent continuous-control environment", "Feedforward stochastic policies, not recurrent or decentralized learned control", "Only three training seeds and fixed hyperparameters", "Selection inference is conditional on these trained networks and this gate library", "Transition costs do not capture all neural inference, restore or wall-clock overhead"]
+}

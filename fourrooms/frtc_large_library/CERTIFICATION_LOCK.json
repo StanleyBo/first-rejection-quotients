@@ -1,0 +1,11 @@
+{
+  "locked_utc": "2026-07-20T08:27:00Z",
+  "sealed_audit_state": "absent_at_certification_lock",
+  "certification_decisions_sha256": "bd9407127b2d5bacbd9f7f329bedacd2483b80a200fa1ca62e553e42853ae545",
+  "n_construct_valid_map_clusters": 240,
+  "selected": {
+    "frtc": "age_t04_and_noasc|refresh",
+    "matched_budget_direct": "age_t04_and_noasc|refresh"
+  },
+  "note": "Certification decisions and bootstrap lower bounds were frozen before sealed-audit execution."
+}

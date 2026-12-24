@@ -1,0 +1,55 @@
+{
+  "protocol_name": "frtc_engineering_v2_scaling_and_components",
+  "status": "locked_before_execution",
+  "locked_utc": "2026-07-21T19:24:06Z",
+  "evidence_role": "post-confirmation engineering characterization only",
+  "parent_protocol": "../frtc_large_library/PROTOCOL.json",
+  "seed_start": 20802001,
+  "methods": ["frtc", "shared_prefix_no_dedup", "direct_full_library"],
+  "gate_counts": [36, 72, 144],
+  "fallback_count": 3,
+  "gate_subset_rule": "nested SHA-256 order of full gate ids using the protocol_name as salt",
+  "pilot": {
+    "construct_valid_maps": 1,
+    "paired_repetitions": 3,
+    "purpose": "code, decomposition, stability, and runtime feasibility check"
+  },
+  "full": {
+    "construct_valid_maps": 8,
+    "paired_repetitions": 30,
+    "execution_status": "not_started",
+    "purpose": "implementation-level timing stability on the frozen workload"
+  },
+  "execution": {
+    "fresh_process_per_method": true,
+    "paired_block_order": "SHA-256 permutation by repetition and gate count",
+    "cpu_affinity": 0,
+    "workers": 1,
+    "thread_environment": {
+      "OMP_NUM_THREADS": 1,
+      "OPENBLAS_NUM_THREADS": 1,
+      "MKL_NUM_THREADS": 1
+    },
+    "outlier_rule": "retain every completed timing",
+    "timing_note": "component instrumentation is descriptive; total wall time is measured around the complete evaluator"
+  },
+  "component_metrics": [
+    "initialization_seconds",
+    "gate_scoring_seconds",
+    "raw_backbone_seconds",
+    "snapshot_seconds",
+    "restore_seconds",
+    "continuation_seconds",
+    "materialization_seconds"
+  ],
+  "count_metrics": [
+    "environment_transitions",
+    "raw_calls",
+    "continuation_calls",
+    "full_policy_calls",
+    "snapshot_count",
+    "policy_count",
+    "distinct_edge_ratio"
+  ],
+  "claim_boundary": "Pilot results cannot replace the frozen v1 benchmark. Full results, if executed, remain post-confirmation implementation evidence and do not support policy-value or regret claims."
+}

@@ -1,0 +1,7 @@
+{
+  "completed_utc": "2026-07-20T06:50:22.548149+00:00",
+  "n_requested": 6000,
+  "n_valid": 5013,
+  "protocol_sha256": "1bd6cce0290236837d28c7bb8178266c1afc85fc086ee8ab8dde720cd3567800",
+  "runner_sha256": "bfe8667d6e5abdb3505971911c748adb57a9043790f6fe7d176f6d5803ecdd47"
+}

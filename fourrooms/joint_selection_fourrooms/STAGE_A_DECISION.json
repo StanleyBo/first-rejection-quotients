@@ -1,0 +1,36 @@
+{
+  "frozen_before_stage_b_utc": "2026-07-20T06:59:00Z",
+  "protocol_sha256": "1bd6cce0290236837d28c7bb8178266c1afc85fc086ee8ab8dde720cd3567800",
+  "runner_sha256": "bfe8667d6e5abdb3505971911c748adb57a9043790f6fe7d176f6d5803ecdd47",
+  "analyzer_sha256": "e3a51bd11a3451de32d58da2fd017e5a8fd3f963dca782a18fc0c54793fc7450",
+  "manifest_sha256": "72e1087bf3b8812d37a9109310b0f55ef91da0264c936e4cde6119ff698573dc",
+  "n_requested": 6000,
+  "n_construct_valid": 5013,
+  "primary_lambda": 0.05,
+  "primary_ranking": [
+    "action_gap|refresh",
+    "action_gap|stay",
+    "radius|refresh",
+    "action_gap|local",
+    "no_ascent|refresh",
+    "radius|local",
+    "age|local",
+    "no_ascent|stay",
+    "radius|stay",
+    "no_ascent|local",
+    "age|refresh",
+    "age|stay"
+  ],
+  "proposed_shortlist": [
+    "action_gap|refresh",
+    "action_gap|stay",
+    "radius|refresh"
+  ],
+  "hash_frozen_random_shortlist": [
+    "no_ascent|refresh",
+    "radius|stay",
+    "radius|refresh"
+  ],
+  "separate_marginal_pair": "action_gap|refresh",
+  "integrity_note": "No pair may be added to the proposed shortlist after Stage-B outcomes are observed."
+}

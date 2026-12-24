@@ -1,0 +1,33 @@
+{
+  "completed_utc": "2026-07-20T08:17:39.842357+00:00",
+  "protocol_path": "PROTOCOL.json",
+  "protocol_sha256": "d55ccb5528d5441e8d95483b40aabe119dc7f782e2d2b627d76a5e9a6b744209",
+  "runner_sha256": "375dfb9c29d5808de276c6631cd2ce8a156a102a021853aaaf239e125b161902",
+  "method": "frtc",
+  "block": "validation_b",
+  "seed_start": 20551001,
+  "n_requested_maps": 160,
+  "n_valid_maps": 142,
+  "n_rows": 61344,
+  "environment_transition_budget": 1611518,
+  "invalid_seeds": [
+    20551018,
+    20551023,
+    20551034,
+    20551043,
+    20551069,
+    20551073,
+    20551081,
+    20551085,
+    20551097,
+    20551101,
+    20551110,
+    20551122,
+    20551125,
+    20551126,
+    20551129,
+    20551130,
+    20551131,
+    20551159
+  ]
+}

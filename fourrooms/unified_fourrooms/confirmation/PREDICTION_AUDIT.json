@@ -1,0 +1,49 @@
+{
+  "status": "post_confirmation_diagnostic_not_primary",
+  "prediction_source": "discovery cell means",
+  "evaluation_target": "independent confirmation cell means",
+  "n_policy_cells": 216,
+  "n_failure_severity_contexts": 12,
+  "global_spearman": 0.9941469243634155,
+  "context_spearman_mean": 0.9966084481997182,
+  "context_spearman_median": 0.9972058578937446,
+  "context_spearman_range": [
+    0.9852594339622641,
+    1.0
+  ],
+  "success_only_top1_mean_regret": 0.0,
+  "success_only_top1_max_regret": 0.0,
+  "cost_aware_score": "success_rate - lambda * mean_planner_calls",
+  "cost_aware_results": {
+    "0.001": {
+      "mean_confirmation_regret": 0.0021393257114262487,
+      "max_confirmation_regret": 0.01703980099502489,
+      "exact_choice_contexts": 8,
+      "n_contexts": 12
+    },
+    "0.005": {
+      "mean_confirmation_regret": 0.0017491667279366703,
+      "max_confirmation_regret": 0.009888059701492535,
+      "exact_choice_contexts": 9,
+      "n_contexts": 12
+    },
+    "0.01": {
+      "mean_confirmation_regret": 0.0003969243557772247,
+      "max_confirmation_regret": 0.004763092269326696,
+      "exact_choice_contexts": 11,
+      "n_contexts": 12
+    },
+    "0.02": {
+      "mean_confirmation_regret": 0.0019661949395804457,
+      "max_confirmation_regret": 0.01586034912718215,
+      "exact_choice_contexts": 10,
+      "n_contexts": 12
+    },
+    "0.05": {
+      "mean_confirmation_regret": 0.0005091438071487912,
+      "max_confirmation_regret": 0.006109725685785494,
+      "exact_choice_contexts": 11,
+      "n_contexts": 12
+    }
+  }
+}

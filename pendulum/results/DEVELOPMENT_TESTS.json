@@ -1,0 +1,117 @@
+{
+  "seed": 21090001,
+  "exactness": true,
+  "budget_boundary_checks": [
+    {
+      "method": "direct",
+      "limit": 0,
+      "spent": 0,
+      "completed_policies": 0
+    },
+    {
+      "method": "direct",
+      "limit": 199,
+      "spent": 199,
+      "completed_policies": 0
+    },
+    {
+      "method": "direct",
+      "limit": 200,
+      "spent": 200,
+      "completed_policies": 1
+    },
+    {
+      "method": "direct",
+      "limit": 201,
+      "spent": 201,
+      "completed_policies": 1
+    },
+    {
+      "method": "direct",
+      "limit": 1000,
+      "spent": 1000,
+      "completed_policies": 5
+    },
+    {
+      "method": "direct",
+      "limit": 7200,
+      "spent": 7200,
+      "completed_policies": 36
+    },
+    {
+      "method": "snapshot_memo",
+      "limit": 0,
+      "spent": 0,
+      "completed_policies": 0
+    },
+    {
+      "method": "snapshot_memo",
+      "limit": 199,
+      "spent": 199,
+      "completed_policies": 0
+    },
+    {
+      "method": "snapshot_memo",
+      "limit": 200,
+      "spent": 200,
+      "completed_policies": 9
+    },
+    {
+      "method": "snapshot_memo",
+      "limit": 201,
+      "spent": 201,
+      "completed_policies": 9
+    },
+    {
+      "method": "snapshot_memo",
+      "limit": 1000,
+      "spent": 1000,
+      "completed_policies": 16
+    },
+    {
+      "method": "snapshot_memo",
+      "limit": 7200,
+      "spent": 2861,
+      "completed_policies": 36
+    },
+    {
+      "method": "frtc",
+      "limit": 0,
+      "spent": 0,
+      "completed_policies": 0
+    },
+    {
+      "method": "frtc",
+      "limit": 199,
+      "spent": 199,
+      "completed_policies": 0
+    },
+    {
+      "method": "frtc",
+      "limit": 200,
+      "spent": 200,
+      "completed_policies": 9
+    },
+    {
+      "method": "frtc",
+      "limit": 201,
+      "spent": 201,
+      "completed_policies": 9
+    },
+    {
+      "method": "frtc",
+      "limit": 1000,
+      "spent": 1000,
+      "completed_policies": 16
+    },
+    {
+      "method": "frtc",
+      "limit": 7200,
+      "spent": 2861,
+      "completed_policies": 36
+    }
+  ],
+  "full_rng_restore_exact": true,
+  "omitting_policy_rng_breaks_trace": true,
+  "scope": "Development checks only; seed excluded from pilot/selection/audit/timing; no policy-value tuning."
+}

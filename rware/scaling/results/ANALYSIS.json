@@ -1,0 +1,415 @@
+{
+  "protocol_sha256": "b1f31f66129834dca0fe80b88afb9b74fa6186a4f5d39c5d17b21df049781510",
+  "raw_sha256": "94910f1f381396116fa3042e1833bf9f402f944de18279bd66587f5b0b8c5c81",
+  "code_lock_sha256": "4265a3b0ea90655e4ebd59fbb18ebd5f9841dcb5040db52d68e8856305add1f3",
+  "cells_completed": 9,
+  "rows": 72,
+  "unique_layout_instances": 24,
+  "exact_policy_comparisons": 5760,
+  "cells": [
+    {
+      "layout": "small4",
+      "library": "native8",
+      "n": 8,
+      "policy_count": 24,
+      "used_checkpoints_mean": 6.125,
+      "frtc_snapshot_bytes_mean": 78830.125,
+      "transition_ratio": 1.9369482976040353,
+      "memo_frtc_transition_equal": true,
+      "methods": {
+        "direct": {
+          "seconds_mean": 0.66306622375,
+          "seconds_median": 0.6582911025,
+          "peak_rss_mib_mean": 189.74072265625,
+          "transitions_sum": 12288
+        },
+        "snapshot_memo_prekey": {
+          "seconds_mean": 0.330093875,
+          "seconds_median": 0.339740884,
+          "peak_rss_mib_mean": 187.087890625,
+          "transitions_sum": 6344
+        },
+        "frtc": {
+          "seconds_mean": 0.32546834275,
+          "seconds_median": 0.3299034735,
+          "peak_rss_mib_mean": 188.23876953125,
+          "transitions_sum": 6344
+        }
+      },
+      "direct_over_frtc": {
+        "geomean": 2.046892409944442,
+        "pointwise_ci95": [
+          1.87917733771459,
+          2.2295094557646307
+        ]
+      },
+      "memo_over_frtc": {
+        "geomean": 1.0155787469123063,
+        "pointwise_ci95": [
+          0.9726517827226797,
+          1.0536801325186091
+        ]
+      }
+    },
+    {
+      "layout": "small4",
+      "library": "event_time16",
+      "n": 8,
+      "policy_count": 48,
+      "used_checkpoints_mean": 6,
+      "frtc_snapshot_bytes_mean": 77000.375,
+      "transition_ratio": 4.959838546922301,
+      "memo_frtc_transition_equal": true,
+      "methods": {
+        "direct": {
+          "seconds_mean": 1.32828161775,
+          "seconds_median": 1.3144855149999999,
+          "peak_rss_mib_mean": 195.24755859375,
+          "transitions_sum": 24576
+        },
+        "snapshot_memo_prekey": {
+          "seconds_mean": 0.252597875375,
+          "seconds_median": 0.230007889,
+          "peak_rss_mib_mean": 192.8251953125,
+          "transitions_sum": 4955
+        },
+        "frtc": {
+          "seconds_mean": 0.254906863125,
+          "seconds_median": 0.22610164,
+          "peak_rss_mib_mean": 191.2265625,
+          "transitions_sum": 4955
+        }
+      },
+      "direct_over_frtc": {
+        "geomean": 5.457875183075099,
+        "pointwise_ci95": [
+          4.341095851920708,
+          6.829864341070128
+        ]
+      },
+      "memo_over_frtc": {
+        "geomean": 0.9849681181220985,
+        "pointwise_ci95": [
+          0.9514933062066411,
+          1.0175239642808427
+        ]
+      }
+    },
+    {
+      "layout": "small4",
+      "library": "time16",
+      "n": 8,
+      "policy_count": 48,
+      "used_checkpoints_mean": 16,
+      "frtc_snapshot_bytes_mean": 205472.5,
+      "transition_ratio": 1.8113207547169812,
+      "memo_frtc_transition_equal": true,
+      "methods": {
+        "direct": {
+          "seconds_mean": 1.329826159375,
+          "seconds_median": 1.3150279955,
+          "peak_rss_mib_mean": 195.21533203125,
+          "transitions_sum": 24576
+        },
+        "snapshot_memo_prekey": {
+          "seconds_mean": 0.69732702,
+          "seconds_median": 0.702220208,
+          "peak_rss_mib_mean": 194.7314453125,
+          "transitions_sum": 13568
+        },
+        "frtc": {
+          "seconds_mean": 0.7011284518750001,
+          "seconds_median": 0.694807602,
+          "peak_rss_mib_mean": 197.14453125,
+          "transitions_sum": 13568
+        }
+      },
+      "direct_over_frtc": {
+        "geomean": 1.897871961316778,
+        "pointwise_ci95": [
+          1.8509823505946728,
+          1.9430449216702568
+        ]
+      },
+      "memo_over_frtc": {
+        "geomean": 0.9951304525158581,
+        "pointwise_ci95": [
+          0.9634283663806604,
+          1.026613235394928
+        ]
+      }
+    },
+    {
+      "layout": "medium8",
+      "library": "native8",
+      "n": 8,
+      "policy_count": 24,
+      "used_checkpoints_mean": 6.5,
+      "frtc_snapshot_bytes_mean": 125470.875,
+      "transition_ratio": 1.8486535279073266,
+      "memo_frtc_transition_equal": true,
+      "methods": {
+        "direct": {
+          "seconds_mean": 1.199034554,
+          "seconds_median": 1.203360141,
+          "peak_rss_mib_mean": 219.66455078125,
+          "transitions_sum": 12288
+        },
+        "snapshot_memo_prekey": {
+          "seconds_mean": 0.62076179475,
+          "seconds_median": 0.620393364,
+          "peak_rss_mib_mean": 219.66455078125,
+          "transitions_sum": 6647
+        },
+        "frtc": {
+          "seconds_mean": 0.6174527315,
+          "seconds_median": 0.620708784,
+          "peak_rss_mib_mean": 219.66455078125,
+          "transitions_sum": 6647
+        }
+      },
+      "direct_over_frtc": {
+        "geomean": 1.9425635012501279,
+        "pointwise_ci95": [
+          1.86674466490322,
+          2.026449808807754
+        ]
+      },
+      "memo_over_frtc": {
+        "geomean": 1.0051817086135877,
+        "pointwise_ci95": [
+          0.9922223826208493,
+          1.0187966752288804
+        ]
+      }
+    },
+    {
+      "layout": "medium8",
+      "library": "event_time16",
+      "n": 8,
+      "policy_count": 48,
+      "used_checkpoints_mean": 6.25,
+      "frtc_snapshot_bytes_mean": 120163.25,
+      "transition_ratio": 4.885884691848907,
+      "memo_frtc_transition_equal": true,
+      "methods": {
+        "direct": {
+          "seconds_mean": 2.417631132,
+          "seconds_median": 2.4121530719999997,
+          "peak_rss_mib_mean": 219.66455078125,
+          "transitions_sum": 24576
+        },
+        "snapshot_memo_prekey": {
+          "seconds_mean": 0.480500779125,
+          "seconds_median": 0.47086968250000005,
+          "peak_rss_mib_mean": 219.66455078125,
+          "transitions_sum": 5030
+        },
+        "frtc": {
+          "seconds_mean": 0.47331786525,
+          "seconds_median": 0.476090299,
+          "peak_rss_mib_mean": 219.66455078125,
+          "transitions_sum": 5030
+        }
+      },
+      "direct_over_frtc": {
+        "geomean": 5.178423738018069,
+        "pointwise_ci95": [
+          4.667680279175466,
+          5.802821882005412
+        ]
+      },
+      "memo_over_frtc": {
+        "geomean": 1.0151725155591997,
+        "pointwise_ci95": [
+          1.000095753639199,
+          1.0303801937404509
+        ]
+      }
+    },
+    {
+      "layout": "medium8",
+      "library": "time16",
+      "n": 8,
+      "policy_count": 48,
+      "used_checkpoints_mean": 16,
+      "frtc_snapshot_bytes_mean": 307823.75,
+      "transition_ratio": 1.8113207547169812,
+      "memo_frtc_transition_equal": true,
+      "methods": {
+        "direct": {
+          "seconds_mean": 2.44622351325,
+          "seconds_median": 2.4238363165,
+          "peak_rss_mib_mean": 219.66455078125,
+          "transitions_sum": 24576
+        },
+        "snapshot_memo_prekey": {
+          "seconds_mean": 1.265624801875,
+          "seconds_median": 1.2665895835,
+          "peak_rss_mib_mean": 219.66455078125,
+          "transitions_sum": 13568
+        },
+        "frtc": {
+          "seconds_mean": 1.271689982625,
+          "seconds_median": 1.2741458535,
+          "peak_rss_mib_mean": 219.66455078125,
+          "transitions_sum": 13568
+        }
+      },
+      "direct_over_frtc": {
+        "geomean": 1.9227901977210513,
+        "pointwise_ci95": [
+          1.8792613363514,
+          1.9677702694992225
+        ]
+      },
+      "memo_over_frtc": {
+        "geomean": 0.9950454720518185,
+        "pointwise_ci95": [
+          0.9769176415015967,
+          1.0134744250296108
+        ]
+      }
+    },
+    {
+      "layout": "large16",
+      "library": "native8",
+      "n": 8,
+      "policy_count": 24,
+      "used_checkpoints_mean": 5.125,
+      "frtc_snapshot_bytes_mean": 180671,
+      "transition_ratio": 1.9224030037546933,
+      "memo_frtc_transition_equal": true,
+      "methods": {
+        "direct": {
+          "seconds_mean": 2.893447495625,
+          "seconds_median": 2.9289332315000003,
+          "peak_rss_mib_mean": 273.21240234375,
+          "transitions_sum": 12288
+        },
+        "snapshot_memo_prekey": {
+          "seconds_mean": 1.3060991985,
+          "seconds_median": 1.3659782900000002,
+          "peak_rss_mib_mean": 273.21240234375,
+          "transitions_sum": 6392
+        },
+        "frtc": {
+          "seconds_mean": 1.302210132625,
+          "seconds_median": 1.3853510015000001,
+          "peak_rss_mib_mean": 273.21240234375,
+          "transitions_sum": 6392
+        }
+      },
+      "direct_over_frtc": {
+        "geomean": 2.2432902427972765,
+        "pointwise_ci95": [
+          2.001186756755972,
+          2.533760501722726
+        ]
+      },
+      "memo_over_frtc": {
+        "geomean": 1.0051637425231887,
+        "pointwise_ci95": [
+          0.9931393791764179,
+          1.021320756755407
+        ]
+      }
+    },
+    {
+      "layout": "large16",
+      "library": "event_time16",
+      "n": 8,
+      "policy_count": 48,
+      "used_checkpoints_mean": 5.875,
+      "frtc_snapshot_bytes_mean": 206076.25,
+      "transition_ratio": 4.232133631823661,
+      "memo_frtc_transition_equal": true,
+      "methods": {
+        "direct": {
+          "seconds_mean": 6.100424244,
+          "seconds_median": 6.2085959435,
+          "peak_rss_mib_mean": 273.21240234375,
+          "transitions_sum": 24576
+        },
+        "snapshot_memo_prekey": {
+          "seconds_mean": 1.20233850925,
+          "seconds_median": 1.185034726,
+          "peak_rss_mib_mean": 273.21240234375,
+          "transitions_sum": 5807
+        },
+        "frtc": {
+          "seconds_mean": 1.188860738125,
+          "seconds_median": 1.150292124,
+          "peak_rss_mib_mean": 273.21240234375,
+          "transitions_sum": 5807
+        }
+      },
+      "direct_over_frtc": {
+        "geomean": 5.195771075669625,
+        "pointwise_ci95": [
+          4.618064112356789,
+          5.910439488746603
+        ]
+      },
+      "memo_over_frtc": {
+        "geomean": 1.0116730390603137,
+        "pointwise_ci95": [
+          0.9992584362937674,
+          1.0237641509192066
+        ]
+      }
+    },
+    {
+      "layout": "large16",
+      "library": "time16",
+      "n": 8,
+      "policy_count": 48,
+      "used_checkpoints_mean": 16,
+      "frtc_snapshot_bytes_mean": 560838,
+      "transition_ratio": 1.8113207547169812,
+      "memo_frtc_transition_equal": true,
+      "methods": {
+        "direct": {
+          "seconds_mean": 5.83996015675,
+          "seconds_median": 5.8206534125000005,
+          "peak_rss_mib_mean": 273.21240234375,
+          "transitions_sum": 24576
+        },
+        "snapshot_memo_prekey": {
+          "seconds_mean": 2.786178177,
+          "seconds_median": 2.8246755465,
+          "peak_rss_mib_mean": 273.21240234375,
+          "transitions_sum": 13568
+        },
+        "frtc": {
+          "seconds_mean": 2.751098270375,
+          "seconds_median": 2.775216266,
+          "peak_rss_mib_mean": 273.21240234375,
+          "transitions_sum": 13568
+        }
+      },
+      "direct_over_frtc": {
+        "geomean": 2.121446808133064,
+        "pointwise_ci95": [
+          2.0679005571025786,
+          2.17133064210216
+        ]
+      },
+      "memo_over_frtc": {
+        "geomean": 1.0128928172861726,
+        "pointwise_ci95": [
+          1.00732282652374,
+          1.0185796513699215
+        ]
+      }
+    }
+  ],
+  "limitations": [
+    "Eight seeds per layout is a small systems benchmark, not a powered policy-value study",
+    "64-step horizon isolates joint-state/library scaling and does not establish long-horizon performance",
+    "Robot count and map size change together; no causal attribution to robot count alone",
+    "Same sufficient snapshot semantics and shared execution code across evaluators; validates evaluator orchestration, not correctness of the environment or controller",
+    "Correct memoization is expected to match FRTC transition counts; a small timing difference is not algorithmic superiority",
+    "All outcomes including slowdown, low reward, and low reuse are retained"
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "completed_utc": "2026-07-21T11:37:45.611415+00:00",
+  "protocol_sha256": "6a22de1b819632cb79f1168e03609d447e4274245cbaf64403908fae4601dc1a",
+  "runner_sha256": "2e097df9cc6f0363db8205bf5933f2fb0e285d60702a78c8208087954f3f1404",
+  "wall_seconds": 462.7561440949794,
+  "coordinator_peak_rss_kib": 215040,
+  "method": "direct_successive_halving",
+  "block": "confirm_c",
+  "target_transition_budget": 1491572,
+  "used_transition_budget": 1491448,
+  "unused_transition_budget": 124,
+  "n_rows": 5228,
+  "n_distinct_maps": 595,
+  "selected_policy": "no_ascent|refresh",
+  "final_active_count": 1,
+  "stages": [
+    {
+      "stage": 0,
+      "requested_new_maps": 2,
+      "completed_new_maps": 2,
+      "active_before": 432,
+      "active_after": 216,
+      "stage_rows": 864,
+      "used_transitions_after": 258959,
+      "stopped_for_budget": false
+    },
+    {
+      "stage": 1,
+      "requested_new_maps": 2,
+      "completed_new_maps": 2,
+      "active_before": 216,
+      "active_after": 108,
+      "stage_rows": 432,
+      "used_transitions_after": 423163,
+      "stopped_for_budget": false
+    },
+    {
+      "stage": 2,
+      "requested_new_maps": 5,
+      "completed_new_maps": 5,
+      "active_before": 108,
+      "active_after": 54,
+      "stage_rows": 540,
+      "used_transitions_after": 564233,
+      "stopped_for_budget": false
+    },
+    {
+      "stage": 3,
+      "requested_new_maps": 10,
+      "completed_new_maps": 10,
+      "active_before": 54,
+      "active_after": 27,
+      "stage_rows": 540,
+      "used_transitions_after": 776179,
+      "stopped_for_budget": false
+    },
+    {
+      "stage": 4,
+      "requested_new_maps": 20,
+      "completed_new_maps": 20,
+      "active_before": 27,
+      "active_after": 14,
+      "stage_rows": 540,
+      "used_transitions_after": 955773,
+      "stopped_for_budget": false
+    },
+    {
+      "stage": 5,
+      "requested_new_maps": 40,
+      "completed_new_maps": 40,
+      "active_before": 14,
+      "active_after": 7,
+      "stage_rows": 560,
+      "used_transitions_after": 1109083,
+      "stopped_for_budget": false
+    },
+    {
+      "stage": 6,
+      "requested_new_maps": 80,
+      "completed_new_maps": 80,
+      "active_before": 7,
+      "active_after": 4,
+      "stage_rows": 560,
+      "used_transitions_after": 1245915,
+      "stopped_for_budget": false
+    },
+    {
+      "stage": 7,
+      "requested_new_maps": 160,
+      "completed_new_maps": 160,
+      "active_before": 4,
+      "active_after": 2,
+      "stage_rows": 640,
+      "used_transitions_after": 1379371,
+      "stopped_for_budget": false
+    },
+    {
+      "stage": 8,
+      "requested_new_maps": 320,
+      "completed_new_maps": 276,
+      "active_before": 2,
+      "active_after": 1,
+      "stage_rows": 552,
+      "used_transitions_after": 1491448,
+      "stopped_for_budget": true
+    }
+  ],
+  "executed_but_excluded_terminal_cost": 332
+}

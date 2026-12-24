@@ -1,0 +1,30 @@
+{
+  "completed_seeds": [
+    131,
+    132,
+    133
+  ],
+  "reports": [
+    {
+      "name": "advice",
+      "max_actor_mean_export_error": 5.960464477539063e-08,
+      "num_timesteps": 32768
+    },
+    {
+      "name": "ppo131",
+      "max_actor_mean_export_error": 8.940696716308594e-08,
+      "num_timesteps": 131072
+    },
+    {
+      "name": "ppo132",
+      "max_actor_mean_export_error": 1.7881393432617188e-07,
+      "num_timesteps": 131072
+    },
+    {
+      "name": "ppo133",
+      "max_actor_mean_export_error": 2.384185791015625e-07,
+      "num_timesteps": 131072
+    }
+  ],
+  "last_seed_seconds": 13.072736501693726
+}

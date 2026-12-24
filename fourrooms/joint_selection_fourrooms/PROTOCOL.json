@@ -1,0 +1,77 @@
+{
+  "protocol_name": "fourrooms_joint_gate_fallback_selection_v1",
+  "status": "frozen_before_stage_a_and_stage_b_execution",
+  "created_utc": "2026-07-20T06:55:00Z",
+  "objective": "Prospectively evaluate whether one-action Stage-A logging can shortlist gate-fallback pairs whose sustained policies are subsequently certified and selected on independent Stage-B maps.",
+  "base_environment_protocol": "../unified_fourrooms/PROTOCOL.json",
+  "target_distribution": {
+    "failure": ["none", "support", "content", "joint"],
+    "severity": ["low", "medium", "high"],
+    "weights": "uniform over the 12 failure-by-severity contexts"
+  },
+  "library": {
+    "gates": ["age", "radius", "no_ascent", "action_gap"],
+    "fallbacks": ["stay", "local", "refresh"],
+    "baseline": ["always_accept", "local"],
+    "fixed_fallback_controls": [["always_reject", "stay"], ["always_reject", "local"], ["always_reject", "refresh"]]
+  },
+  "utility": {
+    "primary_lambda_per_extra_planner_call": 0.05,
+    "sensitivity_lambdas": [0.001, 0.005, 0.01, 0.02, 0.05],
+    "net": "success - lambda * (planner_calls - 1)",
+    "normalized": "(net + lambda * horizon) / (1 + lambda * horizon)",
+    "range": [0.0, 1.0],
+    "gate_query_cost": 0.0,
+    "choice_note": "lambda=0.05 was selected from the already disclosed diagnostic grid before any joint-selection outcomes; all five values are retained."
+  },
+  "stage_a": {
+    "seed_start": 20401001,
+    "n_unique_seed_units": 6000,
+    "one_context_per_seed": true,
+    "action_arms": ["raw", "stay", "local", "refresh"],
+    "assignment": "exactly balanced within each failure-by-severity context before construct-validity filtering",
+    "propensity": 0.25,
+    "intervention": "Follow frozen raw advice to the declared event, apply the assigned failure, randomize exactly one action, then restore the same frozen-raw continuation.",
+    "primary_estimator": "inverse-propensity estimate of normalized one-action continuation utility for every gate-fallback pair",
+    "shortlist_size": 3
+  },
+  "stage_b_certification": {
+    "seed_start": 20411001,
+    "n_requested_maps": 500,
+    "policies_run": "all 12 library pairs, baseline, and three always-reject fixed-fallback controls",
+    "candidate_use": "Only the frozen Stage-A top-3 pairs enter the proposed certification rule.",
+    "primary_interval": "paired map bootstrap, 20000 draws, Bonferroni one-sided 95% lower bounds across shortlisted candidates",
+    "safety_tolerance_normalized": 0.0,
+    "selection_rule": "Among candidates whose simultaneous lower bound versus baseline is at least zero, select the largest lower bound; otherwise select baseline."
+  },
+  "stage_b_sealed_audit": {
+    "seed_start": 20421001,
+    "n_requested_maps": 800,
+    "opened_after": "Stage-A shortlist and Stage-B certification choice are written",
+    "purpose": "Estimate final-policy regret, finite-library oracle value, rank transport, and safety on independent maps."
+  },
+  "comparators": [
+    "proposed Stage-A top-3 plus Stage-B certification",
+    "hash-frozen random top-3 plus the same certification",
+    "separate marginal best-gate plus marginal best-fallback",
+    "direct full-policy uniform RCT under the same Stage-B map-policy budget",
+    "best gate with local fallback on the sealed audit",
+    "best always-reject fixed fallback on the sealed audit",
+    "oracle finite-library pair on the sealed audit"
+  ],
+  "metrics": [
+    "shortlist top-1 recall",
+    "shortlist top-3 recall",
+    "Stage-A versus sealed-audit Spearman correlation",
+    "sealed-audit final-policy regret",
+    "baseline violation",
+    "nominal certification coverage",
+    "total episode budget"
+  ],
+  "random_shortlist_seed": 2026072005,
+  "exclusions": [
+    "The base environment cannot generate a valid construct under the frozen rule.",
+    "For Stage B, a map enters the uniform 12-context estimand only if all three severity constructs are valid; the rule is policy- and outcome-independent."
+  ],
+  "claim_boundary": "This benchmark tests a finite hand-specified library in FourRooms. It does not establish unrestricted learned-policy optimality or external deployment safety."
+}

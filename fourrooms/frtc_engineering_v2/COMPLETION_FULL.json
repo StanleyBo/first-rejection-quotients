@@ -1,0 +1,33 @@
+{
+  "completed_utc": "2026-07-21T21:58:39Z",
+  "first_result_completed_utc": "2026-07-21T20:31:46Z",
+  "aggregate_run_files": 270,
+  "paired_blocks": 90,
+  "methods_per_block": 3,
+  "map_observations_per_run": 8,
+  "independent_map_count": 8,
+  "timing_repetitions_per_map_gate_cell": 30,
+  "observations_dropped": 0,
+  "runner_restarts": 0,
+  "launcher": {
+    "parallel_paired_blocks": 16,
+    "completed_method_runs": 270,
+    "skipped_method_runs": 0,
+    "cpu_affinities": [0, 4, 8, 12, 16, 20, 24, 28, 32, 36, 40, 44, 48, 52, 56, 60],
+    "gpus_used": false
+  },
+  "exactness": {
+    "paired_map_gate_repetition_comparisons": 720,
+    "value_digest_failures": 0,
+    "checksum_failures_at_1e-9": 0,
+    "maximum_checksum_range": 1.2232703738845885e-10
+  },
+  "hashes": {
+    "FULL_OUTPUT_SHA256.txt": "cede4b40d293babda10e24050856904987a268734685af5328b80ecc14560e4a",
+    "ANALYSIS_FULL.json": "0d26241c62b983ac4bf58c302e3fd07dc12fa7ed5ba624d016aecbebbd66732c",
+    "FULL_REPORT.md": "eac8c53b815098647efa12ddc40292952f20b7ac95fb4a02e12b0c7da3a4e1e3",
+    "benchmark_v2.py": "c5b75e02d3ba2c9f9f59ec9d1192a5a3e209cc6cb76da6cd83b6ed78153f2d7c",
+    "analyze_full_v2.py_effective": "27b7a1db4d0ba246606ad261b48d1f541294eaccd2a9ab1213d614805f675112"
+  },
+  "claim_boundary": "Completed post-confirmation implementation evidence under the frozen sixteen-block pinned-CPU apparatus; no policy-value, regret, universal hardware, or GPU claim."
+}

@@ -1,0 +1,9 @@
+{
+  "amended_utc": "2026-07-21T20:52:00Z",
+  "trigger": "During the predeclared mechanical exactness monitoring, all per-policy value/trace digests matched but the aggregate checksum differed by up to approximately 1.22e-10 because direct adds utilities one policy at a time whereas FRTC and shared-prefix add context-level partial sums.",
+  "change": "Retain exact equality of the SHA-256 value digest as the primary pathwise check and change the redundant floating aggregate checksum tolerance from 1e-10 to 1e-9.",
+  "scientific_impact": "None. No runner, output, timing endpoint, value, trace token, gate subset, map, repetition, speedup calculation, or observation was changed or dropped. The tolerance remains over seven orders of magnitude below the smallest reported policy-value resolution and only accommodates floating summation order.",
+  "old_analyzer_sha256": "44f8014dd4ef38f383aa3258baa94bd93b175031d46d4b4432a191313775e4ce",
+  "effective_analyzer_sha256": "27b7a1db4d0ba246606ad261b48d1f541294eaccd2a9ab1213d614805f675112",
+  "boundary": "The amendment was prompted by an exactness diagnostic, not by inspecting or optimizing any timing or speedup outcome."
+}

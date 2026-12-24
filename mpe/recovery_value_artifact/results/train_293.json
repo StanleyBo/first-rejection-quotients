@@ -1,0 +1,34 @@
+[
+  {
+    "seed": 293,
+    "round": 0,
+    "dataset_episodes": 64,
+    "collection_return": -21.97145588048713,
+    "last_loss": 0.2237202376127243,
+    "seconds": 7.4604811668396
+  },
+  {
+    "seed": 293,
+    "round": 1,
+    "dataset_episodes": 128,
+    "collection_return": -75.83419822850314,
+    "last_loss": 0.19975502789020538,
+    "seconds": 13.045610904693604
+  },
+  {
+    "seed": 293,
+    "round": 2,
+    "dataset_episodes": 192,
+    "collection_return": -29.808976402870798,
+    "last_loss": 0.27446502447128296,
+    "seconds": 18.655463457107544
+  },
+  {
+    "seed": 293,
+    "round": 3,
+    "dataset_episodes": 256,
+    "collection_return": -23.527847788425284,
+    "last_loss": 0.22650162875652313,
+    "seconds": 23.965773105621338
+  }
+]

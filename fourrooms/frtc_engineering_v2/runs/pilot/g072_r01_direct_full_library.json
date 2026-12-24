@@ -1,0 +1,39 @@
+{
+  "completed_utc": "2026-07-21T19:34:22Z",
+  "phase": "pilot",
+  "repetition": 1,
+  "method": "direct_full_library",
+  "protocol_sha256": "68603f4745d3ef6d8364afd8000b0277966c1497f33369f32b18e6ab7b69c682",
+  "runner_sha256": "dbcb5eb0b147afa318ac9f59f6f91a71cab9eb3f82546865d2dc69de7366e9cf",
+  "pid": 3194521,
+  "cpu_affinity": [
+    0
+  ],
+  "cpu_user_seconds": 49.339335999999996,
+  "cpu_system_seconds": 0.008147999999999989,
+  "peak_rss_kib": 164864,
+  "transitions": 92480,
+  "raw_calls": 0,
+  "continuation_calls": 0,
+  "full_policy_calls": 2592,
+  "snapshot_count": 0,
+  "distinct_edges": 0,
+  "checksum": 2032.5571428571893,
+  "components": {
+    "initialization_seconds": 0.0,
+    "gate_scoring_seconds": 0.0,
+    "raw_backbone_seconds": 49.22510328388307,
+    "snapshot_seconds": 0.0,
+    "restore_seconds": 0.0,
+    "continuation_seconds": 0.0,
+    "materialization_seconds": 0.0
+  },
+  "wall_seconds": 49.298138085054234,
+  "seeds": [
+    20802001
+  ],
+  "gate_count": 72,
+  "policy_count": 216,
+  "context_count": 12,
+  "distinct_edge_ratio": 0.0
+}

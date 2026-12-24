@@ -1,0 +1,21 @@
+{
+  "created_utc": "2026-09-28T16:31:12.635255+00:00",
+  "phase": "before_pilot_and_formal",
+  "python": "3.13.13",
+  "platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.35",
+  "sha256": {
+    "PROTOCOL.json": "b1f31f66129834dca0fe80b88afb9b74fa6186a4f5d39c5d17b21df049781510",
+    "README.md": "f912d692eb3fe47d9a99da6f512738436f40ea4a44126de2854c34ccaed240c2",
+    "analyze.py": "ee18f63e24fd9e3b17da0093b8642b760b444c093cc62303790f36ba2bccc301",
+    "requirements.txt": "d581b321d8c67bca18a114ad0f75c9fd9f6a2e4caa6028dc4b46ebc24b640ab0",
+    "run.py": "d0dae97845409f1e62880686b842bbaf438644a2a9c50b72a5bca700643304ae",
+    "vendor/rware/__init__.py": "a5aa8b89cf8bf06fd644d9514a6b7af66132df50b6867601b947af608da70352",
+    "vendor/rware/rendering.py": "9343be0a27c3510337f23f4f72398c0ce6b8b552a72b08e81536f3ded3e45b78",
+    "vendor/rware/utils/__init__.py": "06ed8060f002eca2d186a0e2ef239d4198c497736cb228d020ace3471fcf8526",
+    "vendor/rware/utils/spaces.py": "d69029c9278dc924954eba0cb13e8109fbfc0b40a0510514392cdd8d6173773f",
+    "vendor/rware/utils/wrappers.py": "9cadefa1a8be737d36e7b073c6f60cfd451ae2a84893eaf33f20b44377a396d5",
+    "vendor/rware/warehouse.py": "29ff5910827d8eddfa16a3ed6d595161ece20965bca9939b103abf7b3d12bc98",
+    "warehouse_core.py": "7f585172149913b7021e4af9f1451a85131176ef32dbaa5af460d5847285aa7c",
+    "worker.py": "25064665ffdeaaedd84f24419296c68295cf64dd6d29a93bc9d252c440dc97c8"
+  }
+}

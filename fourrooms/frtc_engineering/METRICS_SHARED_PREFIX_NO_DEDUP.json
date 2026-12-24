@@ -1,0 +1,25 @@
+{
+  "completed_utc": "2026-07-21T12:05:41Z",
+  "method": "shared_prefix_no_dedup",
+  "seeds": [
+    20801002,
+    20801003,
+    20801004,
+    20801005,
+    20801006,
+    20801007,
+    20801008,
+    20801009
+  ],
+  "protocol_sha256": "53ca346380af5e8d0f9173d40e5a88ee743046d09d56b5d97f291a28d75129a5",
+  "runner_sha256": "93f6fa9fe7cd0227ea045226cb945ff32ec93a5660b6ece1d2e19e5b9473b2bc",
+  "transitions": 875757,
+  "raw_calls": 96,
+  "continuation_calls": 32742,
+  "snapshot_count": 1028,
+  "wall_seconds": 890.1011500109453,
+  "cpu_user_seconds": 889.8701100000001,
+  "cpu_system_seconds": 0.15320899999999998,
+  "peak_python_heap_bytes": 1393012,
+  "peak_rss_kib": 218112
+}

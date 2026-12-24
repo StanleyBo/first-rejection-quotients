@@ -1,0 +1,10 @@
+{
+  "stage": "complete",
+  "completed": 512,
+  "expected": 512,
+  "source_sha256": {
+    "PROTOCOL.json": "a498feb9ebb0ddcc4fbdb3612782456f345cd81ab57c04e59a872f215a3bcc00",
+    "warehouse_core.py": "b250797606752ef5764a928f55e4bfdeaf9880da64439bcb460e0d5217e21be6",
+    "run_natural_event.py": "6fd528470b27d8d78e83db7bb92225d6d655461f79f71ebd16e2d004801b9640"
+  }
+}

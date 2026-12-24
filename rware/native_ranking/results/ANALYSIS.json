@@ -1,0 +1,2633 @@
+{
+  "primary_native_ranking_reversals": {
+    "layout_results": {
+      "tiny2": {
+        "fraction": 0.0,
+        "reversed_comparisons": 0,
+        "eligible_comparisons": 84,
+        "details": [
+          {
+            "gate_pair": [
+              "accept",
+              "age32"
+            ],
+            "fallback_pair": [
+              "dynamic_greedy",
+              "reservation"
+            ],
+            "mean_difference_first_fallback": -4.5390625,
+            "mean_difference_second_fallback": -4.96484375,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "accept",
+              "age32"
+            ],
+            "fallback_pair": [
+              "dynamic_greedy",
+              "sticky_random"
+            ],
+            "mean_difference_first_fallback": -4.5390625,
+            "mean_difference_second_fallback": -4.27734375,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "accept",
+              "age32"
+            ],
+            "fallback_pair": [
+              "reservation",
+              "sticky_random"
+            ],
+            "mean_difference_first_fallback": -4.96484375,
+            "mean_difference_second_fallback": -4.27734375,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "accept",
+              "congestion"
+            ],
+            "fallback_pair": [
+              "dynamic_greedy",
+              "reservation"
+            ],
+            "mean_difference_first_fallback": -1.015625,
+            "mean_difference_second_fallback": -1.2890625,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "accept",
+              "congestion"
+            ],
+            "fallback_pair": [
+              "dynamic_greedy",
+              "sticky_random"
+            ],
+            "mean_difference_first_fallback": -1.015625,
+            "mean_difference_second_fallback": -1.0390625,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "accept",
+              "congestion"
+            ],
+            "fallback_pair": [
+              "reservation",
+              "sticky_random"
+            ],
+            "mean_difference_first_fallback": -1.2890625,
+            "mean_difference_second_fallback": -1.0390625,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "accept",
+              "allocation_change"
+            ],
+            "fallback_pair": [
+              "dynamic_greedy",
+              "reservation"
+            ],
+            "mean_difference_first_fallback": -5.06640625,
+            "mean_difference_second_fallback": -5.13671875,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "accept",
+              "allocation_change"
+            ],
+            "fallback_pair": [
+              "dynamic_greedy",
+              "sticky_random"
+            ],
+            "mean_difference_first_fallback": -5.06640625,
+            "mean_difference_second_fallback": -4.45703125,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "accept",
+              "allocation_change"
+            ],
+            "fallback_pair": [
+              "reservation",
+              "sticky_random"
+            ],
+            "mean_difference_first_fallback": -5.13671875,
+            "mean_difference_second_fallback": -4.45703125,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "accept",
+              "stalled3"
+            ],
+            "fallback_pair": [
+              "dynamic_greedy",
+              "reservation"
+            ],
+            "mean_difference_first_fallback": -4.4921875,
+            "mean_difference_second_fallback": -5.0234375,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "accept",
+              "stalled3"
+            ],
+            "fallback_pair": [
+              "dynamic_greedy",
+              "sticky_random"
+            ],
+            "mean_difference_first_fallback": -4.4921875,
+            "mean_difference_second_fallback": -4.37109375,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "accept",
+              "stalled3"
+            ],
+            "fallback_pair": [
+              "reservation",
+              "sticky_random"
+            ],
+            "mean_difference_first_fallback": -5.0234375,
+            "mean_difference_second_fallback": -4.37109375,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "accept",
+              "no_delivery15"
+            ],
+            "fallback_pair": [
+              "dynamic_greedy",
+              "reservation"
+            ],
+            "mean_difference_first_fallback": -4.51953125,
+            "mean_difference_second_fallback": -4.95703125,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "accept",
+              "no_delivery15"
+            ],
+            "fallback_pair": [
+              "dynamic_greedy",
+              "sticky_random"
+            ],
+            "mean_difference_first_fallback": -4.51953125,
+            "mean_difference_second_fallback": -4.28125,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "accept",
+              "no_delivery15"
+            ],
+            "fallback_pair": [
+              "reservation",
+              "sticky_random"
+            ],
+            "mean_difference_first_fallback": -4.95703125,
+            "mean_difference_second_fallback": -4.28125,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "accept",
+              "radius4"
+            ],
+            "fallback_pair": [
+              "dynamic_greedy",
+              "reservation"
+            ],
+            "mean_difference_first_fallback": -5.0390625,
+            "mean_difference_second_fallback": -5.2890625,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "accept",
+              "radius4"
+            ],
+            "fallback_pair": [
+              "dynamic_greedy",
+              "sticky_random"
+            ],
+            "mean_difference_first_fallback": -5.0390625,
+            "mean_difference_second_fallback": -4.42578125,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "accept",
+              "radius4"
+            ],
+            "fallback_pair": [
+              "reservation",
+              "sticky_random"
+            ],
+            "mean_difference_first_fallback": -5.2890625,
+            "mean_difference_second_fallback": -4.42578125,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "accept",
+              "load_stale"
+            ],
+            "fallback_pair": [
+              "dynamic_greedy",
+              "reservation"
+            ],
+            "mean_difference_first_fallback": -5.06640625,
+            "mean_difference_second_fallback": -5.15234375,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "accept",
+              "load_stale"
+            ],
+            "fallback_pair": [
+              "dynamic_greedy",
+              "sticky_random"
+            ],
+            "mean_difference_first_fallback": -5.06640625,
+            "mean_difference_second_fallback": -4.2890625,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "accept",
+              "load_stale"
+            ],
+            "fallback_pair": [
+              "reservation",
+              "sticky_random"
+            ],
+            "mean_difference_first_fallback": -5.15234375,
+            "mean_difference_second_fallback": -4.2890625,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "age32",
+              "congestion"
+            ],
+            "fallback_pair": [
+              "dynamic_greedy",
+              "reservation"
+            ],
+            "mean_difference_first_fallback": 3.5234375,
+            "mean_difference_second_fallback": 3.67578125,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "age32",
+              "congestion"
+            ],
+            "fallback_pair": [
+              "dynamic_greedy",
+              "sticky_random"
+            ],
+            "mean_difference_first_fallback": 3.5234375,
+            "mean_difference_second_fallback": 3.23828125,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "age32",
+              "congestion"
+            ],
+            "fallback_pair": [
+              "reservation",
+              "sticky_random"
+            ],
+            "mean_difference_first_fallback": 3.67578125,
+            "mean_difference_second_fallback": 3.23828125,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "age32",
+              "allocation_change"
+            ],
+            "fallback_pair": [
+              "dynamic_greedy",
+              "reservation"
+            ],
+            "mean_difference_first_fallback": -0.52734375,
+            "mean_difference_second_fallback": -0.171875,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "age32",
+              "allocation_change"
+            ],
+            "fallback_pair": [
+              "dynamic_greedy",
+              "sticky_random"
+            ],
+            "mean_difference_first_fallback": -0.52734375,
+            "mean_difference_second_fallback": -0.1796875,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "age32",
+              "allocation_change"
+            ],
+            "fallback_pair": [
+              "reservation",
+              "sticky_random"
+            ],
+            "mean_difference_first_fallback": -0.171875,
+            "mean_difference_second_fallback": -0.1796875,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "age32",
+              "stalled3"
+            ],
+            "fallback_pair": [
+              "dynamic_greedy",
+              "reservation"
+            ],
+            "mean_difference_first_fallback": 0.046875,
+            "mean_difference_second_fallback": -0.05859375,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "age32",
+              "stalled3"
+            ],
+            "fallback_pair": [
+              "dynamic_greedy",
+              "sticky_random"
+            ],
+            "mean_difference_first_fallback": 0.046875,
+            "mean_difference_second_fallback": -0.09375,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "age32",
+              "stalled3"
+            ],
+            "fallback_pair": [
+              "reservation",
+              "sticky_random"
+            ],
+            "mean_difference_first_fallback": -0.05859375,
+            "mean_difference_second_fallback": -0.09375,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "age32",
+              "no_delivery15"
+            ],
+            "fallback_pair": [
+              "dynamic_greedy",
+              "reservation"
+            ],
+            "mean_difference_first_fallback": 0.01953125,
+            "mean_difference_second_fallback": 0.0078125,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "age32",
+              "no_delivery15"
+            ],
+            "fallback_pair": [
+              "dynamic_greedy",
+              "sticky_random"
+            ],
+            "mean_difference_first_fallback": 0.01953125,
+            "mean_difference_second_fallback": -0.00390625,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "age32",
+              "no_delivery15"
+            ],
+            "fallback_pair": [
+              "reservation",
+              "sticky_random"
+            ],
+            "mean_difference_first_fallback": 0.0078125,
+            "mean_difference_second_fallback": -0.00390625,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "age32",
+              "radius4"
+            ],
+            "fallback_pair": [
+              "dynamic_greedy",
+              "reservation"
+            ],
+            "mean_difference_first_fallback": -0.5,
+            "mean_difference_second_fallback": -0.32421875,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "age32",
+              "radius4"
+            ],
+            "fallback_pair": [
+              "dynamic_greedy",
+              "sticky_random"
+            ],
+            "mean_difference_first_fallback": -0.5,
+            "mean_difference_second_fallback": -0.1484375,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "age32",
+              "radius4"
+            ],
+            "fallback_pair": [
+              "reservation",
+              "sticky_random"
+            ],
+            "mean_difference_first_fallback": -0.32421875,
+            "mean_difference_second_fallback": -0.1484375,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "age32",
+              "load_stale"
+            ],
+            "fallback_pair": [
+              "dynamic_greedy",
+              "reservation"
+            ],
+            "mean_difference_first_fallback": -0.52734375,
+            "mean_difference_second_fallback": -0.1875,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "age32",
+              "load_stale"
+            ],
+            "fallback_pair": [
+              "dynamic_greedy",
+              "sticky_random"
+            ],
+            "mean_difference_first_fallback": -0.52734375,
+            "mean_difference_second_fallback": -0.01171875,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "age32",
+              "load_stale"
+            ],
+            "fallback_pair": [
+              "reservation",
+              "sticky_random"
+            ],
+            "mean_difference_first_fallback": -0.1875,
+            "mean_difference_second_fallback": -0.01171875,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "congestion",
+              "allocation_change"
+            ],
+            "fallback_pair": [
+              "dynamic_greedy",
+              "reservation"
+            ],
+            "mean_difference_first_fallback": -4.05078125,
+            "mean_difference_second_fallback": -3.84765625,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "congestion",
+              "allocation_change"
+            ],
+            "fallback_pair": [
+              "dynamic_greedy",
+              "sticky_random"
+            ],
+            "mean_difference_first_fallback": -4.05078125,
+            "mean_difference_second_fallback": -3.41796875,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "congestion",
+              "allocation_change"
+            ],
+            "fallback_pair": [
+              "reservation",
+              "sticky_random"
+            ],
+            "mean_difference_first_fallback": -3.84765625,
+            "mean_difference_second_fallback": -3.41796875,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "congestion",
+              "stalled3"
+            ],
+            "fallback_pair": [
+              "dynamic_greedy",
+              "reservation"
+            ],
+            "mean_difference_first_fallback": -3.4765625,
+            "mean_difference_second_fallback": -3.734375,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "congestion",
+              "stalled3"
+            ],
+            "fallback_pair": [
+              "dynamic_greedy",
+              "sticky_random"
+            ],
+            "mean_difference_first_fallback": -3.4765625,
+            "mean_difference_second_fallback": -3.33203125,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "congestion",
+              "stalled3"
+            ],
+            "fallback_pair": [
+              "reservation",
+              "sticky_random"
+            ],
+            "mean_difference_first_fallback": -3.734375,
+            "mean_difference_second_fallback": -3.33203125,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "congestion",
+              "no_delivery15"
+            ],
+            "fallback_pair": [
+              "dynamic_greedy",
+              "reservation"
+            ],
+            "mean_difference_first_fallback": -3.50390625,
+            "mean_difference_second_fallback": -3.66796875,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "congestion",
+              "no_delivery15"
+            ],
+            "fallback_pair": [
+              "dynamic_greedy",
+              "sticky_random"
+            ],
+            "mean_difference_first_fallback": -3.50390625,
+            "mean_difference_second_fallback": -3.2421875,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "congestion",
+              "no_delivery15"
+            ],
+            "fallback_pair": [
+              "reservation",
+              "sticky_random"
+            ],
+            "mean_difference_first_fallback": -3.66796875,
+            "mean_difference_second_fallback": -3.2421875,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "congestion",
+              "radius4"
+            ],
+            "fallback_pair": [
+              "dynamic_greedy",
+              "reservation"
+            ],
+            "mean_difference_first_fallback": -4.0234375,
+            "mean_difference_second_fallback": -4.0,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "congestion",
+              "radius4"
+            ],
+            "fallback_pair": [
+              "dynamic_greedy",
+              "sticky_random"
+            ],
+            "mean_difference_first_fallback": -4.0234375,
+            "mean_difference_second_fallback": -3.38671875,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "congestion",
+              "radius4"
+            ],
+            "fallback_pair": [
+              "reservation",
+              "sticky_random"
+            ],
+            "mean_difference_first_fallback": -4.0,
+            "mean_difference_second_fallback": -3.38671875,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "congestion",
+              "load_stale"
+            ],
+            "fallback_pair": [
+              "dynamic_greedy",
+              "reservation"
+            ],
+            "mean_difference_first_fallback": -4.05078125,
+            "mean_difference_second_fallback": -3.86328125,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "congestion",
+              "load_stale"
+            ],
+            "fallback_pair": [
+              "dynamic_greedy",
+              "sticky_random"
+            ],
+            "mean_difference_first_fallback": -4.05078125,
+            "mean_difference_second_fallback": -3.25,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "congestion",
+              "load_stale"
+            ],
+            "fallback_pair": [
+              "reservation",
+              "sticky_random"
+            ],
+            "mean_difference_first_fallback": -3.86328125,
+            "mean_difference_second_fallback": -3.25,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "allocation_change",
+              "stalled3"
+            ],
+            "fallback_pair": [
+              "dynamic_greedy",
+              "reservation"
+            ],
+            "mean_difference_first_fallback": 0.57421875,
+            "mean_difference_second_fallback": 0.11328125,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "allocation_change",
+              "stalled3"
+            ],
+            "fallback_pair": [
+              "dynamic_greedy",
+              "sticky_random"
+            ],
+            "mean_difference_first_fallback": 0.57421875,
+            "mean_difference_second_fallback": 0.0859375,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "allocation_change",
+              "stalled3"
+            ],
+            "fallback_pair": [
+              "reservation",
+              "sticky_random"
+            ],
+            "mean_difference_first_fallback": 0.11328125,
+            "mean_difference_second_fallback": 0.0859375,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "allocation_change",
+              "no_delivery15"
+            ],
+            "fallback_pair": [
+              "dynamic_greedy",
+              "reservation"
+            ],
+            "mean_difference_first_fallback": 0.546875,
+            "mean_difference_second_fallback": 0.1796875,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "allocation_change",
+              "no_delivery15"
+            ],
+            "fallback_pair": [
+              "dynamic_greedy",
+              "sticky_random"
+            ],
+            "mean_difference_first_fallback": 0.546875,
+            "mean_difference_second_fallback": 0.17578125,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "allocation_change",
+              "no_delivery15"
+            ],
+            "fallback_pair": [
+              "reservation",
+              "sticky_random"
+            ],
+            "mean_difference_first_fallback": 0.1796875,
+            "mean_difference_second_fallback": 0.17578125,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "allocation_change",
+              "radius4"
+            ],
+            "fallback_pair": [
+              "dynamic_greedy",
+              "reservation"
+            ],
+            "mean_difference_first_fallback": 0.02734375,
+            "mean_difference_second_fallback": -0.15234375,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "allocation_change",
+              "radius4"
+            ],
+            "fallback_pair": [
+              "dynamic_greedy",
+              "sticky_random"
+            ],
+            "mean_difference_first_fallback": 0.02734375,
+            "mean_difference_second_fallback": 0.03125,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "allocation_change",
+              "radius4"
+            ],
+            "fallback_pair": [
+              "reservation",
+              "sticky_random"
+            ],
+            "mean_difference_first_fallback": -0.15234375,
+            "mean_difference_second_fallback": 0.03125,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "allocation_change",
+              "load_stale"
+            ],
+            "fallback_pair": [
+              "dynamic_greedy",
+              "reservation"
+            ],
+            "mean_difference_first_fallback": 0.0,
+            "mean_difference_second_fallback": -0.015625,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "allocation_change",
+              "load_stale"
+            ],
+            "fallback_pair": [
+              "dynamic_greedy",
+              "sticky_random"
+            ],
+            "mean_difference_first_fallback": 0.0,
+            "mean_difference_second_fallback": 0.16796875,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "allocation_change",
+              "load_stale"
+            ],
+            "fallback_pair": [
+              "reservation",
+              "sticky_random"
+            ],
+            "mean_difference_first_fallback": -0.015625,
+            "mean_difference_second_fallback": 0.16796875,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "stalled3",
+              "no_delivery15"
+            ],
+            "fallback_pair": [
+              "dynamic_greedy",
+              "reservation"
+            ],
+            "mean_difference_first_fallback": -0.02734375,
+            "mean_difference_second_fallback": 0.06640625,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "stalled3",
+              "no_delivery15"
+            ],
+            "fallback_pair": [
+              "dynamic_greedy",
+              "sticky_random"
+            ],
+            "mean_difference_first_fallback": -0.02734375,
+            "mean_difference_second_fallback": 0.08984375,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "stalled3",
+              "no_delivery15"
+            ],
+            "fallback_pair": [
+              "reservation",
+              "sticky_random"
+            ],
+            "mean_difference_first_fallback": 0.06640625,
+            "mean_difference_second_fallback": 0.08984375,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "stalled3",
+              "radius4"
+            ],
+            "fallback_pair": [
+              "dynamic_greedy",
+              "reservation"
+            ],
+            "mean_difference_first_fallback": -0.546875,
+            "mean_difference_second_fallback": -0.265625,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "stalled3",
+              "radius4"
+            ],
+            "fallback_pair": [
+              "dynamic_greedy",
+              "sticky_random"
+            ],
+            "mean_difference_first_fallback": -0.546875,
+            "mean_difference_second_fallback": -0.0546875,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "stalled3",
+              "radius4"
+            ],
+            "fallback_pair": [
+              "reservation",
+              "sticky_random"
+            ],
+            "mean_difference_first_fallback": -0.265625,
+            "mean_difference_second_fallback": -0.0546875,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "stalled3",
+              "load_stale"
+            ],
+            "fallback_pair": [
+              "dynamic_greedy",
+              "reservation"
+            ],
+            "mean_difference_first_fallback": -0.57421875,
+            "mean_difference_second_fallback": -0.12890625,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "stalled3",
+              "load_stale"
+            ],
+            "fallback_pair": [
+              "dynamic_greedy",
+              "sticky_random"
+            ],
+            "mean_difference_first_fallback": -0.57421875,
+            "mean_difference_second_fallback": 0.08203125,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "stalled3",
+              "load_stale"
+            ],
+            "fallback_pair": [
+              "reservation",
+              "sticky_random"
+            ],
+            "mean_difference_first_fallback": -0.12890625,
+            "mean_difference_second_fallback": 0.08203125,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "no_delivery15",
+              "radius4"
+            ],
+            "fallback_pair": [
+              "dynamic_greedy",
+              "reservation"
+            ],
+            "mean_difference_first_fallback": -0.51953125,
+            "mean_difference_second_fallback": -0.33203125,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "no_delivery15",
+              "radius4"
+            ],
+            "fallback_pair": [
+              "dynamic_greedy",
+              "sticky_random"
+            ],
+            "mean_difference_first_fallback": -0.51953125,
+            "mean_difference_second_fallback": -0.14453125,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "no_delivery15",
+              "radius4"
+            ],
+            "fallback_pair": [
+              "reservation",
+              "sticky_random"
+            ],
+            "mean_difference_first_fallback": -0.33203125,
+            "mean_difference_second_fallback": -0.14453125,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "no_delivery15",
+              "load_stale"
+            ],
+            "fallback_pair": [
+              "dynamic_greedy",
+              "reservation"
+            ],
+            "mean_difference_first_fallback": -0.546875,
+            "mean_difference_second_fallback": -0.1953125,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "no_delivery15",
+              "load_stale"
+            ],
+            "fallback_pair": [
+              "dynamic_greedy",
+              "sticky_random"
+            ],
+            "mean_difference_first_fallback": -0.546875,
+            "mean_difference_second_fallback": -0.0078125,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "no_delivery15",
+              "load_stale"
+            ],
+            "fallback_pair": [
+              "reservation",
+              "sticky_random"
+            ],
+            "mean_difference_first_fallback": -0.1953125,
+            "mean_difference_second_fallback": -0.0078125,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "radius4",
+              "load_stale"
+            ],
+            "fallback_pair": [
+              "dynamic_greedy",
+              "reservation"
+            ],
+            "mean_difference_first_fallback": -0.02734375,
+            "mean_difference_second_fallback": 0.13671875,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "radius4",
+              "load_stale"
+            ],
+            "fallback_pair": [
+              "dynamic_greedy",
+              "sticky_random"
+            ],
+            "mean_difference_first_fallback": -0.02734375,
+            "mean_difference_second_fallback": 0.13671875,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "radius4",
+              "load_stale"
+            ],
+            "fallback_pair": [
+              "reservation",
+              "sticky_random"
+            ],
+            "mean_difference_first_fallback": 0.13671875,
+            "mean_difference_second_fallback": 0.13671875,
+            "practical_reversal": false
+          }
+        ]
+      },
+      "small4": {
+        "fraction": 0.0,
+        "reversed_comparisons": 0,
+        "eligible_comparisons": 84,
+        "details": [
+          {
+            "gate_pair": [
+              "accept",
+              "age32"
+            ],
+            "fallback_pair": [
+              "dynamic_greedy",
+              "reservation"
+            ],
+            "mean_difference_first_fallback": -6.55078125,
+            "mean_difference_second_fallback": -6.5234375,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "accept",
+              "age32"
+            ],
+            "fallback_pair": [
+              "dynamic_greedy",
+              "sticky_random"
+            ],
+            "mean_difference_first_fallback": -6.55078125,
+            "mean_difference_second_fallback": -5.6796875,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "accept",
+              "age32"
+            ],
+            "fallback_pair": [
+              "reservation",
+              "sticky_random"
+            ],
+            "mean_difference_first_fallback": -6.5234375,
+            "mean_difference_second_fallback": -5.6796875,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "accept",
+              "congestion"
+            ],
+            "fallback_pair": [
+              "dynamic_greedy",
+              "reservation"
+            ],
+            "mean_difference_first_fallback": -3.47265625,
+            "mean_difference_second_fallback": -3.6953125,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "accept",
+              "congestion"
+            ],
+            "fallback_pair": [
+              "dynamic_greedy",
+              "sticky_random"
+            ],
+            "mean_difference_first_fallback": -3.47265625,
+            "mean_difference_second_fallback": -3.015625,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "accept",
+              "congestion"
+            ],
+            "fallback_pair": [
+              "reservation",
+              "sticky_random"
+            ],
+            "mean_difference_first_fallback": -3.6953125,
+            "mean_difference_second_fallback": -3.015625,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "accept",
+              "allocation_change"
+            ],
+            "fallback_pair": [
+              "dynamic_greedy",
+              "reservation"
+            ],
+            "mean_difference_first_fallback": -6.80078125,
+            "mean_difference_second_fallback": -6.7578125,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "accept",
+              "allocation_change"
+            ],
+            "fallback_pair": [
+              "dynamic_greedy",
+              "sticky_random"
+            ],
+            "mean_difference_first_fallback": -6.80078125,
+            "mean_difference_second_fallback": -5.78125,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "accept",
+              "allocation_change"
+            ],
+            "fallback_pair": [
+              "reservation",
+              "sticky_random"
+            ],
+            "mean_difference_first_fallback": -6.7578125,
+            "mean_difference_second_fallback": -5.78125,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "accept",
+              "stalled3"
+            ],
+            "fallback_pair": [
+              "dynamic_greedy",
+              "reservation"
+            ],
+            "mean_difference_first_fallback": -5.05859375,
+            "mean_difference_second_fallback": -5.26171875,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "accept",
+              "stalled3"
+            ],
+            "fallback_pair": [
+              "dynamic_greedy",
+              "sticky_random"
+            ],
+            "mean_difference_first_fallback": -5.05859375,
+            "mean_difference_second_fallback": -4.76171875,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "accept",
+              "stalled3"
+            ],
+            "fallback_pair": [
+              "reservation",
+              "sticky_random"
+            ],
+            "mean_difference_first_fallback": -5.26171875,
+            "mean_difference_second_fallback": -4.76171875,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "accept",
+              "no_delivery15"
+            ],
+            "fallback_pair": [
+              "dynamic_greedy",
+              "reservation"
+            ],
+            "mean_difference_first_fallback": -5.71875,
+            "mean_difference_second_fallback": -5.77734375,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "accept",
+              "no_delivery15"
+            ],
+            "fallback_pair": [
+              "dynamic_greedy",
+              "sticky_random"
+            ],
+            "mean_difference_first_fallback": -5.71875,
+            "mean_difference_second_fallback": -5.08203125,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "accept",
+              "no_delivery15"
+            ],
+            "fallback_pair": [
+              "reservation",
+              "sticky_random"
+            ],
+            "mean_difference_first_fallback": -5.77734375,
+            "mean_difference_second_fallback": -5.08203125,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "accept",
+              "radius4"
+            ],
+            "fallback_pair": [
+              "dynamic_greedy",
+              "reservation"
+            ],
+            "mean_difference_first_fallback": -6.80078125,
+            "mean_difference_second_fallback": -6.86328125,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "accept",
+              "radius4"
+            ],
+            "fallback_pair": [
+              "dynamic_greedy",
+              "sticky_random"
+            ],
+            "mean_difference_first_fallback": -6.80078125,
+            "mean_difference_second_fallback": -5.6640625,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "accept",
+              "radius4"
+            ],
+            "fallback_pair": [
+              "reservation",
+              "sticky_random"
+            ],
+            "mean_difference_first_fallback": -6.86328125,
+            "mean_difference_second_fallback": -5.6640625,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "accept",
+              "load_stale"
+            ],
+            "fallback_pair": [
+              "dynamic_greedy",
+              "reservation"
+            ],
+            "mean_difference_first_fallback": -6.80078125,
+            "mean_difference_second_fallback": -6.79296875,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "accept",
+              "load_stale"
+            ],
+            "fallback_pair": [
+              "dynamic_greedy",
+              "sticky_random"
+            ],
+            "mean_difference_first_fallback": -6.80078125,
+            "mean_difference_second_fallback": -5.80078125,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "accept",
+              "load_stale"
+            ],
+            "fallback_pair": [
+              "reservation",
+              "sticky_random"
+            ],
+            "mean_difference_first_fallback": -6.79296875,
+            "mean_difference_second_fallback": -5.80078125,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "age32",
+              "congestion"
+            ],
+            "fallback_pair": [
+              "dynamic_greedy",
+              "reservation"
+            ],
+            "mean_difference_first_fallback": 3.078125,
+            "mean_difference_second_fallback": 2.828125,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "age32",
+              "congestion"
+            ],
+            "fallback_pair": [
+              "dynamic_greedy",
+              "sticky_random"
+            ],
+            "mean_difference_first_fallback": 3.078125,
+            "mean_difference_second_fallback": 2.6640625,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "age32",
+              "congestion"
+            ],
+            "fallback_pair": [
+              "reservation",
+              "sticky_random"
+            ],
+            "mean_difference_first_fallback": 2.828125,
+            "mean_difference_second_fallback": 2.6640625,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "age32",
+              "allocation_change"
+            ],
+            "fallback_pair": [
+              "dynamic_greedy",
+              "reservation"
+            ],
+            "mean_difference_first_fallback": -0.25,
+            "mean_difference_second_fallback": -0.234375,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "age32",
+              "allocation_change"
+            ],
+            "fallback_pair": [
+              "dynamic_greedy",
+              "sticky_random"
+            ],
+            "mean_difference_first_fallback": -0.25,
+            "mean_difference_second_fallback": -0.1015625,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "age32",
+              "allocation_change"
+            ],
+            "fallback_pair": [
+              "reservation",
+              "sticky_random"
+            ],
+            "mean_difference_first_fallback": -0.234375,
+            "mean_difference_second_fallback": -0.1015625,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "age32",
+              "stalled3"
+            ],
+            "fallback_pair": [
+              "dynamic_greedy",
+              "reservation"
+            ],
+            "mean_difference_first_fallback": 1.4921875,
+            "mean_difference_second_fallback": 1.26171875,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "age32",
+              "stalled3"
+            ],
+            "fallback_pair": [
+              "dynamic_greedy",
+              "sticky_random"
+            ],
+            "mean_difference_first_fallback": 1.4921875,
+            "mean_difference_second_fallback": 0.91796875,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "age32",
+              "stalled3"
+            ],
+            "fallback_pair": [
+              "reservation",
+              "sticky_random"
+            ],
+            "mean_difference_first_fallback": 1.26171875,
+            "mean_difference_second_fallback": 0.91796875,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "age32",
+              "no_delivery15"
+            ],
+            "fallback_pair": [
+              "dynamic_greedy",
+              "reservation"
+            ],
+            "mean_difference_first_fallback": 0.83203125,
+            "mean_difference_second_fallback": 0.74609375,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "age32",
+              "no_delivery15"
+            ],
+            "fallback_pair": [
+              "dynamic_greedy",
+              "sticky_random"
+            ],
+            "mean_difference_first_fallback": 0.83203125,
+            "mean_difference_second_fallback": 0.59765625,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "age32",
+              "no_delivery15"
+            ],
+            "fallback_pair": [
+              "reservation",
+              "sticky_random"
+            ],
+            "mean_difference_first_fallback": 0.74609375,
+            "mean_difference_second_fallback": 0.59765625,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "age32",
+              "radius4"
+            ],
+            "fallback_pair": [
+              "dynamic_greedy",
+              "reservation"
+            ],
+            "mean_difference_first_fallback": -0.25,
+            "mean_difference_second_fallback": -0.33984375,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "age32",
+              "radius4"
+            ],
+            "fallback_pair": [
+              "dynamic_greedy",
+              "sticky_random"
+            ],
+            "mean_difference_first_fallback": -0.25,
+            "mean_difference_second_fallback": 0.015625,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "age32",
+              "radius4"
+            ],
+            "fallback_pair": [
+              "reservation",
+              "sticky_random"
+            ],
+            "mean_difference_first_fallback": -0.33984375,
+            "mean_difference_second_fallback": 0.015625,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "age32",
+              "load_stale"
+            ],
+            "fallback_pair": [
+              "dynamic_greedy",
+              "reservation"
+            ],
+            "mean_difference_first_fallback": -0.25,
+            "mean_difference_second_fallback": -0.26953125,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "age32",
+              "load_stale"
+            ],
+            "fallback_pair": [
+              "dynamic_greedy",
+              "sticky_random"
+            ],
+            "mean_difference_first_fallback": -0.25,
+            "mean_difference_second_fallback": -0.12109375,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "age32",
+              "load_stale"
+            ],
+            "fallback_pair": [
+              "reservation",
+              "sticky_random"
+            ],
+            "mean_difference_first_fallback": -0.26953125,
+            "mean_difference_second_fallback": -0.12109375,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "congestion",
+              "allocation_change"
+            ],
+            "fallback_pair": [
+              "dynamic_greedy",
+              "reservation"
+            ],
+            "mean_difference_first_fallback": -3.328125,
+            "mean_difference_second_fallback": -3.0625,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "congestion",
+              "allocation_change"
+            ],
+            "fallback_pair": [
+              "dynamic_greedy",
+              "sticky_random"
+            ],
+            "mean_difference_first_fallback": -3.328125,
+            "mean_difference_second_fallback": -2.765625,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "congestion",
+              "allocation_change"
+            ],
+            "fallback_pair": [
+              "reservation",
+              "sticky_random"
+            ],
+            "mean_difference_first_fallback": -3.0625,
+            "mean_difference_second_fallback": -2.765625,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "congestion",
+              "stalled3"
+            ],
+            "fallback_pair": [
+              "dynamic_greedy",
+              "reservation"
+            ],
+            "mean_difference_first_fallback": -1.5859375,
+            "mean_difference_second_fallback": -1.56640625,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "congestion",
+              "stalled3"
+            ],
+            "fallback_pair": [
+              "dynamic_greedy",
+              "sticky_random"
+            ],
+            "mean_difference_first_fallback": -1.5859375,
+            "mean_difference_second_fallback": -1.74609375,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "congestion",
+              "stalled3"
+            ],
+            "fallback_pair": [
+              "reservation",
+              "sticky_random"
+            ],
+            "mean_difference_first_fallback": -1.56640625,
+            "mean_difference_second_fallback": -1.74609375,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "congestion",
+              "no_delivery15"
+            ],
+            "fallback_pair": [
+              "dynamic_greedy",
+              "reservation"
+            ],
+            "mean_difference_first_fallback": -2.24609375,
+            "mean_difference_second_fallback": -2.08203125,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "congestion",
+              "no_delivery15"
+            ],
+            "fallback_pair": [
+              "dynamic_greedy",
+              "sticky_random"
+            ],
+            "mean_difference_first_fallback": -2.24609375,
+            "mean_difference_second_fallback": -2.06640625,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "congestion",
+              "no_delivery15"
+            ],
+            "fallback_pair": [
+              "reservation",
+              "sticky_random"
+            ],
+            "mean_difference_first_fallback": -2.08203125,
+            "mean_difference_second_fallback": -2.06640625,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "congestion",
+              "radius4"
+            ],
+            "fallback_pair": [
+              "dynamic_greedy",
+              "reservation"
+            ],
+            "mean_difference_first_fallback": -3.328125,
+            "mean_difference_second_fallback": -3.16796875,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "congestion",
+              "radius4"
+            ],
+            "fallback_pair": [
+              "dynamic_greedy",
+              "sticky_random"
+            ],
+            "mean_difference_first_fallback": -3.328125,
+            "mean_difference_second_fallback": -2.6484375,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "congestion",
+              "radius4"
+            ],
+            "fallback_pair": [
+              "reservation",
+              "sticky_random"
+            ],
+            "mean_difference_first_fallback": -3.16796875,
+            "mean_difference_second_fallback": -2.6484375,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "congestion",
+              "load_stale"
+            ],
+            "fallback_pair": [
+              "dynamic_greedy",
+              "reservation"
+            ],
+            "mean_difference_first_fallback": -3.328125,
+            "mean_difference_second_fallback": -3.09765625,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "congestion",
+              "load_stale"
+            ],
+            "fallback_pair": [
+              "dynamic_greedy",
+              "sticky_random"
+            ],
+            "mean_difference_first_fallback": -3.328125,
+            "mean_difference_second_fallback": -2.78515625,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "congestion",
+              "load_stale"
+            ],
+            "fallback_pair": [
+              "reservation",
+              "sticky_random"
+            ],
+            "mean_difference_first_fallback": -3.09765625,
+            "mean_difference_second_fallback": -2.78515625,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "allocation_change",
+              "stalled3"
+            ],
+            "fallback_pair": [
+              "dynamic_greedy",
+              "reservation"
+            ],
+            "mean_difference_first_fallback": 1.7421875,
+            "mean_difference_second_fallback": 1.49609375,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "allocation_change",
+              "stalled3"
+            ],
+            "fallback_pair": [
+              "dynamic_greedy",
+              "sticky_random"
+            ],
+            "mean_difference_first_fallback": 1.7421875,
+            "mean_difference_second_fallback": 1.01953125,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "allocation_change",
+              "stalled3"
+            ],
+            "fallback_pair": [
+              "reservation",
+              "sticky_random"
+            ],
+            "mean_difference_first_fallback": 1.49609375,
+            "mean_difference_second_fallback": 1.01953125,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "allocation_change",
+              "no_delivery15"
+            ],
+            "fallback_pair": [
+              "dynamic_greedy",
+              "reservation"
+            ],
+            "mean_difference_first_fallback": 1.08203125,
+            "mean_difference_second_fallback": 0.98046875,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "allocation_change",
+              "no_delivery15"
+            ],
+            "fallback_pair": [
+              "dynamic_greedy",
+              "sticky_random"
+            ],
+            "mean_difference_first_fallback": 1.08203125,
+            "mean_difference_second_fallback": 0.69921875,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "allocation_change",
+              "no_delivery15"
+            ],
+            "fallback_pair": [
+              "reservation",
+              "sticky_random"
+            ],
+            "mean_difference_first_fallback": 0.98046875,
+            "mean_difference_second_fallback": 0.69921875,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "allocation_change",
+              "radius4"
+            ],
+            "fallback_pair": [
+              "dynamic_greedy",
+              "reservation"
+            ],
+            "mean_difference_first_fallback": 0.0,
+            "mean_difference_second_fallback": -0.10546875,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "allocation_change",
+              "radius4"
+            ],
+            "fallback_pair": [
+              "dynamic_greedy",
+              "sticky_random"
+            ],
+            "mean_difference_first_fallback": 0.0,
+            "mean_difference_second_fallback": 0.1171875,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "allocation_change",
+              "radius4"
+            ],
+            "fallback_pair": [
+              "reservation",
+              "sticky_random"
+            ],
+            "mean_difference_first_fallback": -0.10546875,
+            "mean_difference_second_fallback": 0.1171875,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "allocation_change",
+              "load_stale"
+            ],
+            "fallback_pair": [
+              "dynamic_greedy",
+              "reservation"
+            ],
+            "mean_difference_first_fallback": 0.0,
+            "mean_difference_second_fallback": -0.03515625,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "allocation_change",
+              "load_stale"
+            ],
+            "fallback_pair": [
+              "dynamic_greedy",
+              "sticky_random"
+            ],
+            "mean_difference_first_fallback": 0.0,
+            "mean_difference_second_fallback": -0.01953125,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "allocation_change",
+              "load_stale"
+            ],
+            "fallback_pair": [
+              "reservation",
+              "sticky_random"
+            ],
+            "mean_difference_first_fallback": -0.03515625,
+            "mean_difference_second_fallback": -0.01953125,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "stalled3",
+              "no_delivery15"
+            ],
+            "fallback_pair": [
+              "dynamic_greedy",
+              "reservation"
+            ],
+            "mean_difference_first_fallback": -0.66015625,
+            "mean_difference_second_fallback": -0.515625,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "stalled3",
+              "no_delivery15"
+            ],
+            "fallback_pair": [
+              "dynamic_greedy",
+              "sticky_random"
+            ],
+            "mean_difference_first_fallback": -0.66015625,
+            "mean_difference_second_fallback": -0.3203125,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "stalled3",
+              "no_delivery15"
+            ],
+            "fallback_pair": [
+              "reservation",
+              "sticky_random"
+            ],
+            "mean_difference_first_fallback": -0.515625,
+            "mean_difference_second_fallback": -0.3203125,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "stalled3",
+              "radius4"
+            ],
+            "fallback_pair": [
+              "dynamic_greedy",
+              "reservation"
+            ],
+            "mean_difference_first_fallback": -1.7421875,
+            "mean_difference_second_fallback": -1.6015625,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "stalled3",
+              "radius4"
+            ],
+            "fallback_pair": [
+              "dynamic_greedy",
+              "sticky_random"
+            ],
+            "mean_difference_first_fallback": -1.7421875,
+            "mean_difference_second_fallback": -0.90234375,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "stalled3",
+              "radius4"
+            ],
+            "fallback_pair": [
+              "reservation",
+              "sticky_random"
+            ],
+            "mean_difference_first_fallback": -1.6015625,
+            "mean_difference_second_fallback": -0.90234375,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "stalled3",
+              "load_stale"
+            ],
+            "fallback_pair": [
+              "dynamic_greedy",
+              "reservation"
+            ],
+            "mean_difference_first_fallback": -1.7421875,
+            "mean_difference_second_fallback": -1.53125,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "stalled3",
+              "load_stale"
+            ],
+            "fallback_pair": [
+              "dynamic_greedy",
+              "sticky_random"
+            ],
+            "mean_difference_first_fallback": -1.7421875,
+            "mean_difference_second_fallback": -1.0390625,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "stalled3",
+              "load_stale"
+            ],
+            "fallback_pair": [
+              "reservation",
+              "sticky_random"
+            ],
+            "mean_difference_first_fallback": -1.53125,
+            "mean_difference_second_fallback": -1.0390625,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "no_delivery15",
+              "radius4"
+            ],
+            "fallback_pair": [
+              "dynamic_greedy",
+              "reservation"
+            ],
+            "mean_difference_first_fallback": -1.08203125,
+            "mean_difference_second_fallback": -1.0859375,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "no_delivery15",
+              "radius4"
+            ],
+            "fallback_pair": [
+              "dynamic_greedy",
+              "sticky_random"
+            ],
+            "mean_difference_first_fallback": -1.08203125,
+            "mean_difference_second_fallback": -0.58203125,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "no_delivery15",
+              "radius4"
+            ],
+            "fallback_pair": [
+              "reservation",
+              "sticky_random"
+            ],
+            "mean_difference_first_fallback": -1.0859375,
+            "mean_difference_second_fallback": -0.58203125,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "no_delivery15",
+              "load_stale"
+            ],
+            "fallback_pair": [
+              "dynamic_greedy",
+              "reservation"
+            ],
+            "mean_difference_first_fallback": -1.08203125,
+            "mean_difference_second_fallback": -1.015625,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "no_delivery15",
+              "load_stale"
+            ],
+            "fallback_pair": [
+              "dynamic_greedy",
+              "sticky_random"
+            ],
+            "mean_difference_first_fallback": -1.08203125,
+            "mean_difference_second_fallback": -0.71875,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "no_delivery15",
+              "load_stale"
+            ],
+            "fallback_pair": [
+              "reservation",
+              "sticky_random"
+            ],
+            "mean_difference_first_fallback": -1.015625,
+            "mean_difference_second_fallback": -0.71875,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "radius4",
+              "load_stale"
+            ],
+            "fallback_pair": [
+              "dynamic_greedy",
+              "reservation"
+            ],
+            "mean_difference_first_fallback": 0.0,
+            "mean_difference_second_fallback": 0.0703125,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "radius4",
+              "load_stale"
+            ],
+            "fallback_pair": [
+              "dynamic_greedy",
+              "sticky_random"
+            ],
+            "mean_difference_first_fallback": 0.0,
+            "mean_difference_second_fallback": -0.13671875,
+            "practical_reversal": false
+          },
+          {
+            "gate_pair": [
+              "radius4",
+              "load_stale"
+            ],
+            "fallback_pair": [
+              "reservation",
+              "sticky_random"
+            ],
+            "mean_difference_first_fallback": 0.0703125,
+            "mean_difference_second_fallback": -0.13671875,
+            "practical_reversal": false
+          }
+        ]
+      }
+    },
+    "equal_layout_mean_fraction": 0.0,
+    "paired_cluster_bootstrap_95ci": [
+      0.0,
+      0.005952380952380952
+    ],
+    "bootstrap_draws": 10000,
+    "practical_margin_deliveries": 0.25,
+    "comparison_definition": "28 unordered gate pairs x 3 unordered fallback pairs per layout"
+  },
+  "layout_and_fallback_rankings": {
+    "tiny2": {
+      "mean_deliveries_by_gate_fallback": {
+        "accept": {
+          "dynamic_greedy": 2.0,
+          "reservation": 2.0,
+          "sticky_random": 2.0
+        },
+        "age32": {
+          "dynamic_greedy": 6.5390625,
+          "reservation": 6.96484375,
+          "sticky_random": 6.27734375
+        },
+        "congestion": {
+          "dynamic_greedy": 3.015625,
+          "reservation": 3.2890625,
+          "sticky_random": 3.0390625
+        },
+        "allocation_change": {
+          "dynamic_greedy": 7.06640625,
+          "reservation": 7.13671875,
+          "sticky_random": 6.45703125
+        },
+        "stalled3": {
+          "dynamic_greedy": 6.4921875,
+          "reservation": 7.0234375,
+          "sticky_random": 6.37109375
+        },
+        "no_delivery15": {
+          "dynamic_greedy": 6.51953125,
+          "reservation": 6.95703125,
+          "sticky_random": 6.28125
+        },
+        "radius4": {
+          "dynamic_greedy": 7.0390625,
+          "reservation": 7.2890625,
+          "sticky_random": 6.42578125
+        },
+        "load_stale": {
+          "dynamic_greedy": 7.06640625,
+          "reservation": 7.15234375,
+          "sticky_random": 6.2890625
+        }
+      },
+      "gate_rankings_best_to_worst": {
+        "dynamic_greedy": [
+          "allocation_change",
+          "load_stale",
+          "radius4",
+          "age32",
+          "no_delivery15",
+          "stalled3",
+          "congestion",
+          "accept"
+        ],
+        "reservation": [
+          "radius4",
+          "load_stale",
+          "allocation_change",
+          "stalled3",
+          "age32",
+          "no_delivery15",
+          "congestion",
+          "accept"
+        ],
+        "sticky_random": [
+          "allocation_change",
+          "radius4",
+          "stalled3",
+          "load_stale",
+          "no_delivery15",
+          "age32",
+          "congestion",
+          "accept"
+        ]
+      },
+      "kendall_tau_b_between_fallback_rankings": {
+        "dynamic_greedy_vs_reservation": 0.6910233190806425,
+        "dynamic_greedy_vs_sticky_random": 0.6182840223353118,
+        "reservation_vs_sticky_random": 0.7142857142857143
+      },
+      "natural_event_prevalence_on_advice": {
+        "congestion": 0.234375,
+        "allocation_change": 0.953125,
+        "stalled3": 1.0,
+        "request_change": 0.953125,
+        "load_stale": 0.953125
+      },
+      "mean_frtc_direct_transition_ratio": 1.6655968376338357,
+      "all_exact_trace_checks_passed": true
+    },
+    "small4": {
+      "mean_deliveries_by_gate_fallback": {
+        "accept": {
+          "dynamic_greedy": 3.92578125,
+          "reservation": 3.92578125,
+          "sticky_random": 3.92578125
+        },
+        "age32": {
+          "dynamic_greedy": 10.4765625,
+          "reservation": 10.44921875,
+          "sticky_random": 9.60546875
+        },
+        "congestion": {
+          "dynamic_greedy": 7.3984375,
+          "reservation": 7.62109375,
+          "sticky_random": 6.94140625
+        },
+        "allocation_change": {
+          "dynamic_greedy": 10.7265625,
+          "reservation": 10.68359375,
+          "sticky_random": 9.70703125
+        },
+        "stalled3": {
+          "dynamic_greedy": 8.984375,
+          "reservation": 9.1875,
+          "sticky_random": 8.6875
+        },
+        "no_delivery15": {
+          "dynamic_greedy": 9.64453125,
+          "reservation": 9.703125,
+          "sticky_random": 9.0078125
+        },
+        "radius4": {
+          "dynamic_greedy": 10.7265625,
+          "reservation": 10.7890625,
+          "sticky_random": 9.58984375
+        },
+        "load_stale": {
+          "dynamic_greedy": 10.7265625,
+          "reservation": 10.71875,
+          "sticky_random": 9.7265625
+        }
+      },
+      "gate_rankings_best_to_worst": {
+        "dynamic_greedy": [
+          "allocation_change",
+          "load_stale",
+          "radius4",
+          "age32",
+          "no_delivery15",
+          "stalled3",
+          "congestion",
+          "accept"
+        ],
+        "reservation": [
+          "radius4",
+          "load_stale",
+          "allocation_change",
+          "age32",
+          "no_delivery15",
+          "stalled3",
+          "congestion",
+          "accept"
+        ],
+        "sticky_random": [
+          "load_stale",
+          "allocation_change",
+          "age32",
+          "radius4",
+          "no_delivery15",
+          "stalled3",
+          "congestion",
+          "accept"
+        ]
+      },
+      "kendall_tau_b_between_fallback_rankings": {
+        "dynamic_greedy_vs_reservation": 0.944911182523068,
+        "dynamic_greedy_vs_sticky_random": 0.8693182879212227,
+        "reservation_vs_sticky_random": 0.7857142857142857
+      },
+      "natural_event_prevalence_on_advice": {
+        "congestion": 0.52734375,
+        "allocation_change": 0.99609375,
+        "stalled3": 0.99609375,
+        "request_change": 0.99609375,
+        "load_stale": 0.99609375
+      },
+      "mean_frtc_direct_transition_ratio": 1.610965526853912,
+      "all_exact_trace_checks_passed": true
+    }
+  },
+  "exploratory_advice_baseline_congestion_strata": {
+    "tiny2": {
+      "False": {
+        "n": 196,
+        "gate_minus_accept": {
+          "age32": {
+            "mean_difference_vs_accept": 4.721088435374149,
+            "pointwise_95ci": [
+              4.581632653061225,
+              4.855442176870748
+            ]
+          },
+          "congestion": {
+            "mean_difference_vs_accept": 0.0,
+            "pointwise_95ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "allocation_change": {
+            "mean_difference_vs_accept": 5.158163265306122,
+            "pointwise_95ci": [
+              5.035714285714286,
+              5.2772108843537415
+            ]
+          },
+          "stalled3": {
+            "mean_difference_vs_accept": 4.746598639455782,
+            "pointwise_95ci": [
+              4.613945578231292,
+              4.875850340136054
+            ]
+          },
+          "no_delivery15": {
+            "mean_difference_vs_accept": 4.6853741496598635,
+            "pointwise_95ci": [
+              4.549319727891156,
+              4.819727891156462
+            ]
+          },
+          "radius4": {
+            "mean_difference_vs_accept": 5.061224489795919,
+            "pointwise_95ci": [
+              4.925170068027211,
+              5.192176870748299
+            ]
+          },
+          "load_stale": {
+            "mean_difference_vs_accept": 5.091836734693878,
+            "pointwise_95ci": [
+              4.967687074829932,
+              5.219387755102041
+            ]
+          }
+        }
+      },
+      "True": {
+        "n": 60,
+        "gate_minus_accept": {
+          "age32": {
+            "mean_difference_vs_accept": 4.177777777777778,
+            "pointwise_95ci": [
+              3.905555555555556,
+              4.461111111111111
+            ]
+          },
+          "congestion": {
+            "mean_difference_vs_accept": 4.7555555555555555,
+            "pointwise_95ci": [
+              4.544444444444446,
+              4.9722222222222205
+            ]
+          },
+          "allocation_change": {
+            "mean_difference_vs_accept": 4.0,
+            "pointwise_95ci": [
+              3.444444444444444,
+              4.527777777777778
+            ]
+          },
+          "stalled3": {
+            "mean_difference_vs_accept": 4.2444444444444445,
+            "pointwise_95ci": [
+              3.983333333333333,
+              4.505555555555556
+            ]
+          },
+          "no_delivery15": {
+            "mean_difference_vs_accept": 4.261111111111111,
+            "pointwise_95ci": [
+              4.0,
+              4.516666666666667
+            ]
+          },
+          "radius4": {
+            "mean_difference_vs_accept": 4.450000000000001,
+            "pointwise_95ci": [
+              4.033333333333333,
+              4.827777777777778
+            ]
+          },
+          "load_stale": {
+            "mean_difference_vs_accept": 3.9999999999999996,
+            "pointwise_95ci": [
+              3.427777777777778,
+              4.5166666666666675
+            ]
+          }
+        }
+      }
+    },
+    "small4": {
+      "False": {
+        "n": 121,
+        "gate_minus_accept": {
+          "age32": {
+            "mean_difference_vs_accept": 6.2947658402203865,
+            "pointwise_95ci": [
+              6.035743801652893,
+              6.528925619834711
+            ]
+          },
+          "congestion": {
+            "mean_difference_vs_accept": 0.0,
+            "pointwise_95ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "allocation_change": {
+            "mean_difference_vs_accept": 6.457300275482094,
+            "pointwise_95ci": [
+              6.176308539944904,
+              6.7245179063360885
+            ]
+          },
+          "stalled3": {
+            "mean_difference_vs_accept": 4.9421487603305785,
+            "pointwise_95ci": [
+              4.705234159779614,
+              5.1652892561983474
+            ]
+          },
+          "no_delivery15": {
+            "mean_difference_vs_accept": 5.424242424242424,
+            "pointwise_95ci": [
+              5.181749311294765,
+              5.647382920110193
+            ]
+          },
+          "radius4": {
+            "mean_difference_vs_accept": 6.5206611570247945,
+            "pointwise_95ci": [
+              6.330578512396694,
+              6.713498622589532
+            ]
+          },
+          "load_stale": {
+            "mean_difference_vs_accept": 6.5151515151515165,
+            "pointwise_95ci": [
+              6.275482093663912,
+              6.743801652892562
+            ]
+          }
+        }
+      },
+      "True": {
+        "n": 135,
+        "gate_minus_accept": {
+          "age32": {
+            "mean_difference_vs_accept": 6.212345679012344,
+            "pointwise_95ci": [
+              5.982716049382716,
+              6.42962962962963
+            ]
+          },
+          "congestion": {
+            "mean_difference_vs_accept": 6.437037037037037,
+            "pointwise_95ci": [
+              6.192592592592592,
+              6.669135802469135
+            ]
+          },
+          "allocation_change": {
+            "mean_difference_vs_accept": 6.437037037037037,
+            "pointwise_95ci": [
+              6.177716049382717,
+              6.686419753086421
+            ]
+          },
+          "stalled3": {
+            "mean_difference_vs_accept": 5.103703703703704,
+            "pointwise_95ci": [
+              4.856790123456791,
+              5.340740740740742
+            ]
+          },
+          "no_delivery15": {
+            "mean_difference_vs_accept": 5.617283950617284,
+            "pointwise_95ci": [
+              5.375308641975309,
+              5.846913580246914
+            ]
+          },
+          "radius4": {
+            "mean_difference_vs_accept": 6.37283950617284,
+            "pointwise_95ci": [
+              6.145679012345679,
+              6.59753086419753
+            ]
+          },
+          "load_stale": {
+            "mean_difference_vs_accept": 6.419753086419754,
+            "pointwise_95ci": [
+              6.158024691358024,
+              6.679012345679013
+            ]
+          }
+        }
+      }
+    }
+  },
+  "n_instances": 512,
+  "gates": [
+    "accept",
+    "age32",
+    "congestion",
+    "allocation_change",
+    "stalled3",
+    "no_delivery15",
+    "radius4",
+    "load_stale"
+  ],
+  "fallbacks": [
+    "dynamic_greedy",
+    "reservation",
+    "sticky_random"
+  ],
+  "scope": "Native RWARE dynamics, fixed heuristic controllers, two small layouts; event strata are descriptive, not causal."
+}
