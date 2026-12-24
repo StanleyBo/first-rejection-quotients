@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+title: "Decision-Preserving First-Rejection Quotients for Monitor-Recovery Policy Evaluation: experiment archive"
+message: "If you use these experiments, please cite the accompanying paper and this archive."
+type: software
+license: MIT
+repository-code: "https://github.com/StanleyBo/first-rejection-quotients"
+authors:
+  - name: "Anonymous"

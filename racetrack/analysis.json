@@ -1,0 +1,48 @@
+{
+  "full32": {
+    "direct": {
+      "median_paired_ratio": 4.970911504192648,
+      "instance_bootstrap_95ci": [
+        4.488566906205977,
+        5.349190173269852
+      ]
+    },
+    "prefix_no_dedup": {
+      "median_paired_ratio": 2.743139459656132,
+      "instance_bootstrap_95ci": [
+        2.6131277182784283,
+        2.893717052705279
+      ]
+    },
+    "snapshot_memo": {
+      "median_paired_ratio": 1.0541552968689485,
+      "instance_bootstrap_95ci": [
+        1.039802501857234,
+        1.0666627039636076
+      ]
+    }
+  },
+  "atomic19": {
+    "direct": {
+      "median_paired_ratio": 3.198458513874707,
+      "instance_bootstrap_95ci": [
+        2.830181985941337,
+        3.9069375599631186
+      ]
+    },
+    "prefix_no_dedup": {
+      "median_paired_ratio": 1.7325972930966742,
+      "instance_bootstrap_95ci": [
+        1.632013304388355,
+        1.807047290707521
+      ]
+    },
+    "snapshot_memo": {
+      "median_paired_ratio": 1.0447294079435987,
+      "instance_bootstrap_95ci": [
+        1.0357605919985564,
+        1.0626430800933173
+      ]
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "protocol_name": "frtc_stochastic_racetrack_v1",
+  "status": "frozen_after_passing_unlisted_smoke_before_formal_execution",
+  "created_utc": "2026-07-21T11:46:00Z",
+  "environment_source": "<EXTERNAL_AGENT_ROOT>/ramp/racetrack.py",
+  "planner_source": "<EXTERNAL_AGENT_ROOT>/ramp/rtdp.py",
+  "environment": {
+    "distribution": "ood2",
+    "horizon": 60,
+    "stochastic_execution_failure": "native per-track p_fail in [0.35,0.50]",
+    "stale_planner_p_fail_offset": -0.25,
+    "planner_effort": 800
+  },
+  "library": {
+    "gate_count": 32,
+    "fallbacks": ["default", "local_q3", "fresh"],
+    "pair_count": 96,
+    "gate_generator": {
+      "time": [0, 2, 4, 6, 8, 12, 16, 24],
+      "gap": [0.0, 0.25, 0.5, 1.0, 2.0, 4.0],
+      "risk": [0.2, 0.35, 0.5, 0.65],
+      "time_or_missing": [2, 4, 8, 12, 20],
+      "time_or_risk": [[4, 0.5], [8, 0.5], [12, 0.35], [16, 0.35]],
+      "gap_or_missing": [0.25, 0.5, 1.0, 2.0]
+    }
+  },
+  "snapshot": "state, logical time, accumulated cost, collision count, and Python RNG state before the first rejected action",
+  "coupling": "Every policy on an instance starts from the same SHA-256-derived execution RNG state; continuations restore the exact RNG state at their checkpoint.",
+  "smoke": {"seed_start": 20790001, "n_instances": 3},
+  "selection": {"seed_start": 20701001, "n_instances": 160},
+  "sealed_audit": {
+    "seed_start": 20721001,
+    "n_instances": 160,
+    "opened_after": "SELECTION_LOCK.json exists"
+  },
+  "matched_budget_methods": {
+    "frtc": "all valid selection instances; its realized transition total is the ceiling",
+    "shared_prefix_no_dedup": "largest complete instance prefix within the FRTC ceiling",
+    "direct_complete": "largest complete instance prefix within the FRTC ceiling"
+  },
+  "selection_rule": "largest mean normalized utility, policy identifier ascending on ties",
+  "primary_endpoints": [
+    "maximum absolute FRTC-direct pathwise error",
+    "direct-to-FRTC and shared-to-FRTC transition ratios",
+    "sealed-audit top-1 regret under the matched FRTC transition ceiling"
+  ],
+  "success_criteria": {
+    "max_abs_exactness_error_at_most": 1e-12,
+    "direct_to_frtc_transition_ratio_at_least": 3.0,
+    "shared_to_frtc_transition_ratio_at_least": 1.5,
+    "frtc_sealed_regret_no_greater_than_direct": true,
+    "negative_results_retained": true
+  },
+  "claim_boundary": "This tests stochastic snapshot-coupled pathwise reuse in a finite Racetrack latching library; it does not prove population exactness or cover non-passive gates."
+}

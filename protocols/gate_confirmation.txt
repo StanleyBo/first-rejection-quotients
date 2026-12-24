@@ -1,0 +1,7 @@
+Take the next disjoint block 88031001 through 88031128 inclusive,
+with no intermediate stopping or track selection. Reuse the previous exact
+kernel, controllers, checkpoint, prior (.50) and selected-event posterior
+(.80). Primary: number of tracks on which using the prior selects a strictly
+inferior controller (utility tolerance 1e-10). Report Wilson 95% interval,
+mean opportunity loss across all tracks, and absolute value bias. A neutral
+gate must incur zero loss. No estimate of the natural prevalence of this gate.

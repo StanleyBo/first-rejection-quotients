@@ -1,0 +1,1151 @@
+{
+  "summary": [
+    [
+      0,
+      0,
+      0.0
+    ],
+    [
+      0.1,
+      12,
+      0.4895962837475438
+    ],
+    [
+      0.25,
+      14,
+      0.942692284410507
+    ],
+    [
+      0.5,
+      17,
+      1.1961510161569033
+    ],
+    [
+      1,
+      18,
+      1.5012271460203124
+    ]
+  ],
+  "records": [
+    {
+      "seed": 34200001,
+      "rate": 0,
+      "pick": "bc291",
+      "change": 0,
+      "audit_loss": 0.0
+    },
+    {
+      "seed": 34200001,
+      "rate": 0.1,
+      "pick": "bc293",
+      "change": 1,
+      "audit_loss": 0.26318472458209285
+    },
+    {
+      "seed": 34200001,
+      "rate": 0.25,
+      "pick": "bc293",
+      "change": 1,
+      "audit_loss": 0.26318472458209285
+    },
+    {
+      "seed": 34200001,
+      "rate": 0.5,
+      "pick": "bc293",
+      "change": 1,
+      "audit_loss": 0.26318472458209285
+    },
+    {
+      "seed": 34200001,
+      "rate": 1,
+      "pick": "bc293",
+      "change": 1,
+      "audit_loss": 0.26318472458209285
+    },
+    {
+      "seed": 34200002,
+      "rate": 0,
+      "pick": "bc293",
+      "change": 0,
+      "audit_loss": 0.0
+    },
+    {
+      "seed": 34200002,
+      "rate": 0.1,
+      "pick": "bc293",
+      "change": 0,
+      "audit_loss": 0.0
+    },
+    {
+      "seed": 34200002,
+      "rate": 0.25,
+      "pick": "bc292",
+      "change": 1,
+      "audit_loss": 5.642525625231002
+    },
+    {
+      "seed": 34200002,
+      "rate": 0.5,
+      "pick": "bc292",
+      "change": 1,
+      "audit_loss": 5.642525625231002
+    },
+    {
+      "seed": 34200002,
+      "rate": 1,
+      "pick": "bc292",
+      "change": 1,
+      "audit_loss": 5.642525625231002
+    },
+    {
+      "seed": 34200003,
+      "rate": 0,
+      "pick": "bc291",
+      "change": 0,
+      "audit_loss": 0.0
+    },
+    {
+      "seed": 34200003,
+      "rate": 0.1,
+      "pick": "bc291",
+      "change": 0,
+      "audit_loss": 0.0
+    },
+    {
+      "seed": 34200003,
+      "rate": 0.25,
+      "pick": "bc291",
+      "change": 0,
+      "audit_loss": 0.0
+    },
+    {
+      "seed": 34200003,
+      "rate": 0.5,
+      "pick": "bc291",
+      "change": 0,
+      "audit_loss": 0.0
+    },
+    {
+      "seed": 34200003,
+      "rate": 1,
+      "pick": "bc291",
+      "change": 0,
+      "audit_loss": 0.0
+    },
+    {
+      "seed": 34200004,
+      "rate": 0,
+      "pick": "bc291",
+      "change": 0,
+      "audit_loss": 0.0
+    },
+    {
+      "seed": 34200004,
+      "rate": 0.1,
+      "pick": "bc291",
+      "change": 0,
+      "audit_loss": 0.0
+    },
+    {
+      "seed": 34200004,
+      "rate": 0.25,
+      "pick": "bc291",
+      "change": 0,
+      "audit_loss": 0.0
+    },
+    {
+      "seed": 34200004,
+      "rate": 0.5,
+      "pick": "bc291",
+      "change": 0,
+      "audit_loss": 0.0
+    },
+    {
+      "seed": 34200004,
+      "rate": 1,
+      "pick": "bc291",
+      "change": 0,
+      "audit_loss": 0.0
+    },
+    {
+      "seed": 34200005,
+      "rate": 0,
+      "pick": "bc292",
+      "change": 0,
+      "audit_loss": 0.0
+    },
+    {
+      "seed": 34200005,
+      "rate": 0.1,
+      "pick": "bc292",
+      "change": 0,
+      "audit_loss": 0.0
+    },
+    {
+      "seed": 34200005,
+      "rate": 0.25,
+      "pick": "bc292",
+      "change": 0,
+      "audit_loss": 0.0
+    },
+    {
+      "seed": 34200005,
+      "rate": 0.5,
+      "pick": "bc292",
+      "change": 0,
+      "audit_loss": 0.0
+    },
+    {
+      "seed": 34200005,
+      "rate": 1,
+      "pick": "bc291",
+      "change": 1,
+      "audit_loss": 9.762436155629093
+    },
+    {
+      "seed": 34200006,
+      "rate": 0,
+      "pick": "bc291",
+      "change": 0,
+      "audit_loss": 0.0
+    },
+    {
+      "seed": 34200006,
+      "rate": 0.1,
+      "pick": "bc291",
+      "change": 0,
+      "audit_loss": 0.0
+    },
+    {
+      "seed": 34200006,
+      "rate": 0.25,
+      "pick": "bc291",
+      "change": 0,
+      "audit_loss": 0.0
+    },
+    {
+      "seed": 34200006,
+      "rate": 0.5,
+      "pick": "bc293",
+      "change": 1,
+      "audit_loss": 2.9674344632403944
+    },
+    {
+      "seed": 34200006,
+      "rate": 1,
+      "pick": "bc293",
+      "change": 1,
+      "audit_loss": 2.9674344632403944
+    },
+    {
+      "seed": 34200007,
+      "rate": 0,
+      "pick": "bc291",
+      "change": 0,
+      "audit_loss": 0.0
+    },
+    {
+      "seed": 34200007,
+      "rate": 0.1,
+      "pick": "bc291",
+      "change": 0,
+      "audit_loss": 0.0
+    },
+    {
+      "seed": 34200007,
+      "rate": 0.25,
+      "pick": "bc293",
+      "change": 1,
+      "audit_loss": 7.230770775803023
+    },
+    {
+      "seed": 34200007,
+      "rate": 0.5,
+      "pick": "bc293",
+      "change": 1,
+      "audit_loss": 7.230770775803023
+    },
+    {
+      "seed": 34200007,
+      "rate": 1,
+      "pick": "bc293",
+      "change": 1,
+      "audit_loss": 7.230770775803023
+    },
+    {
+      "seed": 34200008,
+      "rate": 0,
+      "pick": "bc291",
+      "change": 0,
+      "audit_loss": 0.0
+    },
+    {
+      "seed": 34200008,
+      "rate": 0.1,
+      "pick": "bc291",
+      "change": 0,
+      "audit_loss": 0.0
+    },
+    {
+      "seed": 34200008,
+      "rate": 0.25,
+      "pick": "bc291",
+      "change": 0,
+      "audit_loss": 0.0
+    },
+    {
+      "seed": 34200008,
+      "rate": 0.5,
+      "pick": "bc291",
+      "change": 0,
+      "audit_loss": 0.0
+    },
+    {
+      "seed": 34200008,
+      "rate": 1,
+      "pick": "bc291",
+      "change": 0,
+      "audit_loss": 0.0
+    },
+    {
+      "seed": 34200009,
+      "rate": 0,
+      "pick": "bc291",
+      "change": 0,
+      "audit_loss": 0.0
+    },
+    {
+      "seed": 34200009,
+      "rate": 0.1,
+      "pick": "bc292",
+      "change": 1,
+      "audit_loss": 4.5963369962837675
+    },
+    {
+      "seed": 34200009,
+      "rate": 0.25,
+      "pick": "bc292",
+      "change": 1,
+      "audit_loss": 4.5963369962837675
+    },
+    {
+      "seed": 34200009,
+      "rate": 0.5,
+      "pick": "bc292",
+      "change": 1,
+      "audit_loss": 4.5963369962837675
+    },
+    {
+      "seed": 34200009,
+      "rate": 1,
+      "pick": "bc292",
+      "change": 1,
+      "audit_loss": 4.5963369962837675
+    },
+    {
+      "seed": 34200010,
+      "rate": 0,
+      "pick": "bc291",
+      "change": 0,
+      "audit_loss": 0.0
+    },
+    {
+      "seed": 34200010,
+      "rate": 0.1,
+      "pick": "bc291",
+      "change": 0,
+      "audit_loss": 0.0
+    },
+    {
+      "seed": 34200010,
+      "rate": 0.25,
+      "pick": "bc291",
+      "change": 0,
+      "audit_loss": 0.0
+    },
+    {
+      "seed": 34200010,
+      "rate": 0.5,
+      "pick": "bc292",
+      "change": 1,
+      "audit_loss": 3.1830526239909567
+    },
+    {
+      "seed": 34200010,
+      "rate": 1,
+      "pick": "bc292",
+      "change": 1,
+      "audit_loss": 3.1830526239909567
+    },
+    {
+      "seed": 34200011,
+      "rate": 0,
+      "pick": "bc293",
+      "change": 0,
+      "audit_loss": 0.0
+    },
+    {
+      "seed": 34200011,
+      "rate": 0.1,
+      "pick": "bc291",
+      "change": 1,
+      "audit_loss": 0.09045417202393935
+    },
+    {
+      "seed": 34200011,
+      "rate": 0.25,
+      "pick": "bc292",
+      "change": 1,
+      "audit_loss": 1.7162297922047358
+    },
+    {
+      "seed": 34200011,
+      "rate": 0.5,
+      "pick": "bc292",
+      "change": 1,
+      "audit_loss": 1.7162297922047358
+    },
+    {
+      "seed": 34200011,
+      "rate": 1,
+      "pick": "bc292",
+      "change": 1,
+      "audit_loss": 1.7162297922047358
+    },
+    {
+      "seed": 34200012,
+      "rate": 0,
+      "pick": "bc291",
+      "change": 0,
+      "audit_loss": 0.0
+    },
+    {
+      "seed": 34200012,
+      "rate": 0.1,
+      "pick": "bc292",
+      "change": 1,
+      "audit_loss": 3.2352345597163534
+    },
+    {
+      "seed": 34200012,
+      "rate": 0.25,
+      "pick": "bc292",
+      "change": 1,
+      "audit_loss": 3.2352345597163534
+    },
+    {
+      "seed": 34200012,
+      "rate": 0.5,
+      "pick": "bc292",
+      "change": 1,
+      "audit_loss": 3.2352345597163534
+    },
+    {
+      "seed": 34200012,
+      "rate": 1,
+      "pick": "bc292",
+      "change": 1,
+      "audit_loss": 3.2352345597163534
+    },
+    {
+      "seed": 34200013,
+      "rate": 0,
+      "pick": "bc293",
+      "change": 0,
+      "audit_loss": 0.0
+    },
+    {
+      "seed": 34200013,
+      "rate": 0.1,
+      "pick": "bc292",
+      "change": 1,
+      "audit_loss": 0.7875858813546799
+    },
+    {
+      "seed": 34200013,
+      "rate": 0.25,
+      "pick": "bc292",
+      "change": 1,
+      "audit_loss": 0.7875858813546799
+    },
+    {
+      "seed": 34200013,
+      "rate": 0.5,
+      "pick": "bc292",
+      "change": 1,
+      "audit_loss": 0.7875858813546799
+    },
+    {
+      "seed": 34200013,
+      "rate": 1,
+      "pick": "bc292",
+      "change": 1,
+      "audit_loss": 0.7875858813546799
+    },
+    {
+      "seed": 34200014,
+      "rate": 0,
+      "pick": "bc293",
+      "change": 0,
+      "audit_loss": 0.0
+    },
+    {
+      "seed": 34200014,
+      "rate": 0.1,
+      "pick": "bc293",
+      "change": 0,
+      "audit_loss": 0.0
+    },
+    {
+      "seed": 34200014,
+      "rate": 0.25,
+      "pick": "bc293",
+      "change": 0,
+      "audit_loss": 0.0
+    },
+    {
+      "seed": 34200014,
+      "rate": 0.5,
+      "pick": "bc293",
+      "change": 0,
+      "audit_loss": 0.0
+    },
+    {
+      "seed": 34200014,
+      "rate": 1,
+      "pick": "bc293",
+      "change": 0,
+      "audit_loss": 0.0
+    },
+    {
+      "seed": 34200015,
+      "rate": 0,
+      "pick": "bc292",
+      "change": 0,
+      "audit_loss": 0.0
+    },
+    {
+      "seed": 34200015,
+      "rate": 0.1,
+      "pick": "bc292",
+      "change": 0,
+      "audit_loss": 0.0
+    },
+    {
+      "seed": 34200015,
+      "rate": 0.25,
+      "pick": "bc292",
+      "change": 0,
+      "audit_loss": 0.0
+    },
+    {
+      "seed": 34200015,
+      "rate": 0.5,
+      "pick": "bc292",
+      "change": 0,
+      "audit_loss": 0.0
+    },
+    {
+      "seed": 34200015,
+      "rate": 1,
+      "pick": "bc292",
+      "change": 0,
+      "audit_loss": 0.0
+    },
+    {
+      "seed": 34200016,
+      "rate": 0,
+      "pick": "bc292",
+      "change": 0,
+      "audit_loss": 0.0
+    },
+    {
+      "seed": 34200016,
+      "rate": 0.1,
+      "pick": "bc291",
+      "change": 1,
+      "audit_loss": 0.023856718280882205
+    },
+    {
+      "seed": 34200016,
+      "rate": 0.25,
+      "pick": "bc291",
+      "change": 1,
+      "audit_loss": 0.023856718280882205
+    },
+    {
+      "seed": 34200016,
+      "rate": 0.5,
+      "pick": "bc291",
+      "change": 1,
+      "audit_loss": 0.023856718280882205
+    },
+    {
+      "seed": 34200016,
+      "rate": 1,
+      "pick": "bc291",
+      "change": 1,
+      "audit_loss": 0.023856718280882205
+    },
+    {
+      "seed": 34200017,
+      "rate": 0,
+      "pick": "bc291",
+      "change": 0,
+      "audit_loss": 0.0
+    },
+    {
+      "seed": 34200017,
+      "rate": 0.1,
+      "pick": "bc293",
+      "change": 1,
+      "audit_loss": 2.964638142166617
+    },
+    {
+      "seed": 34200017,
+      "rate": 0.25,
+      "pick": "bc293",
+      "change": 1,
+      "audit_loss": 2.964638142166617
+    },
+    {
+      "seed": 34200017,
+      "rate": 0.5,
+      "pick": "bc293",
+      "change": 1,
+      "audit_loss": 2.964638142166617
+    },
+    {
+      "seed": 34200017,
+      "rate": 1,
+      "pick": "bc293",
+      "change": 1,
+      "audit_loss": 2.964638142166617
+    },
+    {
+      "seed": 34200018,
+      "rate": 0,
+      "pick": "bc291",
+      "change": 0,
+      "audit_loss": 0.0
+    },
+    {
+      "seed": 34200018,
+      "rate": 0.1,
+      "pick": "bc291",
+      "change": 0,
+      "audit_loss": 0.0
+    },
+    {
+      "seed": 34200018,
+      "rate": 0.25,
+      "pick": "bc291",
+      "change": 0,
+      "audit_loss": 0.0
+    },
+    {
+      "seed": 34200018,
+      "rate": 0.5,
+      "pick": "bc291",
+      "change": 0,
+      "audit_loss": 0.0
+    },
+    {
+      "seed": 34200018,
+      "rate": 1,
+      "pick": "bc291",
+      "change": 0,
+      "audit_loss": 0.0
+    },
+    {
+      "seed": 34200019,
+      "rate": 0,
+      "pick": "bc291",
+      "change": 0,
+      "audit_loss": 0.0
+    },
+    {
+      "seed": 34200019,
+      "rate": 0.1,
+      "pick": "bc291",
+      "change": 0,
+      "audit_loss": 0.0
+    },
+    {
+      "seed": 34200019,
+      "rate": 0.25,
+      "pick": "bc291",
+      "change": 0,
+      "audit_loss": 0.0
+    },
+    {
+      "seed": 34200019,
+      "rate": 0.5,
+      "pick": "bc291",
+      "change": 0,
+      "audit_loss": 0.0
+    },
+    {
+      "seed": 34200019,
+      "rate": 1,
+      "pick": "bc291",
+      "change": 0,
+      "audit_loss": 0.0
+    },
+    {
+      "seed": 34200020,
+      "rate": 0,
+      "pick": "bc293",
+      "change": 0,
+      "audit_loss": 0.0
+    },
+    {
+      "seed": 34200020,
+      "rate": 0.1,
+      "pick": "bc293",
+      "change": 0,
+      "audit_loss": 0.0
+    },
+    {
+      "seed": 34200020,
+      "rate": 0.25,
+      "pick": "bc293",
+      "change": 0,
+      "audit_loss": 0.0
+    },
+    {
+      "seed": 34200020,
+      "rate": 0.5,
+      "pick": "bc293",
+      "change": 0,
+      "audit_loss": 0.0
+    },
+    {
+      "seed": 34200020,
+      "rate": 1,
+      "pick": "bc293",
+      "change": 0,
+      "audit_loss": 0.0
+    },
+    {
+      "seed": 34200021,
+      "rate": 0,
+      "pick": "bc291",
+      "change": 0,
+      "audit_loss": 0.0
+    },
+    {
+      "seed": 34200021,
+      "rate": 0.1,
+      "pick": "bc291",
+      "change": 0,
+      "audit_loss": 0.0
+    },
+    {
+      "seed": 34200021,
+      "rate": 0.25,
+      "pick": "bc291",
+      "change": 0,
+      "audit_loss": 0.0
+    },
+    {
+      "seed": 34200021,
+      "rate": 0.5,
+      "pick": "bc291",
+      "change": 0,
+      "audit_loss": 0.0
+    },
+    {
+      "seed": 34200021,
+      "rate": 1,
+      "pick": "bc291",
+      "change": 0,
+      "audit_loss": 0.0
+    },
+    {
+      "seed": 34200022,
+      "rate": 0,
+      "pick": "bc293",
+      "change": 0,
+      "audit_loss": 0.0
+    },
+    {
+      "seed": 34200022,
+      "rate": 0.1,
+      "pick": "bc293",
+      "change": 0,
+      "audit_loss": 0.0
+    },
+    {
+      "seed": 34200022,
+      "rate": 0.25,
+      "pick": "bc293",
+      "change": 0,
+      "audit_loss": 0.0
+    },
+    {
+      "seed": 34200022,
+      "rate": 0.5,
+      "pick": "bc293",
+      "change": 0,
+      "audit_loss": 0.0
+    },
+    {
+      "seed": 34200022,
+      "rate": 1,
+      "pick": "bc293",
+      "change": 0,
+      "audit_loss": 0.0
+    },
+    {
+      "seed": 34200023,
+      "rate": 0,
+      "pick": "bc293",
+      "change": 0,
+      "audit_loss": 0.0
+    },
+    {
+      "seed": 34200023,
+      "rate": 0.1,
+      "pick": "bc293",
+      "change": 0,
+      "audit_loss": 0.0
+    },
+    {
+      "seed": 34200023,
+      "rate": 0.25,
+      "pick": "bc293",
+      "change": 0,
+      "audit_loss": 0.0
+    },
+    {
+      "seed": 34200023,
+      "rate": 0.5,
+      "pick": "bc293",
+      "change": 0,
+      "audit_loss": 0.0
+    },
+    {
+      "seed": 34200023,
+      "rate": 1,
+      "pick": "bc293",
+      "change": 0,
+      "audit_loss": 0.0
+    },
+    {
+      "seed": 34200024,
+      "rate": 0,
+      "pick": "bc293",
+      "change": 0,
+      "audit_loss": 0.0
+    },
+    {
+      "seed": 34200024,
+      "rate": 0.1,
+      "pick": "bc291",
+      "change": 1,
+      "audit_loss": 2.070383124320159
+    },
+    {
+      "seed": 34200024,
+      "rate": 0.25,
+      "pick": "bc291",
+      "change": 1,
+      "audit_loss": 2.070383124320159
+    },
+    {
+      "seed": 34200024,
+      "rate": 0.5,
+      "pick": "bc291",
+      "change": 1,
+      "audit_loss": 2.070383124320159
+    },
+    {
+      "seed": 34200024,
+      "rate": 1,
+      "pick": "bc291",
+      "change": 1,
+      "audit_loss": 2.070383124320159
+    },
+    {
+      "seed": 34200025,
+      "rate": 0,
+      "pick": "bc292",
+      "change": 0,
+      "audit_loss": 0.0
+    },
+    {
+      "seed": 34200025,
+      "rate": 0.1,
+      "pick": "bc292",
+      "change": 0,
+      "audit_loss": 0.0
+    },
+    {
+      "seed": 34200025,
+      "rate": 0.25,
+      "pick": "bc292",
+      "change": 0,
+      "audit_loss": 0.0
+    },
+    {
+      "seed": 34200025,
+      "rate": 0.5,
+      "pick": "bc292",
+      "change": 0,
+      "audit_loss": 0.0
+    },
+    {
+      "seed": 34200025,
+      "rate": 1,
+      "pick": "bc292",
+      "change": 0,
+      "audit_loss": 0.0
+    },
+    {
+      "seed": 34200026,
+      "rate": 0,
+      "pick": "bc292",
+      "change": 0,
+      "audit_loss": 0.0
+    },
+    {
+      "seed": 34200026,
+      "rate": 0.1,
+      "pick": "bc291",
+      "change": 1,
+      "audit_loss": -0.19434201040413512
+    },
+    {
+      "seed": 34200026,
+      "rate": 0.25,
+      "pick": "bc291",
+      "change": 1,
+      "audit_loss": -0.19434201040413512
+    },
+    {
+      "seed": 34200026,
+      "rate": 0.5,
+      "pick": "bc291",
+      "change": 1,
+      "audit_loss": -0.19434201040413512
+    },
+    {
+      "seed": 34200026,
+      "rate": 1,
+      "pick": "bc291",
+      "change": 1,
+      "audit_loss": -0.19434201040413512
+    },
+    {
+      "seed": 34200027,
+      "rate": 0,
+      "pick": "bc292",
+      "change": 0,
+      "audit_loss": 0.0
+    },
+    {
+      "seed": 34200027,
+      "rate": 0.1,
+      "pick": "bc291",
+      "change": 1,
+      "audit_loss": 0.05635849803361381
+    },
+    {
+      "seed": 34200027,
+      "rate": 0.25,
+      "pick": "bc291",
+      "change": 1,
+      "audit_loss": 0.05635849803361381
+    },
+    {
+      "seed": 34200027,
+      "rate": 0.5,
+      "pick": "bc291",
+      "change": 1,
+      "audit_loss": 0.05635849803361381
+    },
+    {
+      "seed": 34200027,
+      "rate": 1,
+      "pick": "bc291",
+      "change": 1,
+      "audit_loss": 0.05635849803361381
+    },
+    {
+      "seed": 34200028,
+      "rate": 0,
+      "pick": "bc293",
+      "change": 0,
+      "audit_loss": 0.0
+    },
+    {
+      "seed": 34200028,
+      "rate": 0.1,
+      "pick": "bc292",
+      "change": 1,
+      "audit_loss": 0.3359282840536615
+    },
+    {
+      "seed": 34200028,
+      "rate": 0.25,
+      "pick": "bc292",
+      "change": 1,
+      "audit_loss": 0.3359282840536615
+    },
+    {
+      "seed": 34200028,
+      "rate": 0.5,
+      "pick": "bc292",
+      "change": 1,
+      "audit_loss": 0.3359282840536615
+    },
+    {
+      "seed": 34200028,
+      "rate": 1,
+      "pick": "bc292",
+      "change": 1,
+      "audit_loss": 0.3359282840536615
+    },
+    {
+      "seed": 34200029,
+      "rate": 0,
+      "pick": "bc291",
+      "change": 0,
+      "audit_loss": 0.0
+    },
+    {
+      "seed": 34200029,
+      "rate": 0.1,
+      "pick": "bc293",
+      "change": 1,
+      "audit_loss": 1.4374619895097709
+    },
+    {
+      "seed": 34200029,
+      "rate": 0.25,
+      "pick": "bc293",
+      "change": 1,
+      "audit_loss": 1.4374619895097709
+    },
+    {
+      "seed": 34200029,
+      "rate": 0.5,
+      "pick": "bc293",
+      "change": 1,
+      "audit_loss": 1.4374619895097709
+    },
+    {
+      "seed": 34200029,
+      "rate": 1,
+      "pick": "bc293",
+      "change": 1,
+      "audit_loss": 1.4374619895097709
+    },
+    {
+      "seed": 34200030,
+      "rate": 0,
+      "pick": "bc292",
+      "change": 0,
+      "audit_loss": 0.0
+    },
+    {
+      "seed": 34200030,
+      "rate": 0.1,
+      "pick": "bc292",
+      "change": 0,
+      "audit_loss": 0.0
+    },
+    {
+      "seed": 34200030,
+      "rate": 0.25,
+      "pick": "bc292",
+      "change": 0,
+      "audit_loss": 0.0
+    },
+    {
+      "seed": 34200030,
+      "rate": 0.5,
+      "pick": "bc292",
+      "change": 0,
+      "audit_loss": 0.0
+    },
+    {
+      "seed": 34200030,
+      "rate": 1,
+      "pick": "bc292",
+      "change": 0,
+      "audit_loss": 0.0
+    },
+    {
+      "seed": 34200031,
+      "rate": 0,
+      "pick": "bc291",
+      "change": 0,
+      "audit_loss": 0.0
+    },
+    {
+      "seed": 34200031,
+      "rate": 0.1,
+      "pick": "bc291",
+      "change": 0,
+      "audit_loss": 0.0
+    },
+    {
+      "seed": 34200031,
+      "rate": 0.25,
+      "pick": "bc291",
+      "change": 0,
+      "audit_loss": 0.0
+    },
+    {
+      "seed": 34200031,
+      "rate": 0.5,
+      "pick": "bc291",
+      "change": 0,
+      "audit_loss": 0.0
+    },
+    {
+      "seed": 34200031,
+      "rate": 1,
+      "pick": "bc291",
+      "change": 0,
+      "audit_loss": 0.0
+    },
+    {
+      "seed": 34200032,
+      "rate": 0,
+      "pick": "bc291",
+      "change": 0,
+      "audit_loss": 0.0
+    },
+    {
+      "seed": 34200032,
+      "rate": 0.1,
+      "pick": "bc291",
+      "change": 0,
+      "audit_loss": 0.0
+    },
+    {
+      "seed": 34200032,
+      "rate": 0.25,
+      "pick": "bc291",
+      "change": 0,
+      "audit_loss": 0.0
+    },
+    {
+      "seed": 34200032,
+      "rate": 0.5,
+      "pick": "bc292",
+      "change": 1,
+      "audit_loss": 1.9601923286533278
+    },
+    {
+      "seed": 34200032,
+      "rate": 1,
+      "pick": "bc292",
+      "change": 1,
+      "audit_loss": 1.9601923286533278
+    }
+  ]
+}
